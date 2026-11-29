@@ -5,9 +5,12 @@ import { BarChart } from "./chart/BarChart";
 import { CandleChart } from "./chart/CandleChart";
 import { DonutChart } from "./chart/DonutChart";
 import { LineChart } from "./chart/LineChart";
+import { CabinetReveal } from "./intro/CabinetReveal";
+import { MapHatch, MapHatchChina } from "./map/MapHatch";
 
-export { BarChart, CandleChart, DonutChart, LineChart };
+export { BarChart, CabinetReveal, CandleChart, DonutChart, LineChart, MapHatch, MapHatchChina };
 export type { Candle } from "./chart/CandleChart";
+export type { MapHatchData } from "./map/MapHatch";
 
 // id trong catalog.json → component. Root.tsx đăng ký composition từ đây.
 export const components: Record<string, React.ComponentType> = {
@@ -15,6 +18,9 @@ export const components: Record<string, React.ComponentType> = {
   "chart-line": LineChart,
   "chart-bar": BarChart,
   "chart-donut": DonutChart,
+  "map-hatch": MapHatch,
+  "map-hatch-china": MapHatchChina,
+  "intro-cabinet": CabinetReveal,
 };
 
 export const shots = catalog.map((s) => {

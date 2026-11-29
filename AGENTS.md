@@ -59,6 +59,11 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 - Không chèn logo, nhân vật, giọng nói giả mạo người thật hoặc thương hiệu khác.
 - Nội dung do AI tạo (giọng, hình) ghi rõ trong `SOURCES.md` để bật nhãn "AI-generated" khi đăng.
 
+## Phạm vi bản đồ Trung Quốc
+
+- Mọi shot và video bản đồ Trung Quốc trong repo chỉ tô và vẽ viền phần đất liền theo phạm vi tham chiếu đã duyệt. Biển và tất cả các đảo, kể cả Hải Nam, để ở lớp nền trung tính, không gạch, tô hay viền sáng.
+- Giữ quy tắc này khi đổi ảnh nền, nguồn đường biên hoặc thêm biến thể. Trước khi xuất, kiểm rằng lớp nhấn chỉ phủ đất liền.
+
 ## Trước khi báo xong một bản xuất
 
 1. `ffprobe` kiểm kích thước, fps, codec, thời lượng khớp bảng thông số.

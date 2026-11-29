@@ -6,6 +6,7 @@ import { ease, useTween } from "../motion";
 export const mau = {
   bg: "#0b0f17",
   ink: "#e5e7eb",
+  mapInk: "#eadfca",
   up: "#22c55e",
   down: "#ef4444",
   muted: "#2a3342",

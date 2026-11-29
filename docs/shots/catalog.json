@@ -38,5 +38,35 @@
     "use": "Cơ cấu, tỷ trọng, thị phần (2–6 phần).",
     "props": "title, sub, data: {label,value}[] (value tương đối, tự quy ra %; phần đầu mảng được nhấn)",
     "end": "Giữa vòng: % + tên phần đầu mảng"
+  },
+  {
+    "id": "map-hatch",
+    "cat": "Map",
+    "name": "Bản đồ gạch vùng Hoa Kỳ",
+    "one": "Viền sáng, gạch chéo, thẻ địa điểm.",
+    "component": "MapHatch",
+    "use": "Làm nổi bật một lãnh thổ trên nền vệ tinh rồi hiện các biểu tượng chú thích.",
+    "props": "data?: {image, outline, credit, markers?: {x,y,icon,label?}[], insets?: {image,outline,x,y,width,height,label}[]} (mặc định Hoa Kỳ, có Alaska và Hawaii; khung chính 1080×1080; icon Lucide: factory | worker)",
+    "end": "Gạch chéo Hoa Kỳ lục địa và các ô Alaska, Hawaii, giữ hai thẻ."
+  },
+  {
+    "id": "map-hatch-china",
+    "cat": "Map",
+    "name": "Bản đồ gạch vùng Trung Quốc đất liền",
+    "one": "Bản Trung Quốc cùng nền và nét với Hoa Kỳ.",
+    "component": "MapHatchChina",
+    "use": "Minh họa Trung Quốc đất liền hoặc so sánh với shot Hoa Kỳ. Biển và mọi đảo để ở lớp nền.",
+    "props": "Không cần prop. Dùng MapHatch với data tùy chỉnh khi muốn đổi quốc gia.",
+    "end": "Chỉ gạch chéo Trung Quốc đất liền, giữ hai thẻ nhà máy và lao động."
+  },
+  {
+    "id": "intro-cabinet",
+    "cat": "Intro",
+    "name": "Mở tủ hồ sơ",
+    "one": "Ngăn tủ trượt ra, một trang hồ sơ bay lên.",
+    "component": "CabinetReveal",
+    "use": "Mở cảnh công bố tài liệu, lật lại hồ sơ hoặc giới thiệu một kho lưu trữ.",
+    "props": "title và sub mặc định rỗng. data?: readonly string[] (phần tử đầu là tiêu đề trang, để trống dùng nét mô phỏng). Màu hiện theo bảng mặc định. Khi cần thêm biến thể, bổ sung bảng màu tùy chọn cho tủ, giấy và nền.",
+    "end": "Tủ thu nhỏ với ngăn còn mở ở trái, một trang tài liệu lớn đứng thẳng ở phải."
   }
 ]

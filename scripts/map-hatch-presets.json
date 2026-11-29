@@ -1,0 +1,23 @@
+{
+  "hoa-ky": {
+    "country": "USA",
+    "bbox": [-136, 0, -56, 59],
+    "selection": [-126, 24, -66, 50],
+    "size": [1080, 1080]
+  },
+  "alaska": {
+    "country": "USA",
+    "bbox": [169, 49, 234, 73],
+    "size": [410, 159]
+  },
+  "hawaii": {
+    "country": "USA",
+    "bbox": [-161.35, 18.45, -154.35, 22.6],
+    "size": [232, 159]
+  },
+  "trung-quoc": {
+    "country": "CHN",
+    "bbox": [65, 3, 145, 62],
+    "size": [1080, 1080]
+  }
+}
