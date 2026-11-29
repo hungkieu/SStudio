@@ -39,13 +39,14 @@ export const Khung: React.FC<{
   title: string;
   sub?: string;
   len?: number;
+  background?: string;
   children: React.ReactNode;
-}> = ({ title, sub, len = 5, children }) => {
+}> = ({ title, sub, len = 5, background = mau.bg, children }) => {
   const k = useTween();
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: mau.bg,
+        backgroundColor: background,
         color: mau.ink,
         fontFamily: "Inter, system-ui, sans-serif",
       }}

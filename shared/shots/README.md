@@ -23,10 +23,33 @@ import { LineChart } from "../../shared/shots";
 </Sequence>;
 ```
 
-- **Video 9:16:** bọc shot trong khung vuông `<div style={{ position: "absolute", top: 420, width: 1080, height: 1080 }}>`. Khoảng 420–1500 nằm trong vùng an toàn.
+- **Video 9:16:** với shot vuông ngoài nhóm Collage 2D, bọc shot trong khung `<div style={{ position: "absolute", top: 420, width: 1080, height: 1080 }}>`. Khoảng 420–1500 nằm trong vùng an toàn.
 - **Cần giữ lâu hơn 5s:** sau Sequence của shot, thêm `<Sequence from={…}><Freeze frame={149}><Shot …/></Freeze></Sequence>`.
 - **Không có số thật:** bỏ trống `data` thì shot dùng dữ liệu giả từ `seed`. Cùng seed ra cùng hình, đổi seed ra hình khác. Không dùng số giả trong video thật.
 - **Kiểu dữ liệu `data` theo shot:** nến `{o,h,l,c}[]`, đường `number[]`, cột và tròn `{label,value}[]`.
+
+### Nhóm Collage 2D trong video ngang và dọc
+
+Năm shot `NewspaperTear`, `TimelineFold`, `PaperScale`, `MapPin` và `ClueAssembly` dùng hình vuông 1080×1080 làm bản mẫu. Khi đặt trực tiếp trong `Sequence`, shot đọc kích thước video và tự thu hình về vùng an toàn. Khung dọc chừa 150 px trên, 400 px dưới và 140 px bên phải ở 1080×1920. Khung ngang chừa lề 5% mỗi cạnh, phần ngoài hình vuông nối màu nền.
+
+```tsx
+import { Sequence, useVideoConfig } from "remotion";
+import { TimelineFold } from "../../shared/shots";
+
+const CanhTienDo = () => {
+  const { fps } = useVideoConfig();
+  return (
+    <Sequence durationInFrames={5 * fps}>
+      <TimelineFold data={{ title: "Tiến độ dự án", events: [
+        { date: "Tháng 1", label: "Khởi động" },
+        { date: "Tháng 3", label: "Bàn giao" },
+      ] }} />
+    </Sequence>
+  );
+};
+```
+
+Thay dữ liệu qua prop `data` theo danh mục. Khi thay ảnh, dùng URL từ `import` và chỉnh `photoPosition` theo CSS nếu cần đổi điểm lấy khung. Với `MapPin`, truyền ảnh bản đồ vuông cùng vị trí ghim theo tỷ lệ `0–1` tính từ góc trái trên.
 
 ## Tạo shot mới
 

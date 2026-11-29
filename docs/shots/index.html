@@ -106,7 +106,7 @@
     <li>Import từ <code>shared/shots</code> và đặt trong một <code>&lt;Sequence&gt;</code> dài 150 khung.</li>
     <li>Truyền số thật qua prop <code>data</code>. <b>Không dùng dữ liệu giả trong video thật.</b> Dữ liệu giả (khi bỏ trống <code>data</code>) chỉ để xem thử.</li>
     <li><b>Không sửa code shot khi dùng.</b> Thiếu tuỳ biến thì thêm prop mới có giá trị mặc định, để các video đang dùng shot đó không bị đổi.</li>
-    <li>Video dọc 9:16: đặt shot trong khung vuông 1080×1080 cách mép trên 420px, tức nằm trong vùng an toàn. Cần dài hơn 5 giây thì giữ khung cuối bằng <code>Freeze</code>.</li>
+    <li>Shot Collage 2D tự căn trong video ngang hoặc dọc khi đặt trực tiếp vào <code>Sequence</code>. Với shot vuông khác trong video 9:16, đặt khung vuông 1080×1080 cách mép trên 420px. Có thể dùng <code>Freeze</code> để giữ khung cuối lâu hơn.</li>
   </ol>
 
   <h2>4. Khi agent tạo shot mới</h2>
@@ -184,10 +184,10 @@ const guide = (s) => `Dùng shot "${s.id}" (${s.name}) của thư viện shot st
 - Khung cuối: ${s.end}
 - Shot 1080×1080, 5s (150 khung @30fps). Mẫu:
   <Sequence from={…} durationInFrames={150}>
-    <${s.component} title="…" sub="…" data={…} />
+    <${s.component} />
   </Sequence>
-- Truyền số thật qua \`data\`, không dùng dữ liệu giả trong video thật. Không sửa code shot; thiếu tuỳ biến thì thêm prop theo shared/shots/README.md.
-- Đặt vào video 9:16 hoặc giữ lâu hơn 5s: xem mục "Dùng shot trong video" trong shared/shots/README.md.`;
+- Truyền nội dung qua các prop được liệt kê ở trên. Với shot có số liệu, dùng số thật trong video.
+- Shot Collage 2D tự căn khi dùng trực tiếp trong Sequence của video ngang hoặc dọc. Xem mục "Dùng shot trong video" trong shared/shots/README.md để đặt các shot còn lại hoặc giữ hình lâu hơn.`;
 
 // navigator.clipboard cần trang chạy qua localhost/https; mở bằng file:// thì dùng cách cũ.
 const copy = async (text) => {

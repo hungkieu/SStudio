@@ -68,5 +68,55 @@
     "use": "Mở cảnh công bố tài liệu, lật lại hồ sơ hoặc giới thiệu một kho lưu trữ.",
     "props": "title và sub mặc định rỗng. data?: readonly string[] (phần tử đầu là tiêu đề trang, để trống dùng nét mô phỏng). Màu hiện theo bảng mặc định. Khi cần thêm biến thể, bổ sung bảng màu tùy chọn cho tủ, giấy và nền.",
     "end": "Tủ thu nhỏ với ngăn còn mở ở trái, một trang tài liệu lớn đứng thẳng ở phải."
+  },
+  {
+    "id": "intro-newspaper-tear",
+    "cat": "Intro",
+    "name": "Xé báo lộ tin",
+    "one": "Báo rách chéo, lộ ảnh và tiêu đề.",
+    "component": "NewspaperTear",
+    "use": "Mở một câu chuyện bằng ảnh thật và tiêu đề ngắn, theo phong cách Collage 2D.",
+    "props": "data?: {photo?, photoPosition?, headline?, section?}. Mặc định ảnh Landmark 81, tiêu đề Bên dòng sông Sài Gòn, nhãn ĐÔ THỊ. Tiêu đề tối đa hai dòng. Tự căn theo khung vuông, ngang hoặc dọc.",
+    "end": "Một ảnh cắt dán và mẩu tiêu đề nằm trên nền đỏ, cạnh mép báo rách."
+  },
+  {
+    "id": "intro-timeline-fold",
+    "cat": "Intro",
+    "name": "Kéo dải thời gian",
+    "one": "Dải giấy mở lần lượt tới ba mốc.",
+    "component": "TimelineFold",
+    "use": "Collage 2D để kể diễn biến, cột mốc hoặc các bước của một quy trình.",
+    "props": "data?: {title?, events?: {date, label, photo?, photoPosition?}[]}. Nhận 1–3 mốc; bỏ ảnh thì hiện số mốc. Mặc định ba mốc minh họa. Tự căn ngang hoặc dọc.",
+    "end": "Các mốc trải liền trên một dải giấy, thấy cả ngày và nhãn từng mốc."
+  },
+  {
+    "id": "intro-paper-scale",
+    "cat": "Intro",
+    "name": "Bàn cân giấy",
+    "one": "Hai thẻ đáp xuống, đòn cân nghiêng.",
+    "component": "PaperScale",
+    "use": "Collage 2D để so sánh hai số cùng đơn vị, có thể kèm hai ảnh minh họa.",
+    "props": "data?: {title?, unit?, items?: [{label, value, photo?, photoPosition?}, {label, value, photo?, photoPosition?}]}. value là số hữu hạn. Mặc định hai phương án 24 và 36 điểm minh họa. Tự căn ngang hoặc dọc.",
+    "end": "Phía có giá trị lớn hơn nằm thấp hơn; hai giá trị bằng nhau thì cân ngang."
+  },
+  {
+    "id": "intro-map-pin",
+    "cat": "Intro",
+    "name": "Ghim điểm trên bản đồ",
+    "one": "Ghim rơi, sợi chỉ nối tới ảnh.",
+    "component": "MapPin",
+    "use": "Collage 2D để giới thiệu địa danh, điểm đến hoặc vị trí của một sự kiện.",
+    "props": "data?: {title?, label?, mapImage?, pin?: {x,y}, photo?, photoPosition?, credit?}. Tọa độ pin từ 0 đến 1 trên ảnh bản đồ vuông. Mặc định New York và bản đồ Hoa Kỳ. Tự căn ngang hoặc dọc.",
+    "end": "Bản đồ bên trái nối bằng sợi chỉ tới ảnh và tên địa danh bên phải."
+  },
+  {
+    "id": "intro-clue-assembly",
+    "cat": "Intro",
+    "name": "Ghép ba manh mối",
+    "one": "Ba mảnh ghép khít thành một ảnh.",
+    "component": "ClueAssembly",
+    "use": "Collage 2D để hé lộ bối cảnh, một đồ vật hoặc hình ảnh chốt câu chuyện.",
+    "props": "data?: {title?, photo?, photoPosition?, caption?}. Chỉ cần một ảnh, shot tự cắt thành ba mảnh. Mặc định ảnh công trường và chú thích TP.HCM. Tự căn ngang hoặc dọc.",
+    "end": "Ba mảnh khớp thành ảnh hoàn chỉnh, có thể đặt một dòng chú thích dưới ảnh."
   }
 ]

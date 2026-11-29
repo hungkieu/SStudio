@@ -6,9 +6,15 @@ import { CandleChart } from "./chart/CandleChart";
 import { DonutChart } from "./chart/DonutChart";
 import { LineChart } from "./chart/LineChart";
 import { CabinetReveal } from "./intro/CabinetReveal";
+import { ClueAssembly } from "./intro/ClueAssembly";
+import { MapPin } from "./intro/MapPin";
+import { NewspaperTear } from "./intro/NewspaperTear";
+import { PaperScale } from "./intro/PaperScale";
+import { TimelineFold } from "./intro/TimelineFold";
 import { MapHatch, MapHatchChina } from "./map/MapHatch";
 
 export { BarChart, CabinetReveal, CandleChart, DonutChart, LineChart, MapHatch, MapHatchChina };
+export { ClueAssembly, MapPin, NewspaperTear, PaperScale, TimelineFold };
 export type { Candle } from "./chart/CandleChart";
 export type { MapHatchData } from "./map/MapHatch";
 
@@ -21,6 +27,11 @@ export const components: Record<string, React.ComponentType> = {
   "map-hatch": MapHatch,
   "map-hatch-china": MapHatchChina,
   "intro-cabinet": CabinetReveal,
+  "intro-newspaper-tear": NewspaperTear,
+  "intro-timeline-fold": TimelineFold,
+  "intro-paper-scale": PaperScale,
+  "intro-map-pin": MapPin,
+  "intro-clue-assembly": ClueAssembly,
 };
 
 export const shots = catalog.map((s) => {
