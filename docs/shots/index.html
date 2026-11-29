@@ -36,6 +36,24 @@
   .copy svg { width: 15px; height: 15px; }
   .card b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
   .missing { display: grid; place-items: center; text-align: center; padding: 24px; color: var(--muted); font-size: 13px; }
+  .card video { cursor: zoom-in; }
+
+  /* Modal xem lớn: chiếm 80% màn hình, video vuông lớn nhất vừa khung, thông tin bên phải (dọc thì xuống dưới) */
+  #zoom { width: 80vw; height: 80vh; max-width: none; max-height: none; padding: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--ink); overflow: hidden; }
+  #zoom[open] { display: flex; }
+  #zoom::backdrop { background: rgb(0 0 0 / 0.7); }
+  #zoom video { height: 100%; max-width: 70%; aspect-ratio: 1 / 1; object-fit: contain; background: #000; flex: none; }
+  .zinfo { flex: 1; min-width: 0; padding: 24px; display: flex; flex-direction: column; gap: 10px; position: relative; overflow-y: auto; }
+  .zinfo b { font-size: 20px; padding-right: 36px; }
+  .zinfo p { margin: 0; color: var(--muted); }
+  .zinfo .foot { padding: 6px 0 0; margin-top: auto; }
+  .zclose { position: absolute; top: 14px; right: 14px; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 8px; background: none; color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; }
+  .zclose:hover { background: var(--hover); }
+  @media (max-aspect-ratio: 5/4) {
+    #zoom[open] { flex-direction: column; }
+    #zoom video { height: 70%; width: auto; max-width: 100%; align-self: center; }
+    .zinfo { width: 100%; }
+  }
 
   .navlink { margin: 0 10px; color: var(--muted); font-size: 14px; text-decoration: none; }
   .navlink:hover { color: var(--ink); }
@@ -79,6 +97,7 @@
   <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
 </aside>
 <main id="grid"></main>
+<dialog id="zoom"></dialog>
 <!-- Tài liệu cho chủ repo. Luật (README.md): đổi quy trình, luật hoặc trường catalog thì sửa cả mục này trong cùng lần sửa. -->
 <section id="doc" hidden>
   <h1>Tài liệu thư viện shot</h1>
@@ -207,6 +226,33 @@ const copy = async (text) => {
   }
 };
 
+const copyBtn = (btn, s) => {
+  btn.onclick = async () => {
+    const ok = await copy(guide(s));
+    btn.innerHTML = ok ? `${ICON.check}<span>Đã chép</span>` : `<span>Không chép được</span>`;
+    setTimeout(() => (btn.innerHTML = `${ICON.copy}<span>Copy</span>`), 1500);
+  };
+};
+
+// Modal xem lớn: <dialog> có sẵn nền mờ, Esc để đóng; bấm ra ngoài khung cũng đóng.
+const zoom = document.getElementById("zoom");
+const openZoom = (s) => {
+  zoom.innerHTML = `
+    <video src="media/${s.id}.mp4" poster="media/${s.id}.jpg" autoplay muted loop playsinline controls></video>
+    <div class="zinfo">
+      <button class="zclose" type="button" aria-label="Đóng">×</button>
+      <b>${s.name}</b>
+      <p>${s.one}</p>
+      <p class="zuse">${s.use}</p>
+      <div class="foot"><span class="id">${s.id}</span><button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button></div>
+    </div>`;
+  copyBtn(zoom.querySelector(".copy"), s);
+  zoom.querySelector(".zclose").onclick = () => zoom.close();
+  zoom.showModal();
+};
+zoom.onclick = (e) => e.target === zoom && zoom.close();
+zoom.onclose = () => (zoom.innerHTML = ""); // dừng video khi đóng
+
 const card = (s) => {
   const el = document.createElement("article");
   el.className = "card";
@@ -217,13 +263,9 @@ const card = (s) => {
       <span class="id">${s.id}</span>
       <button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button>
     </div>`;
-  const btn = el.querySelector(".copy");
-  btn.onclick = async () => {
-    const ok = await copy(guide(s));
-    btn.innerHTML = ok ? `${ICON.check}<span>Đã chép</span>` : `<span>Không chép được</span>`;
-    setTimeout(() => (btn.innerHTML = `${ICON.copy}<span>Copy</span>`), 1500);
-  };
+  copyBtn(el.querySelector(".copy"), s);
   const v = el.querySelector("video");
+  v.onclick = () => openZoom(s);
   // Lỗi tải (hay gặp khi nhiều video tải cùng lúc): file có thì tải lại, không có mới báo chưa render.
   let retry = 0;
   v.addEventListener("error", () =>
