@@ -30,7 +30,9 @@ import { LineChart } from "../../shared/shots";
 
 ### Nhóm Collage 2D trong video ngang và dọc
 
-Năm shot `NewspaperTear`, `TimelineFold`, `PaperScale`, `MapPin` và `ClueAssembly` dùng hình vuông 1080×1080 làm bản mẫu. Khi đặt trực tiếp trong `Sequence`, shot đọc kích thước video và tự thu hình về vùng an toàn. Khung dọc chừa 150 px trên, 400 px dưới và 140 px bên phải ở 1080×1920. Khung ngang chừa lề 5% mỗi cạnh, phần ngoài hình vuông nối màu nền.
+Các shot Collage 2D dùng hình vuông 1080×1080 làm bản mẫu. Khi đặt trực tiếp trong `Sequence`, shot đọc kích thước video và tự thu hình về vùng an toàn. Khung dọc chừa 150 px trên, 400 px dưới và 140 px bên phải ở 1080×1920. Khung ngang chừa lề 5% mỗi cạnh, phần ngoài hình vuông nối màu nền.
+
+`HouseShadow`, `FinePrint`, `PullPin`, `PaperBreakdown` và `PaperSieve` dùng màu xanh dương chung của nhóm, có độ sáng gần màu đỏ gạch của `MapPin`. Mỗi shot tạo một chuyển động chính trong bốn giây đầu rồi giữ kết quả ít nhất một giây.
 
 ```tsx
 import { Sequence, useVideoConfig } from "remotion";

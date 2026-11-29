@@ -7,14 +7,20 @@ import { DonutChart } from "./chart/DonutChart";
 import { LineChart } from "./chart/LineChart";
 import { CabinetReveal } from "./intro/CabinetReveal";
 import { ClueAssembly } from "./intro/ClueAssembly";
+import { FinePrint } from "./intro/FinePrint";
+import { HouseShadow } from "./intro/HouseShadow";
 import { MapPin } from "./intro/MapPin";
 import { NewspaperTear } from "./intro/NewspaperTear";
+import { PaperBreakdown } from "./intro/PaperBreakdown";
 import { PaperScale } from "./intro/PaperScale";
+import { PaperSieve } from "./intro/PaperSieve";
+import { PullPin } from "./intro/PullPin";
 import { TimelineFold } from "./intro/TimelineFold";
 import { MapHatch, MapHatchChina } from "./map/MapHatch";
 
 export { BarChart, CabinetReveal, CandleChart, DonutChart, LineChart, MapHatch, MapHatchChina };
 export { ClueAssembly, MapPin, NewspaperTear, PaperScale, TimelineFold };
+export { FinePrint, HouseShadow, PaperBreakdown, PaperSieve, PullPin };
 export type { Candle } from "./chart/CandleChart";
 export type { MapHatchData } from "./map/MapHatch";
 
@@ -32,6 +38,11 @@ export const components: Record<string, React.ComponentType> = {
   "intro-paper-scale": PaperScale,
   "intro-map-pin": MapPin,
   "intro-clue-assembly": ClueAssembly,
+  "intro-house-shadow": HouseShadow,
+  "intro-fine-print": FinePrint,
+  "intro-pull-pin": PullPin,
+  "intro-paper-breakdown": PaperBreakdown,
+  "intro-paper-sieve": PaperSieve,
 };
 
 export const shots = catalog.map((s) => {

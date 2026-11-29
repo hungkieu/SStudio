@@ -118,5 +118,55 @@
     "use": "Collage 2D để hé lộ bối cảnh, một đồ vật hoặc hình ảnh chốt câu chuyện.",
     "props": "data?: {title?, photo?, photoPosition?, caption?}. Chỉ cần một ảnh, shot tự cắt thành ba mảnh. Mặc định ảnh công trường và chú thích TP.HCM. Tự căn ngang hoặc dọc.",
     "end": "Ba mảnh khớp thành ảnh hoàn chỉnh, có thể đặt một dòng chú thích dưới ảnh."
+  },
+  {
+    "id": "intro-house-shadow",
+    "cat": "Intro",
+    "name": "Căn nhà đổ bóng hóa đơn",
+    "one": "Bóng nhà kéo dài, lộ ba hóa đơn.",
+    "component": "HouseShadow",
+    "use": "Collage 2D nền xanh để minh họa ba khoản chi phí có thể phát sinh khi mua nhà.",
+    "props": "data?: {title?, fees?: [string,string,string]} (mặc định: phí sang tên, sửa chữa, lãi vay)",
+    "end": "Căn nhà cắt từ ảnh và ba mẩu hóa đơn nằm dọc bóng đổ."
+  },
+  {
+    "id": "intro-fine-print",
+    "cat": "Intro",
+    "name": "Kính lúp bắt chữ nhỏ",
+    "one": "Kính lúp phóng to và gạch chân chữ.",
+    "component": "FinePrint",
+    "use": "Collage 2D nền xanh để nhấn một điều khoản hoặc cụm chữ dễ bị bỏ qua.",
+    "props": "data?: {title?, documentTitle?, detailLabel?, detail?, lines?: [string,string,string,string]} (mặc định: hợp đồng vay và cụm lãi suất thả nổi; detail nên ngắn)",
+    "end": "Kính đứng yên ở cụm được phóng to và gạch chân."
+  },
+  {
+    "id": "intro-pull-pin",
+    "cat": "Intro",
+    "name": "Rút chốt, cả khối sụp",
+    "one": "Chốt rời đế, ba khối đổ theo nhau.",
+    "component": "PullPin",
+    "use": "Collage 2D nền xanh để giải thích chuỗi hệ quả khi mất một điều kiện quan trọng.",
+    "props": "data?: {title?, pinLabel?, blocks?: [string,string,string]} (mặc định: dòng tiền, các khối trả nợ, tiến độ, dự án)",
+    "end": "Ba khối đổ nghiêng, nét đứt nối nhãn với chốt đã rút."
+  },
+  {
+    "id": "intro-paper-breakdown",
+    "cat": "Intro",
+    "name": "Tách lớp một con số",
+    "one": "Nhãn tổng bung thành ba lớp giấy.",
+    "component": "PaperBreakdown",
+    "use": "Collage 2D nền xanh để trình bày ba khoản cùng đơn vị tạo nên một tổng.",
+    "props": "data?: {title?, unit?, items?: [{label,value},{label,value},{label,value}]} (value là số tối đa hai chữ số thập phân; mặc định: 120, 22, 8 triệu đồng; tổng tính tự động)",
+    "end": "Nhãn tổng ở trên và ba lớp giấy ghi nhãn, số tiền ở dưới."
+  },
+  {
+    "id": "intro-paper-sieve",
+    "cat": "Intro",
+    "name": "Sàng qua khuôn giấy",
+    "one": "Thẻ đạt lọt khuôn, thẻ khác mắc lại.",
+    "component": "PaperSieve",
+    "use": "Collage 2D nền xanh để giải thích cách lọc hồ sơ hoặc phương án theo một tiêu chí.",
+    "props": "data?: {title?, criterion?, items?: [Item,Item,Item,Item]}, Item = {label: string, pass: boolean, photo?: string} (mặc định: có giấy tờ, Lô B và Lô D đạt)",
+    "end": "Thẻ đạt nằm dưới khuôn, các thẻ còn lại ở trên, tiêu chí ở cuối khung."
   }
 ]

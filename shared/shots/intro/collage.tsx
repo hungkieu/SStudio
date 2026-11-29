@@ -8,6 +8,7 @@ const SIDE = 1080;
 export const collage = {
   ink: `color-mix(in srgb, ${mau.bg} 88%, ${mau.mapInk})`,
   red: `color-mix(in srgb, ${mau.down} 69%, ${mau.bg})`,
+  blue: `color-mix(in srgb, ${mau.series[1]} 69%, ${mau.bg})`,
   paper: `color-mix(in srgb, ${mau.mapInk} 84%, ${mau.ink})`,
   ivory: `color-mix(in srgb, ${mau.mapInk} 52%, white)`,
   serif: '"Times New Roman", "Liberation Serif", "Noto Serif", serif',
@@ -41,13 +42,15 @@ export const paperSurface = (
 export const CollageStage = ({
   children,
   len = 3.85,
+  primary = collage.red,
 }: {
   readonly children: ReactNode;
   readonly len?: number;
+  readonly primary?: string;
 }) => {
   const { width, height } = useVideoConfig();
   const content = (
-    <Khung title="" len={len} background={collage.red}>
+    <Khung title="" len={len} background={primary}>
       {children}
     </Khung>
   );
@@ -64,7 +67,7 @@ export const CollageStage = ({
   const size = Math.min(safeWidth, safeHeight);
 
   return (
-    <AbsoluteFill name="Nền Collage" style={paperSurface(collage.red)}>
+    <AbsoluteFill name="Nền Collage" style={paperSurface(primary)}>
       <div
         style={{
           ...box(
@@ -87,13 +90,15 @@ export const CollageStage = ({
 export const CollageBoard = ({
   children,
   name,
+  primary = collage.red,
 }: {
   readonly children: ReactNode;
   readonly name: string;
+  readonly primary?: string;
 }) => (
   <AbsoluteFill
     name={name}
-    style={{ ...paperSurface(collage.red), overflow: "hidden" }}
+    style={{ ...paperSurface(primary), overflow: "hidden" }}
   >
     {children}
   </AbsoluteFill>

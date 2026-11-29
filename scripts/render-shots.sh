@@ -11,7 +11,8 @@ cp shared/shots/catalog.json docs/shots/catalog.json
 ids=("$@")
 [ ${#ids[@]} -eq 0 ] && read -ra ids <<< "$(node -p 'require("./shared/shots/catalog.json").map((s) => s.id).join(" ")')"
 for id in "${ids[@]}"; do
-  npx remotion render src/index.ts "$id" "$out/$id.mp4" --codec=h264 --pixel-format=yuv420p --crf=20 --muted --log=error
+  # Khung PNG tránh truyền cờ dải màu đầy đủ của JPEG vào video.
+  npx remotion render src/index.ts "$id" "$out/$id.mp4" --image-format=png --codec=h264 --pixel-format=yuv420p --crf=20 --muted --log=error
   npx remotion ffmpeg -y -loglevel error -sseof -0.1 -i "$out/$id.mp4" -frames:v 1 -vf scale=540:-1 -q:v 3 "$out/$id.jpg"
   echo "xong $id"
 done
