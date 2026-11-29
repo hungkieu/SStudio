@@ -1,0 +1,83 @@
+# AGENTS.md
+
+Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dùng để sản xuất video đăng TikTok và YouTube.
+
+## Giao tiếp
+
+- Luôn gắn `[BOT]` vào đầu mọi câu trả lời.
+- Nhãn, ghi chú, tài liệu bằng tiếng Việt. Nội dung video theo ngôn ngữ ghi trong spec của video đó.
+
+## Quy trình
+
+1. Luôn là spec > plan > task. Video mới hoặc thay đổi lớn: cập nhật spec trước, rồi plan, rồi task. Không làm đẹp khi nhịp (bản dựng thô) chưa được duyệt.
+2. Mỗi video một thư mục `videos/NNNN-<slug>/` (đánh số tăng dần):
+
+   | File / thư mục | Nội dung |
+   |---|---|
+   | `SPEC.md` | Mục tiêu, nền tảng đích, thời lượng, ngôn ngữ, hook, CTA, theme |
+   | `script.md` | Kịch bản theo cảnh: thời điểm, lời thoại, hình (ghi nguồn), chữ trên màn hình |
+   | `TASKS.md` | Checklist sản xuất, shot list cần quay, ghi chú duyệt |
+   | `Video.tsx` | Code video + các composition (dọc, ngang, biến thể) |
+   | `assets/` | File của riêng video này (kèm `SOURCES.md`) |
+   | `out/` | File xuất, không commit |
+
+3. Thứ dùng lại cho nhiều video để ở `shared/` (theme, motion, cảnh, footage, audio, brand). Không copy vào từng video. Dùng lại trước, làm mới sau.
+   Shot (cảnh chuyển động dựng sẵn, 1080×1080, 5s) ở `shared/shots/`: chọn shot bằng `shared/shots/catalog.json`, cách dùng và cách tạo shot mới ở `shared/shots/README.md`. Xem ở preview `shots`.
+4. Màu, font, easing, độ dài lấy từ theme/motion chung. Không cứng màu trong cảnh dùng chung.
+5. Mọi thứ chạy local. Không dùng dịch vụ render/sinh media trả phí hay API có key khi chưa được người dùng đồng ý cho video đó.
+6. Git không chứa video, âm thanh; media lưu và sao lưu ngoài git.
+
+## Stack
+
+- Remotion (React) render local, một project ở gốc repo. Node 22+.
+- `ffmpeg`/`ffprobe`: bản brew nếu có, không thì `npx remotion ffmpeg` / `npx remotion ffprobe`.
+- Preview `npm run dev`, kiểm code `npm run lint`.
+- Máy Windows (`admin@192.168.2.105`, repo chép ở `E:\Git\studio-v2`): mọi thao tác qua `bash scripts/win.sh up|push|run|pull`; `push` đồng bộ cả lịch sử git (Windows là repo git, không có remote). Mac là bản gốc, không sửa code trên Windows. Script `.sh` trên Windows chạy bằng `"C:\Program Files\Git\bin\bash.exe"` (`bash` trơn là WSL).
+
+## Thông số xuất (mặc định, spec của video có thể ghi đè)
+
+| Đích | Kích thước | Tỉ lệ | Thời lượng |
+|---|---|---|---|
+| TikTok | 1080×1920 | 9:16 | Theo spec; ưu tiên 15–60s |
+| YouTube Shorts | 1080×1920 | 9:16 | ≤ 3 phút |
+| YouTube video | 1920×1080 (hoặc 3840×2160) | 16:9 | Theo spec |
+
+- Codec: H.264 (High), `yuv420p`, 30 hoặc 60 fps cố định, `-movflags +faststart`. Âm thanh AAC 48 kHz stereo.
+- Độ lớn âm thanh: khoảng −14 LUFS integrated, true peak ≤ −1 dBTP. Giọng đọc phải nghe rõ trên nhạc nền.
+- Tên file: `out/<slug>-<tiktok|shorts|youtube>.mp4`. Thumbnail YouTube: `out/<slug>-thumb.jpg`, 1280×720.
+
+## Bố cục video dọc (9:16)
+
+- Vùng an toàn: chữ và chi tiết quan trọng không nằm trong 150px trên cùng, 400px dưới cùng, 140px mép phải (bị UI TikTok/Shorts che).
+- 1–2 giây đầu phải có hook (chữ hoặc hình gây tò mò). Không mở đầu bằng logo/intro dài.
+- Phụ đề đốt vào video (burn-in): chữ to, viền hoặc nền tương phản, tối đa 2 dòng, dễ đọc trên điện thoại khi tắt tiếng.
+- Không dùng emoji làm thành phần đồ hoạ, trừ khi spec yêu cầu.
+
+## Bản quyền nội dung
+
+- Chỉ dùng nhạc, ảnh, clip, font có quyền dùng (tự tạo, miễn phí bản quyền, hoặc đã mua). Ghi nguồn và giấy phép vào `assets/SOURCES.md`.
+- Không chèn logo, nhân vật, giọng nói giả mạo người thật hoặc thương hiệu khác.
+- Nội dung do AI tạo (giọng, hình) ghi rõ trong `SOURCES.md` để bật nhãn "AI-generated" khi đăng.
+
+## Trước khi báo xong một bản xuất
+
+1. `ffprobe` kiểm kích thước, fps, codec, thời lượng khớp bảng thông số.
+2. Đo loudness (`ebur128` hoặc `loudnorm` print) nằm trong ngưỡng.
+3. Chỉ báo "đã xuất/đã kiểm" khi các bước trên đã thực sự chạy. Chưa chạy thì nói rõ "chưa kiểm".
+
+## Trung thực khi báo cáo
+
+- "Đã viết code/kịch bản" ≠ "đã render" ≠ "đã kiểm". Không trộn lẫn để nghe như đã xong.
+- Không khẳng định một file, một cảnh, một hiệu ứng tồn tại nếu chưa xác nhận trong repo hoặc output.
+- Báo sai trước đó: sửa ngay, nói thẳng "mình đã báo sai".
+- Không tự đăng video lên TikTok/YouTube. Đăng bài luôn do người dùng làm hoặc xác nhận rõ cho từng video.
+
+## Tiết kiệm token
+
+1. Không đọc file video/âm thanh nhị phân. Dùng `ffprobe -v error -show_entries ... -of json` lấy thông tin cần.
+2. Xem hình: trích khung hình nhỏ (`-vf scale=540:-1`), tối đa vài tấm mỗi lần kiểm.
+3. Render dài chạy nền, không chờ trong foreground, không poll file output. Lệnh kiểm tra gộp vào 1 lệnh Bash.
+4. Không đọc lại file vừa sửa. Các tool call độc lập gửi cùng lúc.
+5. Không hỏi những thứ có mặc định hợp lý: chọn mặc định trong file này, ghi 1 dòng "đã chọn X".
+6. Video mới không cần ngữ cảnh phiên hiện tại → đề xuất mở phiên mới. `SPEC.md` + `script.md` + `TASKS.md` phải đủ để phiên mới khỏi đọc lại phiên cũ.
+7. Dùng sub-agent cho việc đọc nhiều, chỉ cần kết luận (đọc link, dò mã nguồn thư viện, xem nhiều still). Yêu cầu trả về kết luận ngắn, không dán nguyên văn.

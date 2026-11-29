@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chart-candle",
+    "cat": "Chart",
+    "name": "Biểu đồ nến",
+    "one": "Nến mọc lần lượt, thẻ giá bám theo.",
+    "component": "CandleChart",
+    "use": "Giá vàng, cổ phiếu, crypto theo phiên; mở cảnh phân tích hoặc chốt diễn biến.",
+    "props": "title, sub, data?: {o,h,l,c}[] (bỏ trống = dữ liệu giả: n=28 nến, start=2650, seed)",
+    "end": "▲/▼ % thay đổi so với nến đầu"
+  },
+  {
+    "id": "chart-line",
+    "cat": "Chart",
+    "name": "Đường giá",
+    "one": "Đường vẽ dần, nhãn giá chạy theo đầu nét.",
+    "component": "LineChart",
+    "use": "Diễn biến một giá trị theo ngày/tuần (giá vàng, tỷ giá, chỉ số).",
+    "props": "title, sub, data?: number[] (bỏ trống = dữ liệu giả: n=30, start=84, seed), decimals=1, color",
+    "end": "▲/▼ % thay đổi so với điểm đầu"
+  },
+  {
+    "id": "chart-bar",
+    "cat": "Chart",
+    "name": "Biểu đồ cột",
+    "one": "Cột mọc từ đáy, nhấn cột cao nhất.",
+    "component": "BarChart",
+    "use": "So sánh 3–10 mục (tháng, quý, nhóm) và chỉ ra mục cao nhất.",
+    "props": "title, sub, data: {label,value}[], unit (dòng chốt), color, highlight",
+    "end": "Cao nhất: <label> · <value> <unit>"
+  },
+  {
+    "id": "chart-donut",
+    "cat": "Chart",
+    "name": "Biểu đồ tròn",
+    "one": "Vòng donut vẽ liền, nhấn phần lớn nhất.",
+    "component": "DonutChart",
+    "use": "Cơ cấu, tỷ trọng, thị phần (2–6 phần).",
+    "props": "title, sub, data: {label,value}[] (value tương đối, tự quy ra %; phần đầu mảng được nhấn)",
+    "end": "Giữa vòng: % + tên phần đầu mảng"
+  }
+]

@@ -1,0 +1,45 @@
+node_modules/
+dist/
+.env
+.DS_Store
+videos/*/out/
+/out/
+__pycache__/
+
+# Ghi chú riêng và log sản xuất chỉ giữ trên máy
+videos/*/TASKS.local.md
+videos/**/*.log
+videos/**/tts-log.txt
+
+# Skill bên thứ ba: không commit (giấy phép, dung lượng). Cài lại bằng scripts/setup-skills.sh
+.claude/skills/*
+!.claude/skills/studio/
+!.claude/skills/knowledge-storytelling/
+
+# Không đẩy video, âm thanh lên git. Lưu và sao lưu riêng (xem docs/WORKFLOW.md mục 4)
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+# ngoại lệ: clip test tự tạo 0.7MB, template cần nó để build
+!shared/footage/demo-luoi-ngang-01.mp4
+
+# Ảnh tham khảo (chụp bài báo, chart người dùng gửi): chỉ để đọc, không vào video, có thể có bản quyền
+videos/*/assets/tham-khao-*
+
+# Khoá OAuth + công cụ đăng YouTube (scripts/dang-youtube.ps1): không commit
+.youtube/
+
+# Chứng chỉ tự ký của trang thu âm (scripts/thu-am.mjs)
+.thu-am/
+
+# Thư mục tải lên Gemini web (scripts/gemini-prompt.mjs tạo lại được)
+videos/*/gemini/

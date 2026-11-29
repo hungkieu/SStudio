@@ -1,0 +1,2 @@
+# Mọi file text lưu và checkout bằng LF, kể cả trên Windows (tránh diff cả file vì CRLF)
+* text=auto eol=lf

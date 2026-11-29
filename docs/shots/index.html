@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shot Studio</title>
+<!-- Trang chỉ để xem. Danh sách shot đọc từ catalog.json (scripts/render-shots.sh chép từ shared/shots/). Hướng dẫn: shared/shots/README.md -->
+<style>
+  :root {
+    --bg: #f6f6f4; --side: #efefeb; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --hover: #e4e4de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d12; --side: #101319; --card: #13161d; --ink: #e8e9ec; --muted: #8b909a; --line: #232733; --hover: #1a1e27; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  main, #doc { min-width: 0; } /* cột grid không bị bảng/khối code nong rộng */
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+
+  aside { background: var(--side); border-right: 1px solid var(--line); padding: 28px 14px; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 20px; }
+  aside h1 { margin: 0 10px; font-size: 19px; letter-spacing: -0.3px; }
+  nav { display: flex; flex-direction: column; gap: 2px; }
+  nav button { display: flex; justify-content: space-between; align-items: center; width: 100%; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+  nav button:hover { background: var(--hover); }
+  nav button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  nav button span { font-size: 12px; opacity: 0.6; font-variant-numeric: tabular-nums; }
+
+  main { padding: 28px 24px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); align-content: start; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .card video, .missing { width: 100%; aspect-ratio: 1 / 1; display: block; background: #000; object-fit: cover; }
+  .card p { margin: 0; padding: 12px 14px 0; font-size: 14px; color: var(--muted); }
+  .foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px 14px; }
+  .id { font: 12px/1 ui-monospace, Menlo, monospace; background: var(--hover); color: var(--muted); padding: 5px 8px; border-radius: 6px; }
+  .copy { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: none; color: var(--ink); font: 13px/1 inherit; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+  .copy:hover { background: var(--hover); }
+  .copy svg { width: 15px; height: 15px; }
+  .card b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
+  .missing { display: grid; place-items: center; text-align: center; padding: 24px; color: var(--muted); font-size: 13px; }
+
+  .docbtn { margin-top: auto; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: none; color: var(--ink); font: inherit; padding: 8px 10px; border-radius: 8px; cursor: pointer; text-align: left; }
+  .docbtn:hover { background: var(--hover); }
+  .docbtn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .docbtn svg { width: 16px; height: 16px; flex: none; }
+
+  #doc { max-width: 820px; padding: 32px 24px 64px; line-height: 1.65; }
+  #doc h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.4px; }
+  #doc .lead { color: var(--muted); margin: 0 0 8px; }
+  #doc h2 { font-size: 19px; margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+  #doc ul, #doc ol { padding-left: 22px; margin: 8px 0; }
+  #doc li { margin: 4px 0; }
+  #doc code { font: 13px ui-monospace, Menlo, monospace; background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+  #doc pre { font: 12.5px/1.55 ui-monospace, Menlo, monospace; background: var(--side); border: 1px solid var(--line); border-radius: 10px; padding: 14px; overflow-x: auto; white-space: pre-wrap; }
+  #doc .tbl { overflow-x: auto; }
+  #doc table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0; }
+  #doc th, #doc td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  #doc th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  #doc .note { background: var(--side); border: 1px solid var(--line); border-left: 3px solid var(--ink); border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
+
+  /* Điện thoại: sidebar thành thanh trên, nhóm cuộn ngang */
+  @media (max-width: 720px) {
+    body { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 20px 16px 12px; gap: 12px; }
+    aside h1 { margin: 0; }
+    nav { flex-direction: row; overflow-x: auto; gap: 6px; }
+    nav button { width: auto; flex: none; gap: 8px; border: 1px solid var(--line); border-radius: 999px; }
+    main { padding: 16px; }
+    .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
+    #doc { padding: 20px 16px 48px; }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Shot Studio</h1>
+  <nav id="filters"></nav>
+  <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
+</aside>
+<main id="grid"></main>
+<!-- Tài liệu cho chủ repo. Luật (README.md): đổi quy trình, luật hoặc trường catalog thì sửa cả mục này trong cùng lần sửa. -->
+<section id="doc" hidden>
+  <h1>Tài liệu thư viện shot</h1>
+  <p class="lead">Trang này dành cho bạn. Nó ghi agent được dặn những gì, theo luật nào, làm theo quy trình nào. Agent không có bước nào nằm ngoài trang này: khi đổi quy trình, agent phải sửa cả trang này trong cùng lần sửa.</p>
+
+  <h2>1. Agent đọc chỉ dẫn từ đâu</h2>
+  <p>Đầu mỗi phiên, agent tự nạp <code>AGENTS.md</code> (qua <code>CLAUDE.md</code>). Trong đó có một dòng trỏ tới thư viện shot. Khi việc có dính tới shot, agent đọc tiếp <code>README.md</code>, rồi chọn shot bằng <code>catalog.json</code>. Agent không mở code từng shot, để đỡ tốn token.</p>
+  <div class="tbl"><table>
+    <tr><th>File</th><th>Ai đọc, khi nào</th><th>Nội dung</th></tr>
+    <tr><td><code>AGENTS.md</code></td><td>Mọi agent, mỗi phiên</td><td>Luật chung của repo, cộng một dòng trỏ về thư viện shot</td></tr>
+    <tr><td><code>shared/shots/README.md</code></td><td>Agent khi dùng hoặc tạo shot</td><td>Cách dùng, 6 bước tạo shot, luật viết code shot</td></tr>
+    <tr><td><code>shared/shots/catalog.json</code></td><td>Agent, trang này, nút Copy</td><td>Danh sách shot. Đây là nguồn duy nhất, mục 7 hiện nguyên nội dung</td></tr>
+    <tr><td><code>shared/shots/index.ts</code></td><td>Code</td><td>Cửa import duy nhất, nối id với component</td></tr>
+    <tr><td><code>shared/shots/chung.tsx</code></td><td>Code</td><td>Bảng màu, khung nền kèm tiêu đề, định dạng số kiểu Việt Nam</td></tr>
+    <tr><td><code>shared/shots/&lt;nhóm&gt;/&lt;Tên&gt;.tsx</code></td><td>Code</td><td>Từng shot, ví dụ <code>chart/LineChart.tsx</code></td></tr>
+    <tr><td><code>scripts/render-shots.sh</code></td><td>Agent chạy</td><td>Render video và ảnh bìa cho trang này (mục 5)</td></tr>
+    <tr><td><code>src/Root.tsx</code></td><td>Remotion</td><td>Tự đăng ký mọi shot có trong catalog, không sửa tay</td></tr>
+    <tr><td><code>docs/shots/index.html</code></td><td>Bạn</td><td>Trang này: thư viện và tài liệu</td></tr>
+  </table></div>
+
+  <h2>2. Nút Copy dán gì cho agent</h2>
+  <p>Mỗi thẻ có một nút Copy. Nội dung chép ra được dựng hoàn toàn từ <code>catalog.json</code>, nên shot thêm sau tự có nút này. Ví dụ với shot đầu tiên, đây đúng là chữ sẽ vào clipboard:</p>
+  <pre id="docPrompt"></pre>
+
+  <h2>3. Khi agent dùng shot trong video</h2>
+  <ol>
+    <li>Chọn shot theo trường "Dùng khi" trong catalog.</li>
+    <li>Import từ <code>shared/shots</code> và đặt trong một <code>&lt;Sequence&gt;</code> dài 150 khung.</li>
+    <li>Truyền số thật qua prop <code>data</code>. <b>Không dùng dữ liệu giả trong video thật.</b> Dữ liệu giả (khi bỏ trống <code>data</code>) chỉ để xem thử.</li>
+    <li><b>Không sửa code shot khi dùng.</b> Thiếu tuỳ biến thì thêm prop mới có giá trị mặc định, để các video đang dùng shot đó không bị đổi.</li>
+    <li>Video dọc 9:16: đặt shot trong khung vuông 1080×1080 cách mép trên 420px, tức nằm trong vùng an toàn. Cần dài hơn 5 giây thì giữ khung cuối bằng <code>Freeze</code>.</li>
+  </ol>
+
+  <h2>4. Khi agent tạo shot mới</h2>
+  <ol>
+    <li><b>Kiểm catalog trước.</b> Có shot gần giống thì thêm prop cho shot đó, không tạo shot mới.</li>
+    <li>Chép shot gần nhất làm điểm xuất phát.</li>
+    <li><b>Đặt tên:</b> file và component là tiếng Anh tả đúng hình (<code>GaugeMeter</code>), id là <code>&lt;nhóm&gt;-&lt;tên&gt;</code> (<code>chart-gauge</code>). Dùng lại nhóm đã có nếu được.</li>
+    <li>Viết code theo luật bên dưới.</li>
+    <li>Đăng ký: thêm vào <code>index.ts</code> và thêm một mục vào <code>catalog.json</code>.</li>
+    <li><b>Kiểm rẻ trước, render sau:</b> chạy <code>npm run lint</code>, xem 2–3 khung hình nhỏ, ổn rồi mới render và mở trang này xem thẻ.</li>
+  </ol>
+  <p><b>Luật bắt buộc khi viết shot:</b></p>
+  <ul>
+    <li>Luôn 1080×1080 (vuông), 5 giây, 30 khung/giây.</li>
+    <li>Mọi prop có giá trị mặc định, nên shot để trơn vẫn render đẹp. Số liệu đi qua prop <code>data</code>.</li>
+    <li>Dữ liệu giả sinh bằng <code>random(seed)</code>: lần nào render cũng ra cùng một hình. Không dùng số ngẫu nhiên thật.</li>
+    <li>Màu, khung tiêu đề, định dạng số lấy từ <code>chung.tsx</code>. Easing và hiệu ứng nảy lấy từ <code>shared/motion.ts</code>. Không tự đặt màu hay đường cong riêng.</li>
+    <li>Kết shot bằng một điểm nhấn (nảy, đổi màu, dòng chốt), rồi giữ yên ít nhất 1 giây.</li>
+    <li>Không để chữ đè chữ.</li>
+    <li>Đầu file đúng 3 dòng chú thích: id và tên, một câu tả chuyển động, dòng trỏ về catalog và README.</li>
+  </ul>
+  <p><b>Thông tin phải điền vào catalog khi tạo shot:</b></p>
+  <div class="tbl"><table>
+    <tr><th>Trường</th><th>Ý nghĩa</th><th>Hiện ở đâu</th></tr>
+    <tr><td><code>id</code></td><td><code>&lt;nhóm&gt;-&lt;tên&gt;</code>, cũng là tên file video</td><td>Tag trên thẻ, nút Copy</td></tr>
+    <tr><td><code>cat</code></td><td>Nhóm</td><td>Sidebar</td></tr>
+    <tr><td><code>name</code></td><td>Tên tiếng Việt</td><td>Thẻ</td></tr>
+    <tr><td><code>one</code></td><td>Một câu tả chuyển động, dưới 50 ký tự</td><td>Thẻ, nút Copy</td></tr>
+    <tr><td><code>component</code></td><td>Tên export để import</td><td>Nút Copy</td></tr>
+    <tr><td><code>use</code></td><td>Khi nào dùng</td><td>Nút Copy, agent chọn shot</td></tr>
+    <tr><td><code>props</code></td><td>Tên prop, kiểu <code>data</code>, giá trị mặc định</td><td>Nút Copy</td></tr>
+    <tr><td><code>end</code></td><td>Khung cuối hiện gì</td><td>Nút Copy</td></tr>
+  </table></div>
+
+  <h2>5. Việc tự động và những gì không vào git</h2>
+  <ul>
+    <li><code>bash scripts/render-shots.sh</code>: không truyền id thì render mọi shot trong catalog. Mỗi shot ra <code>docs/shots/media/&lt;id&gt;.mp4</code> và ảnh bìa <code>&lt;id&gt;.jpg</code> (khung cuối, rộng 540px). Lệnh này cũng chép <code>catalog.json</code> sang trang.</li>
+    <li><b>File mp4 không vào git</b>, theo luật repo không đưa video lên git. Clone repo về thì phải chạy lại lệnh render. Ảnh bìa jpg thì có trong git.</li>
+    <li><code>src/Root.tsx</code> tự đăng ký shot từ catalog. Nếu catalog có id mà <code>index.ts</code> chưa có component, Remotion báo lỗi ngay, không lỗi âm thầm.</li>
+    <li>Trang này đọc <code>catalog.json</code> mỗi lần mở, nên phải mở qua preview <code>shots</code> (localhost:8091), không mở thẳng file.</li>
+  </ul>
+
+  <h2>6. Luật chung của repo cũng áp dụng cho shot</h2>
+  <p>Các luật sau lấy từ <code>AGENTS.md</code>:</p>
+  <ul>
+    <li><b>Báo cáo trung thực:</b> "đã viết code", "đã render" và "đã kiểm" là ba việc khác nhau. Chỉ báo "đã kiểm" khi đã thật sự xem khung hình.</li>
+    <li>Mọi thứ chạy trên máy. Không dùng dịch vụ trả phí hay API có key khi chưa được bạn đồng ý.</li>
+    <li>Chỉ dùng font, hình, nhạc có quyền dùng. Không dùng logo hay thương hiệu của người khác. Không dùng emoji làm đồ hoạ.</li>
+    <li>Không tự đăng video lên TikTok hay YouTube.</li>
+    <li>Việc có mặc định hợp lý thì agent tự chọn và ghi một dòng "đã chọn X", không hỏi lại. Việc cần chọn bằng mắt hoặc tai thì agent làm sẵn nhiều bản rồi hỏi bạn một lần.</li>
+  </ul>
+
+  <h2>7. Danh sách shot đúng như agent thấy</h2>
+  <p>Bảng này đọc trực tiếp từ <code>catalog.json</code>, nên luôn khớp với thông tin agent nhận được.</p>
+  <div class="tbl"><table id="docCatalog"></table></div>
+</section>
+
+<script>
+const ALL = "Tất cả";
+const grid = document.getElementById("grid");
+const filters = document.getElementById("filters");
+let active = ALL;
+
+const ICON = {
+  copy: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
+  check: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`,
+};
+
+// Hướng dẫn dán cho agent: dựng hoàn toàn từ catalog.json nên shot mới tự có, không phải viết tay.
+const guide = (s) => `Dùng shot "${s.id}" (${s.name}) của thư viện shot studio-v2 trong video.
+- Chuyển động: ${s.one}
+- Dùng khi: ${s.use}
+- Import: import { ${s.component} } from "<đường dẫn tới>/shared/shots";
+- Props: ${s.props}
+- Khung cuối: ${s.end}
+- Shot 1080×1080, 5s (150 khung @30fps). Mẫu:
+  <Sequence from={…} durationInFrames={150}>
+    <${s.component} title="…" sub="…" data={…} />
+  </Sequence>
+- Truyền số thật qua \`data\`, không dùng dữ liệu giả trong video thật. Không sửa code shot; thiếu tuỳ biến thì thêm prop theo shared/shots/README.md.
+- Đặt vào video 9:16 hoặc giữ lâu hơn 5s: xem mục "Dùng shot trong video" trong shared/shots/README.md.`;
+
+// navigator.clipboard cần trang chạy qua localhost/https; mở bằng file:// thì dùng cách cũ.
+const copy = async (text) => {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const t = Object.assign(document.createElement("textarea"), { value: text });
+    document.body.append(t);
+    t.select();
+    const ok = document.execCommand("copy");
+    t.remove();
+    return ok;
+  }
+};
+
+const card = (s) => {
+  const el = document.createElement("article");
+  el.className = "card";
+  el.innerHTML = `
+    <video src="media/${s.id}.mp4" poster="media/${s.id}.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <p><b>${s.name}</b>${s.one}</p>
+    <div class="foot">
+      <span class="id">${s.id}</span>
+      <button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button>
+    </div>`;
+  const btn = el.querySelector(".copy");
+  btn.onclick = async () => {
+    const ok = await copy(guide(s));
+    btn.innerHTML = ok ? `${ICON.check}<span>Đã chép</span>` : `<span>Không chép được</span>`;
+    setTimeout(() => (btn.innerHTML = `${ICON.copy}<span>Copy</span>`), 1500);
+  };
+  const v = el.querySelector("video");
+  // Lỗi tải (hay gặp khi nhiều video tải cùng lúc): file có thì tải lại, không có mới báo chưa render.
+  let retry = 0;
+  v.addEventListener("error", () =>
+    fetch(v.src, { method: "HEAD" }).then((r) => {
+      if (r.ok && retry++ < 3) setTimeout(() => v.load(), 300 * retry);
+      else if (!r.ok) v.outerHTML = `<div class="missing">Chưa render<br>${s.id}</div>`;
+    }),
+  );
+  return el;
+};
+
+const doc = document.getElementById("doc");
+const docBtn = document.getElementById("docBtn");
+const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+
+// Hai màn: thư viện (mặc định) và tài liệu (#doc).
+const render = () => {
+  const isDoc = location.hash === "#doc";
+  grid.hidden = isDoc;
+  doc.hidden = !isDoc;
+  docBtn.setAttribute("aria-pressed", isDoc);
+  grid.replaceChildren(...SHOTS.filter((s) => active === ALL || s.cat === active).map(card));
+  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", !isDoc && b.dataset.cat === active));
+  if (isDoc && SHOTS.length) {
+    document.getElementById("docPrompt").textContent = guide(SHOTS[0]);
+    document.getElementById("docCatalog").innerHTML =
+      `<tr><th>id</th><th>Component</th><th>Dùng khi</th><th>Props</th><th>Khung cuối</th></tr>` +
+      SHOTS.map((s) => `<tr><td><code>${esc(s.id)}</code></td><td><code>${esc(s.component)}</code></td><td>${esc(s.use)}</td><td>${esc(s.props)}</td><td>${esc(s.end)}</td></tr>`).join("");
+  }
+};
+docBtn.onclick = () => { location.hash = "doc"; };
+addEventListener("hashchange", render);
+
+let SHOTS = [];
+fetch("catalog.json")
+  .then((r) => r.json())
+  .then((list) => {
+    SHOTS = list;
+    [ALL, ...new Set(SHOTS.map((s) => s.cat))].forEach((c) => {
+      const b = document.createElement("button");
+      b.dataset.cat = c;
+      b.innerHTML = `${c}<span>${c === ALL ? SHOTS.length : SHOTS.filter((s) => s.cat === c).length}</span>`;
+      b.onclick = () => {
+        active = c;
+        if (location.hash) history.pushState(null, "", location.pathname + location.search);
+        render();
+      };
+      filters.append(b);
+    });
+    render();
+  })
+  .catch(() => {
+    grid.innerHTML = `<p class="missing" style="aspect-ratio:auto">Không đọc được catalog.json. Chạy bash scripts/render-shots.sh và mở trang qua preview "shots".</p>`;
+  });
+</script>
+</body>
+</html>
