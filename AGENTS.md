@@ -33,7 +33,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 - Remotion (React) render local, một project ở gốc repo. Node 22+.
 - `ffmpeg`/`ffprobe`: bản brew nếu có, không thì `npx remotion ffmpeg` / `npx remotion ffprobe`.
 - Preview `npm run dev`, kiểm code `npm run lint`.
-- Máy Windows (`admin@192.168.2.105`, repo chép ở `E:\Git\studio-v2`): mọi thao tác qua `bash scripts/win.sh up|push|run|pull`; `push` đồng bộ cả lịch sử git (Windows là repo git, không có remote). Mac là bản gốc, không sửa code trên Windows. Script `.sh` trên Windows chạy bằng `"C:\Program Files\Git\bin\bash.exe"` (`bash` trơn là WSL).
+- Máy Windows (`admin@192.168.2.105`, repo ở `E:\Git\studio-v2`): mọi thao tác qua `bash scripts/win.sh up|push|run|pull`. Code đồng bộ qua GitHub (`origin`): `push` = Mac push rồi Windows `pull --ff-only`, `pull` = Mac `pull --ff-only`; media chép qua ssh. Sửa trên Windows thì commit và push từ phiên đăng nhập trên máy đó (qua ssh không có quyền push). Script `.sh` trên Windows chạy bằng `"C:\Program Files\Git\bin\bash.exe"` (`bash` trơn là WSL).
 
 ## Thông số xuất (mặc định, spec của video có thể ghi đè)
 
