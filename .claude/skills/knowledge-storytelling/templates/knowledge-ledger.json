@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Trong ví dụ giả định, mỗi lần giảm 40% tính trên mức giá ngay trước lần giảm.",
+      "mechanism": "Nhân giá với 0,6 ở mỗi lần giảm.",
+      "evidence": "Giá giả định đi từ 100 đến 60 rồi 36.",
+      "figures": ["40% mỗi lần", "36 trên mức ban đầu 100"],
+      "assumptions_and_limits": ["Ví dụ giả định", "Mỗi lần có mẫu số khác nhau"],
+      "sources": ["S01"],
+      "priority": "CORE",
+      "locations": ["B01"],
+      "checks": [
+        {"before": {"text": "40%", "block_id": "B01"}},
+        {
+          "before": {"text": "tính trên giá ngay trước đó", "block_id": "B01"},
+          "after": {"text": "tính từ mức giá vừa có", "block_id": "B01"},
+          "reason": "Diễn đạt lại cùng mốc tính. S01 ghi phép tính."
+        }
+      ]
+    }
+  ]
+}

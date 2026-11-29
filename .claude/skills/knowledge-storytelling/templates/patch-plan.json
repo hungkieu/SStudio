@@ -1,0 +1,17 @@
+{
+  "base_sha256": "<SHA-256 của tệp gốc>",
+  "patches": [
+    {
+      "id": "P01",
+      "block_id": "B01",
+      "severity": "P1",
+      "original": "Lần giảm thứ hai tính trên giá ngay trước đó.",
+      "replacement": "Lần thứ hai giảm 40% tính từ mức giá vừa có.",
+      "issue": "Câu chưa nói lần thứ hai giảm bao nhiêu.",
+      "reason": "Đặt tỷ lệ và mốc tính trong cùng câu.",
+      "preserve": ["K01"],
+      "sources": ["S01"],
+      "neighbors": ["B02"]
+    }
+  ]
+}

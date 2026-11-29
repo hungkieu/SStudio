@@ -13,14 +13,10 @@
       "port": 8080
     },
     {
-      "name": "shots",
-      "runtimeExecutable": "python3",
+      "name": "docs",
+      "runtimeExecutable": "node",
       "runtimeArgs": [
-        "-m",
-        "http.server",
-        "8091",
-        "--directory",
-        "docs/shots"
+        "scripts/docs-server.mjs"
       ],
       "port": 8091
     }

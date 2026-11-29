@@ -27,7 +27,8 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src shared && tsc",
-    "win": "bash scripts/win.sh"
+    "win": "bash scripts/win.sh",
+    "docs": "node scripts/docs-server.mjs"
   },
   "allowScripts": {
     "esbuild": false

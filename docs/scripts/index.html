@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kịch bản</title>
+<!-- Trang chỉ để xem. Dữ liệu đọc từ videos/ qua scripts/docs-server.mjs (/api/videos). Hướng dẫn cho agent: videos/README.md -->
+<style>
+  :root {
+    --bg: #f6f6f4; --side: #efefeb; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --hover: #e4e4de;
+    --s-ytuong: #8b909a; --s-kichban: #3b82f6; --s-dung: #d97706; --s-xuat: #16a34a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d12; --side: #101319; --card: #13161d; --ink: #e8e9ec; --muted: #8b909a; --line: #232733; --hover: #1a1e27; --s-kichban: #60a5fa; --s-dung: #f59e0b; --s-xuat: #22c55e; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  main, #view, #doc { min-width: 0; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+
+  aside { background: var(--side); border-right: 1px solid var(--line); padding: 28px 14px; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 20px; }
+  aside h1 { margin: 0 10px; font-size: 19px; letter-spacing: -0.3px; }
+  nav { display: flex; flex-direction: column; gap: 2px; }
+  nav button { display: flex; justify-content: space-between; align-items: center; width: 100%; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+  nav button:hover { background: var(--hover); }
+  nav button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  nav button span { font-size: 12px; opacity: 0.6; font-variant-numeric: tabular-nums; }
+  .navlink { margin: 0 10px; color: var(--muted); font-size: 14px; text-decoration: none; }
+  .navlink:hover { color: var(--ink); }
+
+  .btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: none; color: var(--ink); font: 14px/1 inherit; padding: 8px 10px; border-radius: 8px; cursor: pointer; text-align: left; }
+  .btn:hover { background: var(--hover); }
+  .btn svg { width: 16px; height: 16px; flex: none; }
+  .docbtn { margin-top: auto; }
+  .docbtn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  main { padding: 28px 24px 40px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); align-content: start; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: inherit; }
+  .card:hover { border-color: var(--muted); }
+  .card b { font-size: 16px; line-height: 1.35; }
+  .card p { margin: 0; color: var(--muted); font-size: 14px; }
+  .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+  .id { font: 12px/1 ui-monospace, Menlo, monospace; background: var(--hover); color: var(--muted); padding: 5px 8px; border-radius: 6px; }
+  .st { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--c); }
+  .st::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .empty { grid-column: 1 / -1; color: var(--muted); max-width: 560px; }
+
+  #view, #doc { max-width: 860px; padding: 32px 24px 64px; line-height: 1.65; }
+  #view header { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+  #view h1, #doc h1 { font-size: 28px; margin: 0; letter-spacing: -0.4px; line-height: 1.25; }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+  .tabs button { border: 0; background: none; color: var(--muted); font: 14px/1 inherit; padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+  .tabs button:hover { background: var(--hover); }
+  .tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+  .md h2, #doc h2 { font-size: 19px; margin: 30px 0 8px; }
+  #doc h2 { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .md h3 { font-size: 16px; margin: 24px 0 6px; }
+  .md h4 { font-size: 15px; margin: 18px 0 4px; }
+  .md p { margin: 8px 0; }
+  .md ul, .md ol, #doc ul, #doc ol { padding-left: 22px; margin: 8px 0; }
+  .md li, #doc li { margin: 4px 0; }
+  .md li.task { list-style: none; margin-left: -20px; }
+  .md code, #doc code { font: 13px ui-monospace, Menlo, monospace; background: var(--hover); padding: 1px 5px; border-radius: 4px; }
+  .md pre, #doc pre { font: 12.5px/1.55 ui-monospace, Menlo, monospace; background: var(--side); border: 1px solid var(--line); border-radius: 10px; padding: 14px; overflow-x: auto; white-space: pre-wrap; }
+  .tbl { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 8px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  #doc .lead { color: var(--muted); margin: 8px 0; }
+
+  @media (max-width: 720px) {
+    body { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 20px 16px 12px; gap: 12px; }
+    aside h1, .navlink { margin: 0; }
+    nav { flex-direction: row; overflow-x: auto; gap: 6px; }
+    nav button { width: auto; flex: none; gap: 8px; border: 1px solid var(--line); border-radius: 999px; }
+    main { padding: 16px; }
+    .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
+    #view, #doc { padding: 20px 16px 48px; }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Kịch bản</h1>
+  <nav id="filters"></nav>
+  <a class="navlink" href="/shots/">Thư viện shot →</a>
+  <button id="docBtn" class="btn docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Hướng dẫn</button>
+</aside>
+<main id="grid"></main>
+<section id="view" hidden></section>
+
+<!-- Hướng dẫn cho chủ repo. Luật (videos/README.md): đổi quy trình, mẫu file hoặc trường SPEC thì sửa cả mục này trong cùng lần sửa. -->
+<section id="doc" hidden>
+  <h1>Hướng dẫn trang kịch bản</h1>
+  <p class="lead">Trang này dành cho bạn. Nó ghi lại những gì agent được dặn khi viết kịch bản: để file ở đâu, viết theo mẫu nào, dừng ở bước nào. Agent không có bước nào nằm ngoài trang này: khi đổi quy trình, agent phải sửa cả trang này trong cùng lần sửa.</p>
+
+  <h2>1. Quy trình: kịch bản trước, hình sau</h2>
+  <ol>
+    <li><b>Bạn kể ý tưởng.</b> Agent tạo thư mục video mới với <code>SPEC.md</code>, <code>script.md</code>, <code>TASKS.md</code>, rồi dừng lại để bạn đọc trên trang này.</li>
+    <li><b>Bạn duyệt hoặc góp ý.</b> Agent sửa kịch bản cho tới khi bạn ưng. Ghi chú duyệt nằm ở <code>TASKS.md</code>.</li>
+    <li><b>Bạn bảo dựng hình.</b> Mở một kịch bản, bấm <b>Copy lệnh dựng hình</b> rồi dán cho agent. <b>Agent không tự dựng hình khi bạn chưa bảo.</b></li>
+    <li>Agent dựng <code>Video.tsx</code>, ưu tiên dùng shot có sẵn, rồi xuất và kiểm theo luật trong <code>AGENTS.md</code>. Agent không tự đăng video.</li>
+  </ol>
+  <p>Câu mẫu để giao ý tưởng mới (bấm để chép):</p>
+  <pre id="newPrompt" style="cursor:pointer" title="Bấm để chép"></pre>
+
+  <h2>2. Thư mục và file của một video</h2>
+  <p>Mỗi video là một thư mục <code>videos/NNNN-&lt;slug&gt;/</code>. <code>NNNN</code> là số tăng dần 4 chữ số (số lớn nhất đang có cộng 1). <code>slug</code> là tên ngắn tiếng Việt không dấu, nối bằng gạch ngang, ví dụ <code>videos/0001-gia-vang-2026/</code>.</p>
+  <div class="tbl"><table>
+    <tr><th>File</th><th>Tạo ở bước</th><th>Nội dung</th></tr>
+    <tr><td><code>SPEC.md</code></td><td>Kịch bản</td><td>Tiêu đề, tóm tắt, nền tảng, thời lượng, ngôn ngữ, hook, CTA, theme. Trang lấy thông tin thẻ từ đây.</td></tr>
+    <tr><td><code>script.md</code></td><td>Kịch bản</td><td>Kịch bản chia theo cụm: thời điểm, lời, hình, chữ trên màn hình, âm thanh.</td></tr>
+    <tr><td><code>TASKS.md</code></td><td>Kịch bản</td><td>Việc cần làm, tư liệu cần tìm hoặc quay, ghi chú duyệt.</td></tr>
+    <tr><td><code>research.md</code>, <code>story-map.md</code>, <code>ledger.json</code>, <code>review.md</code></td><td>Kịch bản, chỉ bài cần nghiên cứu hoặc video dài</td><td>Hồ sơ của skill <code>knowledge-storytelling</code>: nguồn, mạch kể, các ý cốt lõi phải giữ, báo cáo phản biện.</td></tr>
+    <tr><td><code>Video.tsx</code></td><td>Dựng hình</td><td>Code video Remotion.</td></tr>
+    <tr><td><code>assets/</code> + <code>assets/SOURCES.md</code></td><td>Dựng hình</td><td>Hình, nhạc, tư liệu riêng của video kèm nguồn và giấy phép.</td></tr>
+    <tr><td><code>out/</code></td><td>Xuất</td><td>File video xuất ra. Không vào git.</td></tr>
+  </table></div>
+
+  <h2>3. Mẫu file agent phải theo</h2>
+  <p><b>SPEC.md.</b> Trang đọc dòng tiêu đề <code>#</code> và các dòng <code>- Tên: giá trị</code>. Thẻ hiện ba trường <b>Tóm tắt</b>, <b>Nền tảng</b>, <b>Thời lượng</b>, nên phải giữ đúng tên ba trường này.</p>
+  <pre>
+# Giá vàng 2026 tăng vì đâu
+
+- Tóm tắt: Ba lý do giá vàng lập đỉnh, kể bằng biểu đồ.
+- Nền tảng: TikTok
+- Thời lượng: 45s
+- Ngôn ngữ: Tiếng Việt
+- Hook: Vàng vừa lên đỉnh, nhưng lý do không phải lạm phát.
+- CTA: Theo dõi để xem phần 2.
+- Theme: tối, vàng nhấn
+
+## Mục tiêu
+…</pre>
+  <p><b>script.md.</b> Mỗi cụm có một dòng đánh dấu ẩn <code>&lt;!-- block:B01 --&gt;</code>, để sau này sửa đúng một cụm mà không đụng phần khác. Có dùng shot thì ghi id shot ở dòng Hình.</p>
+  <pre>
+# Kịch bản: Giá vàng 2026 tăng vì đâu
+
+&lt;!-- block:B01 --&gt;
+## B01 · 0:00–0:03 · Hook
+- **Lời:** Vàng vừa lên đỉnh, nhưng lý do không phải lạm phát.
+- **Hình:** shot `chart-line`, giá vàng 30 ngày (nguồn: SJC).
+- **Chữ:** VÀNG LẬP ĐỈNH
+- **Âm thanh:** nhịp trống nhẹ</pre>
+
+  <h2>4. Trạng thái trên thẻ</h2>
+  <p>Không ai ghi tay trạng thái. Trang tự suy ra từ những file đang có trong thư mục:</p>
+  <div class="tbl"><table>
+    <tr><th>Trạng thái</th><th>Khi nào</th></tr>
+    <tr><td><span class="st" style="--c:var(--s-ytuong)">Ý tưởng</span></td><td>Mới có <code>SPEC.md</code></td></tr>
+    <tr><td><span class="st" style="--c:var(--s-kichban)">Kịch bản</span></td><td>Có <code>script.md</code>, chưa có <code>Video.tsx</code></td></tr>
+    <tr><td><span class="st" style="--c:var(--s-dung)">Đang dựng</span></td><td>Có <code>Video.tsx</code></td></tr>
+    <tr><td><span class="st" style="--c:var(--s-xuat)">Đã xuất</span></td><td><code>out/</code> có file mp4</td></tr>
+  </table></div>
+
+  <h2>5. Agent đọc chỉ dẫn từ đâu</h2>
+  <div class="tbl"><table>
+    <tr><th>File</th><th>Ai đọc, khi nào</th><th>Nội dung</th></tr>
+    <tr><td><code>AGENTS.md</code></td><td>Mọi agent, mỗi phiên</td><td>Luật chung, cộng một dòng trỏ tới <code>videos/README.md</code></td></tr>
+    <tr><td><code>videos/README.md</code></td><td>Agent khi tạo hoặc sửa kịch bản, khi dựng hình</td><td>Cách đặt thư mục, mẫu file, điểm dừng, cách dựng hình</td></tr>
+    <tr><td><code>.claude/skills/knowledge-storytelling/</code></td><td>Agent khi chủ đề cần nghiên cứu, giải thích kiến thức, hoặc video dài</td><td>Quy trình nghiên cứu, dựng mạch, biên tập, phản biện</td></tr>
+    <tr><td><code>scripts/docs-server.mjs</code></td><td>Preview <code>docs</code></td><td>Server chỉ chạy trên máy bạn (127.0.0.1:8091), chỉ đọc. Trang này lấy danh sách từ <code>/api/videos</code> mỗi lần mở, nên kịch bản mới hiện ngay.</td></tr>
+  </table></div>
+
+  <h2>6. Luật chung của repo áp dụng cho kịch bản</h2>
+  <ul>
+    <li>Luôn đi theo thứ tự spec, rồi kịch bản, rồi task. Chưa duyệt nhịp thì không làm đẹp.</li>
+    <li>Hình, nhạc, tư liệu phải có quyền dùng và ghi nguồn trong <code>assets/SOURCES.md</code>. Không giả mạo người thật hay thương hiệu.</li>
+    <li>Số liệu trong kịch bản phải có nguồn. Không dùng số giả trong video thật.</li>
+    <li>Video, âm thanh và thư mục <code>out/</code> không vào git.</li>
+    <li>Không tự đăng video lên TikTok hay YouTube.</li>
+  </ul>
+</section>
+
+<script>
+const ST = {
+  ytuong: ["Ý tưởng", "--s-ytuong"],
+  kichban: ["Kịch bản", "--s-kichban"],
+  dung: ["Đang dựng", "--s-dung"],
+  xuat: ["Đã xuất", "--s-xuat"],
+};
+const ALL = "all";
+const $ = (id) => document.getElementById(id);
+const grid = $("grid"), view = $("view"), doc = $("doc"), filters = $("filters"), docBtn = $("docBtn");
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const pill = (s) => `<span class="st" style="--c:var(${ST[s][1]})">${ST[s][0]}</span>`;
+const ICON_COPY = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`;
+
+// Lệnh dán cho agent. Đổi chữ ở đây thì sửa cả videos/README.md nếu nghĩa thay đổi.
+const NEW_PROMPT = `Viết kịch bản mới theo videos/README.md (chưa dựng hình).
+Ý tưởng: …
+Nền tảng, thời lượng: …`;
+const buildPrompt = (v) => `Dựng hình cho videos/${v.id}/ (${v.title}). Kịch bản script.md đã duyệt. Làm theo mục "Dựng hình" trong videos/README.md.`;
+
+const copy = async (text) => {
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch {
+    const t = Object.assign(document.createElement("textarea"), { value: text });
+    document.body.append(t); t.select();
+    const ok = document.execCommand("copy"); t.remove(); return ok;
+  }
+};
+const flash = async (el, text, label) => {
+  const ok = await copy(text);
+  const old = el.innerHTML;
+  el.innerHTML = ok ? "Đã chép" : "Không chép được";
+  setTimeout(() => (el.innerHTML = label ?? old), 1500);
+};
+
+// ponytail: markdown tối giản (tiêu đề, đoạn, danh sách, ô tick, bảng, code, **đậm**, `code`), đủ cho mẫu trong videos/README.md; cần hơn thì thay bằng thư viện marked.
+const md = (src) => {
+  const out = [];
+  let para = [], list = null, table = null, pre = null;
+  const inline = (t) => esc(t).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+  const flush = () => {
+    if (para.length) out.push(`<p>${para.map(inline).join("<br>")}</p>`);
+    if (list) out.push(`<${list.tag}>${list.items.join("")}</${list.tag}>`);
+    if (table) out.push(`<div class="tbl"><table>${table.map((r, i) => `<tr>${r.map((c) => `<${i ? "td" : "th"}>${inline(c)}</${i ? "td" : "th"}>`).join("")}</tr>`).join("")}</table></div>`);
+    para = []; list = null; table = null;
+  };
+  for (const line of src.replace(/<!--[\s\S]*?-->/g, "").split("\n")) {
+    if (pre !== null) {
+      if (line.startsWith("```")) { out.push(`<pre>${esc(pre)}</pre>`); pre = null; } else pre += line + "\n";
+      continue;
+    }
+    let m;
+    if (line.startsWith("```")) { flush(); pre = ""; }
+    else if ((m = line.match(/^(#{1,4})\s+(.*)/))) { flush(); const n = Math.min(m[1].length + 1, 4); out.push(`<h${n}>${inline(m[2])}</h${n}>`); }
+    else if ((m = line.match(/^\s*([-*]|\d+\.)\s+(.*)/))) {
+      const tag = /\d/.test(m[1]) ? "ol" : "ul";
+      if (!list || list.tag !== tag) { flush(); list = { tag, items: [] }; }
+      const t = m[2].match(/^\[([ xX])\]\s+(.*)/);
+      list.items.push(t ? `<li class="task"><input type="checkbox" disabled ${t[1] === " " ? "" : "checked"}> ${inline(t[2])}</li>` : `<li>${inline(m[2])}</li>`);
+    }
+    else if (line.trim().startsWith("|")) {
+      if (!table) { flush(); table = []; }
+      const cells = line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      if (!cells.every((c) => /^:?-+:?$/.test(c))) table.push(cells);
+    }
+    else if (!line.trim()) flush();
+    else { if (list || table) flush(); para.push(line); }
+  }
+  if (pre !== null) out.push(`<pre>${esc(pre)}</pre>`);
+  flush();
+  return out.join("");
+};
+
+let VIDEOS = [], active = ALL;
+
+const card = (v) => `<a class="card" href="#v=${encodeURIComponent(v.id)}">
+  <div class="row"><span class="id">${esc(v.id.slice(0, 4))}</span>${pill(v.status)}</div>
+  <b>${esc(v.title)}</b>
+  ${v.fields["Tóm tắt"] ? `<p>${esc(v.fields["Tóm tắt"])}</p>` : ""}
+  <div class="row">${[v.fields["Nền tảng"], v.fields["Thời lượng"]].filter(Boolean).map(esc).join(" · ")}</div>
+</a>`;
+
+// Thứ tự tab: ba file chính trước, hồ sơ khác sau.
+const ORDER = ["script.md", "SPEC.md", "TASKS.md"];
+const tabName = (f) => ({ "script.md": "Kịch bản", "SPEC.md": "Spec", "TASKS.md": "Việc cần làm" })[f] || f.replace(/\.md$/, "");
+
+const showVideo = async (id, file) => {
+  const v = VIDEOS.find((x) => x.id === id);
+  if (!v) { view.innerHTML = `<p>Không thấy <code>${esc(id)}</code>.</p>`; return; }
+  const docs = [...v.docs].sort((a, b) => ((ORDER.indexOf(a) + 1) || 99) - ((ORDER.indexOf(b) + 1) || 99));
+  file = docs.includes(file) ? file : docs[0];
+  view.innerHTML = `<header>
+      <a class="navlink" style="margin:0" href="#">← Tất cả kịch bản</a>
+      <div class="row"><span class="id">${esc(v.id)}</span>${pill(v.status)}<span>${[v.fields["Nền tảng"], v.fields["Thời lượng"]].filter(Boolean).map(esc).join(" · ")}</span></div>
+      <h1>${esc(v.title)}</h1>
+      <div><button class="btn" id="buildCopy" type="button" title="Chép lệnh giao agent dựng hình cho kịch bản này">${ICON_COPY}<span>Copy lệnh dựng hình</span></button></div>
+      <div class="tabs">${docs.map((f) => `<button type="button" data-f="${esc(f)}" aria-pressed="${f === file}">${esc(tabName(f))}</button>`).join("")}</div>
+    </header><div class="md" id="mdBody">Đang tải…</div>`;
+  $("buildCopy").onclick = (e) => flash(e.currentTarget, buildPrompt(v));
+  view.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => (location.hash = `v=${encodeURIComponent(v.id)}&f=${encodeURIComponent(b.dataset.f)}`)));
+  if (!file) { $("mdBody").textContent = "Thư mục chưa có file .md nào."; return; }
+  const r = await fetch(`/videos/${encodeURIComponent(v.id)}/${encodeURIComponent(file)}`);
+  $("mdBody").innerHTML = r.ok ? md(await r.text()) : "Không đọc được file.";
+};
+
+// Ba màn: danh sách (mặc định), một kịch bản (#v=<id>&f=<file>), hướng dẫn (#doc).
+const render = () => {
+  const h = new URLSearchParams(location.hash.slice(1));
+  const mode = location.hash === "#doc" ? "doc" : h.get("v") ? "view" : "list";
+  grid.hidden = mode !== "list"; view.hidden = mode !== "view"; doc.hidden = mode !== "doc";
+  docBtn.setAttribute("aria-pressed", mode === "doc");
+  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", mode === "list" && b.dataset.s === active));
+  if (mode === "view") showVideo(h.get("v"), h.get("f"));
+  const list = VIDEOS.filter((v) => active === ALL || v.status === active);
+  grid.innerHTML = list.length ? list.map(card).join("")
+    : `<div class="empty"><p>${VIDEOS.length ? "Không có kịch bản ở trạng thái này." : "Chưa có kịch bản nào."}</p><p>Kể ý tưởng cho agent, ví dụ:</p><pre class="md" style="white-space:pre-wrap">${esc(NEW_PROMPT)}</pre><p>Xem thêm ở mục Hướng dẫn.</p></div>`;
+};
+
+$("newPrompt").textContent = NEW_PROMPT;
+$("newPrompt").onclick = (e) => flash(e.currentTarget, NEW_PROMPT, esc(NEW_PROMPT));
+docBtn.onclick = () => (location.hash = "doc");
+addEventListener("hashchange", render);
+
+fetch("/api/videos")
+  .then((r) => r.json())
+  .then((list) => {
+    VIDEOS = list;
+    [ALL, ...Object.keys(ST)].forEach((s) => {
+      const b = document.createElement("button");
+      b.dataset.s = s;
+      b.innerHTML = `${s === ALL ? "Tất cả" : ST[s][0]}<span>${s === ALL ? list.length : list.filter((v) => v.status === s).length}</span>`;
+      b.onclick = () => { active = s; if (location.hash) history.pushState(null, "", location.pathname); render(); };
+      filters.append(b);
+    });
+    render();
+  })
+  .catch(() => {
+    grid.innerHTML = `<p class="empty">Không đọc được /api/videos. Mở trang qua preview "docs" (npm run docs), không mở thẳng file.</p>`;
+  });
+</script>
+</body>
+</html>

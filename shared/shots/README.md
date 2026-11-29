@@ -6,7 +6,7 @@ Shot là cảnh chuyển động dựng sẵn, dùng lại được: **1080×108
 - `index.ts`: cửa vào duy nhất. Import mọi shot từ đây.
 - `chung.tsx`: phần dùng chung (`mau`, `Khung`, `so`, `tab`, vùng biểu đồ `X0 X1 Y0 Y1`).
 - `<cat>/<Ten>.tsx`: code từng shot, ví dụ `chart/CandleChart.tsx`.
-- Xem thử: preview `shots` (trang `docs/shots/`).
+- Xem thử: preview `docs` (`http://localhost:8091/shots/`).
 
 ## Dùng shot trong video
 
@@ -72,7 +72,7 @@ Thay dữ liệu qua prop `data` theo danh mục. Khi thay ảnh, dùng URL từ
 6. **Kiểm rẻ trước, render sau:**
    - `npm run lint`.
    - Xem 2–3 khung: `npx remotion still src/index.ts <id> /tmp/a.png --frame=60 --scale=0.4` (thêm khung ~90 và 149).
-   - Ổn rồi mới chạy `bash scripts/render-shots.sh <id>`, rồi mở preview `shots` xem thẻ.
+   - Ổn rồi mới chạy `bash scripts/render-shots.sh <id>`, rồi mở preview `docs` (`/shots/`) xem thẻ.
 
 ## Giữ tài liệu cho chủ repo
 

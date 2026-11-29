@@ -37,6 +37,8 @@
   .card b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
   .missing { display: grid; place-items: center; text-align: center; padding: 24px; color: var(--muted); font-size: 13px; }
 
+  .navlink { margin: 0 10px; color: var(--muted); font-size: 14px; text-decoration: none; }
+  .navlink:hover { color: var(--ink); }
   .docbtn { margin-top: auto; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: none; color: var(--ink); font: inherit; padding: 8px 10px; border-radius: 8px; cursor: pointer; text-align: left; }
   .docbtn:hover { background: var(--hover); }
   .docbtn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
@@ -60,7 +62,7 @@
   @media (max-width: 720px) {
     body { grid-template-columns: 1fr; }
     aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 20px 16px 12px; gap: 12px; }
-    aside h1 { margin: 0; }
+    aside h1, .navlink { margin: 0; }
     nav { flex-direction: row; overflow-x: auto; gap: 6px; }
     nav button { width: auto; flex: none; gap: 8px; border: 1px solid var(--line); border-radius: 999px; }
     main { padding: 16px; }
@@ -73,6 +75,7 @@
 <aside>
   <h1>Shot Studio</h1>
   <nav id="filters"></nav>
+  <a class="navlink" href="/scripts/">Kịch bản →</a>
   <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
 </aside>
 <main id="grid"></main>
@@ -146,7 +149,7 @@
     <li><code>bash scripts/render-shots.sh</code>: không truyền id thì render mọi shot trong catalog. Mỗi shot ra <code>docs/shots/media/&lt;id&gt;.mp4</code> và ảnh bìa <code>&lt;id&gt;.jpg</code> (khung cuối, rộng 540px). Lệnh này cũng chép <code>catalog.json</code> sang trang.</li>
     <li><b>File mp4 không vào git</b>, theo luật repo không đưa video lên git. Clone repo về thì phải chạy lại lệnh render. Ảnh bìa jpg thì có trong git.</li>
     <li><code>src/Root.tsx</code> tự đăng ký shot từ catalog. Nếu catalog có id mà <code>index.ts</code> chưa có component, Remotion báo lỗi ngay, không lỗi âm thầm.</li>
-    <li>Trang này đọc <code>catalog.json</code> mỗi lần mở, nên phải mở qua preview <code>shots</code> (localhost:8091), không mở thẳng file.</li>
+    <li>Trang này đọc <code>catalog.json</code> mỗi lần mở, nên phải mở qua preview <code>docs</code> (localhost:8091/shots/), không mở thẳng file.</li>
   </ul>
 
   <h2>6. Luật chung của repo cũng áp dụng cho shot</h2>
@@ -273,7 +276,7 @@ fetch("catalog.json")
     render();
   })
   .catch(() => {
-    grid.innerHTML = `<p class="missing" style="aspect-ratio:auto">Không đọc được catalog.json. Chạy bash scripts/render-shots.sh và mở trang qua preview "shots".</p>`;
+    grid.innerHTML = `<p class="missing" style="aspect-ratio:auto">Không đọc được catalog.json. Chạy bash scripts/render-shots.sh và mở trang qua preview "docs".</p>`;
   });
 </script>
 </body>
