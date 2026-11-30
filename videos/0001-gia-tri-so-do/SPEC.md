@@ -1,14 +1,16 @@
 # Một cuốn sổ đỏ tạo ra giá trị như thế nào?
 
-- Tóm tắt: Sau Luật Đất đai 1993, lựa chọn cây trồng hé lộ một giá trị của quyền sử dụng đất.
+- Tóm tắt: Hai thửa đất giống nhau. Bạn sẽ trả thêm cho điều gì khi biết một thửa có sổ?
 - Loạt: Nobel Kinh tế 1993
 - Nền tảng: YouTube, video ngang 16:9
-- Thời lượng: 20–22 phút mỗi tập, nhắm 21 phút
-- Giọng: Một người dẫn, tiếng Việt tự nhiên, giải thích bằng quyết định cụ thể
+- Thời lượng: 20–22 phút, nhắm 21 phút
+- Giọng: Người dẫn mời người xem ra giá, sau đó đổi vai giữa người sử dụng, người thuê và ngân hàng
 - Ngôn ngữ: Tiếng Việt
-- Khán giả: Người xem phổ thông ở Việt Nam
-- Hook dự kiến: Một cuốn sổ đỏ liên quan gì đến quyết định trồng cây cà phê?
+- Khán giả: Người xem phổ thông ở Việt Nam, khoảng 25–45 tuổi
+- Hook: Cùng con đường, cùng diện tích, hai thửa cạnh nhau. Chỉ một chủ đất đặt được cuốn sổ lên bàn. Bạn đổi giá nào?
+- CTA: Quay lại lời trả giá ban đầu và chỉ ra khoản lợi cụ thể đáng để trả thêm
+- Theme: Giải thích kinh tế bằng một thửa đất, một cuốn sổ và các quyết định có thể quan sát
 
 ## Mục tiêu
 
-Theo một hộ cân nhắc trồng cây lâu năm để giải thích hai giá trị có thể có của giấy chứng nhận: yên tâm thu hoạch và dùng quyền sử dụng đất để vay. Đối chiếu lựa chọn cây trồng ở Việt Nam những năm 1990 với dữ liệu vay ở từng ngân hàng năm 2004. Trường hợp nhà ở tại Argentina giúp kiểm tra cách giải thích trong một bối cảnh khác.
+Người xem lần được từ quyền được ghi nhận và thực thi tới bốn kết quả có điều kiện: dám cải tạo đất, bớt tốn công xác minh, có thêm cách huy động vốn, đưa đất tới người dùng phù hợp. Phân biệt giá tài sản, khoản nợ và của cải thực. Dữ liệu lịch sử Việt Nam kiểm tra từng cơ chế. Hai lời trả giá đầu tập là giả định, không dùng để định giá đất hay hướng dẫn giao dịch ngày nay.

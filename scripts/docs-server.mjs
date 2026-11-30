@@ -1,9 +1,14 @@
 // Server trang xem local (preview `docs`, cổng 8091): docs/ ở gốc (/shots/, /scripts/), cộng thư mục videos/ chỉ đọc.
 //   /api/videos               danh sách videos/NNNN-*/: tiêu đề + trường trong SPEC.md, file .md có sẵn, trạng thái
 //   /videos/<NNNN-slug>/<f>.md  nội dung một file .md
+//   /api/3d                   shared/3d/catalog.json (danh mục asset Blender, trang /shots/#3d)
+//   /api/subs?url=&langs=     tải phụ đề YouTube bằng yt-dlp (trang /downsub/), trả về nội dung .vtt
 // Chỉ nghe 127.0.0.1. Đọc mỗi lần gọi nên kịch bản mới hiện ngay, không cần bước dựng.
 import { createServer } from "node:http";
-import { readFile, readdir } from "node:fs/promises";
+import { execFile } from "node:child_process";
+import { existsSync } from "node:fs";
+import { mkdtemp, readFile, readdir, rm } from "node:fs/promises";
+import { homedir, tmpdir } from "node:os";
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -12,6 +17,9 @@ const DOCS = join(ROOT, "docs");
 const VIDEOS = join(ROOT, "videos");
 const PORT = Number(process.env.PORT || 8091);
 const TYPES = { ".html": "text/html", ".json": "application/json", ".md": "text/plain", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".css": "text/css", ".js": "text/javascript" };
+
+// Mac: ~/.local/bin/yt-dlp; Windows/khác: yt-dlp trong PATH hoặc biến YTDLP.
+const YTDLP = process.env.YTDLP || [join(homedir(), ".local/bin/yt-dlp")].find(existsSync) || "yt-dlp";
 
 const ls = (d) => readdir(d).catch(() => []);
 
@@ -39,6 +47,29 @@ const inside = (base, rel) => {
   return p.startsWith(base + sep) ? p : null;
 };
 
+// Tải sub vào thư mục tạm rồi xoá. Tham số truyền dạng mảng (không qua shell) nên url lạ không chạy được lệnh.
+const subs = async (url, langs) => {
+  if (!/^https?:\/\//.test(url)) throw Object.assign(new Error("URL phải bắt đầu bằng http(s)://"), { code: 400 });
+  const dir = await mkdtemp(join(tmpdir(), "downsub-"));
+  try {
+    // node chính là runtime giải JS challenge của YouTube; -i: một ngôn ngữ lỗi (thường 429 ở bản tự dịch) không làm hỏng cả lượt.
+    const args = ["--js-runtimes", `node:${process.execPath}`, "-i", "--skip-download", "--no-playlist", "--write-subs", "--write-auto-subs", "--sub-format", "vtt/best", "--sub-langs", langs || "vi,en", "-o", "%(title).80B.%(ext)s", "-P", dir, url];
+    // mã thoát số = yt-dlp đã chạy (lỗi nằm trong stderr); còn lại là không chạy được hoặc quá giờ
+    const log = await new Promise((ok, fail) =>
+      execFile(YTDLP, args, { timeout: 120_000 }, (e, out, err) =>
+        e && typeof e.code !== "number" ? fail(Object.assign(new Error(`Không chạy được yt-dlp (${YTDLP}): ${e.code || "quá 120s"}`), { code: 502 })) : ok(err)),
+    );
+    const files = (await ls(dir)).filter((f) => f.endsWith(".vtt"));
+    // có -i thì lỗi tải sub thành WARNING "Unable to download video subtitles"
+    const errors = log.split("\n").filter((l) => l.startsWith("ERROR") || l.includes("Unable to download video subtitles"));
+    const hint = errors.some((l) => l.includes("429")) ? "\nYouTube đang giới hạn IP này (429). Đợi 15–60 phút rồi thử lại." : "";
+    if (!files.length && errors.length) throw Object.assign(new Error(errors.join("\n") + hint), { code: 502 });
+    return { errors, files: await Promise.all(files.map(async (name) => ({ name, lang: name.split(".").at(-2), text: await readFile(join(dir, name), "utf8") }))) };
+  } finally {
+    rm(dir, { recursive: true, force: true });
+  }
+};
+
 const send = (res, code, body, type = "text/plain") => {
   res.writeHead(code, { "content-type": `${type}; charset=utf-8`, "cache-control": "no-store" });
   res.end(body);
@@ -52,6 +83,14 @@ createServer(async (req, res) => {
       const ids = (await ls(VIDEOS)).filter((d) => /^\d{4}-/.test(d)).sort().reverse();
       return send(res, 200, JSON.stringify(await Promise.all(ids.map(video))), "application/json");
     }
+    if (path === "/api/3d") return send(res, 200, await readFile(join(ROOT, "shared/3d/catalog.json")), "application/json");
+    if (path === "/api/subs") {
+      const q = new URL(req.url, "http://x").searchParams;
+      return subs(q.get("url") || "", q.get("langs")).then(
+        (r) => send(res, 200, JSON.stringify(r), "application/json"),
+        (e) => send(res, e.code || 500, e.message),
+      );
+    }
     if (path.startsWith("/videos/")) {
       const p = path.endsWith(".md") && inside(VIDEOS, path.slice(8));
       return p ? send(res, 200, await readFile(p)) : send(res, 404, "Chỉ đọc được file .md trong videos/");
@@ -63,5 +102,5 @@ createServer(async (req, res) => {
   } catch {
     send(res, 404, "Không có");
   }
-}).listen(PORT, "127.0.0.1", () => console.log(`docs: http://localhost:${PORT}/scripts/ và /shots/`));
+}).listen(PORT, "127.0.0.1", () => console.log(`docs: http://localhost:${PORT}/scripts/, /shots/, /downsub/`));
 // ponytail: không hỗ trợ Range, video vẫn phát và lặp được trên Chrome; Safari cần tua thì thêm Range.

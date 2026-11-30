@@ -1,0 +1,169 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Số hộ sản xuất gỗ xẻ trong mẫu",
+      "mechanism": "Hỏi ở các xã nhiều người trồng keo, gồm nơi gần và xa thị trường.",
+      "evidence": "mười chín hộ sản xuất gỗ để xẻ",
+      "figures": [
+        "19",
+        "306"
+      ],
+      "assumptions_and_limits": [
+        "19 trong 306 hộ, không đại diện mọi hộ cả nước."
+      ],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mười chín hộ sản xuất gỗ để xẻ",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "claim": "Số xã nêu từng trở ngại",
+      "mechanism": "Mỗi cuộc thảo luận có thể nêu nhiều lý do.",
+      "evidence": "mười bảy ô đã có màu",
+      "figures": [
+        "17/18",
+        "16/18",
+        "1/18"
+      ],
+      "assumptions_and_limits": [
+        "17/18 xã thiên tai; 16/18 xã thiếu tiền; 1/18 xã giấy tờ chưa rõ."
+      ],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B04"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mười bảy ô đã có màu",
+            "block_id": "B04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "claim": "Hai phương án ở Bến Hải cho giá trị quy đổi khác nhau",
+      "mechanism": "Quy đổi dòng tiền về cùng giá trị theo năm ở suất chiết khấu 7%.",
+      "evidence": "sáu trăm chín mươi ba",
+      "figures": [
+        "280",
+        "693",
+        "5",
+        "10"
+      ],
+      "assumptions_and_limits": [
+        "280 và 693 USD/ha/năm cho chu kỳ 5 và 10 năm; ngoài thời gian còn khác mật độ."
+      ],
+      "sources": [
+        "S08"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B07"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "sáu trăm chín mươi ba",
+            "block_id": "B07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "claim": "Chi phí và đầu ra có thể cản việc kéo dài chu kỳ",
+      "mechanism": "Chở gỗ lớn có thể cần mở lối qua đất nhà bên.",
+      "evidence": "mở đường tạm qua lô keo của người khác",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Tư liệu một xã; sẵn lòng kéo dài chu kỳ là ý định."
+      ],
+      "sources": [
+        "S05",
+        "S06"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mở đường tạm qua lô keo của người khác",
+            "block_id": "B08"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "claim": "So các thửa của cùng một người tại Ghana",
+      "mechanism": "Quyền quay lại phụ thuộc vào nguồn phân đất và vị trí cộng đồng.",
+      "evidence": "Thời gian chênh lệch vượt hai năm",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Nhóm giữ chức vụ truyền thống; nghiên cứu quan sát."
+      ],
+      "sources": [
+        "S03"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B10"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Thời gian chênh lệch vượt hai năm",
+            "block_id": "B10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "claim": "Khung thể chế và phép đối chiếu tại Việt Nam",
+      "mechanism": "Thông tin quy hoạch giúp doanh nghiệp tính trước điều kiện kinh doanh.",
+      "evidence": "mức đầu tư cao hơn",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Nghiên cứu đo số vốn, không đo thời gian hoãn mua máy."
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S07"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mức đầu tư cao hơn",
+            "block_id": "B11"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Quy trình lịch sử xác định quyền sử dụng cho hộ",
+      "mechanism": "Cùng xác nhận ranh và công khai hồ sơ giúp người khác tra được.",
+      "evidence": "đất đai thuộc sở hữu toàn dân",
+      "figures": [
+        "1993"
+      ],
+      "assumptions_and_limits": [
+        "Giai đoạn cải cách 1993."
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B02"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "đất đai thuộc sở hữu toàn dân",
+            "block_id": "B02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "claim": "Giải năm 1993 và ý của North",
+      "mechanism": "Luật pháp, tập quán và thực thi định hình động cơ.",
+      "evidence": "cùng Robert Fogel nhận giải Nobel Kinh tế",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Kết quả khảo sát Việt Nam là công trình của Đỗ và Iyer."
+      ],
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "cùng Robert Fogel nhận giải Nobel Kinh tế",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "claim": "So thay đổi cơ cấu cây trồng của hai nhóm tỉnh",
+      "mechanism": "Trừ hai mức thay đổi qua hai kỳ khảo sát.",
+      "evidence": "năm phẩy sáu điểm phần trăm",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Không phải chênh giá đất; tiến độ cấp giấy không ngẫu nhiên."
+      ],
+      "sources": [
+        "S04"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "năm phẩy sáu điểm phần trăm",
+            "block_id": "B05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "claim": "Chưa thấy tín dụng tăng rõ ở nơi cấp giấy rộng hơn",
+      "mechanism": "So các chỉ tiêu vay ở cùng hai kỳ.",
+      "evidence": "số liệu chưa cho thấy nơi cấp nhiều giấy đã tăng vay rõ hơn",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Không suy rộng kết quả qua mọi thời kỳ."
+      ],
+      "sources": [
+        "S04"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "số liệu chưa cho thấy nơi cấp nhiều giấy đã tăng vay rõ hơn",
+            "block_id": "B05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "claim": "Có giấy và đã vay tại từng ngân hàng năm 2004",
+      "mechanism": "So hộ có giấy và chưa có giấy; mô hình điều chỉnh ở bảng 9 cột 2.",
+      "evidence": "tám phẩy tám điểm phần trăm",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Hộ có thể tự chọn đi làm giấy; chưa cô lập tác động nhân quả."
+      ],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "tám phẩy tám điểm phần trăm",
+            "block_id": "B08"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "claim": "Đầu tư nhà ở gắn với giấy trong trường hợp Argentina",
+      "mechanism": "Chậm cấp giấy một phần do tranh tụng của chủ đất cũ.",
+      "evidence": "mười lăm điểm phần trăm",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Đo chất lượng mái tại lúc khảo sát; không biết nguồn tiền xây từng nhà."
+      ],
+      "sources": [
+        "S06"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mười lăm điểm phần trăm",
+            "block_id": "B05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "claim": "Tin có nhắc giấy tờ liên hệ với giá chào cao hơn.",
+      "mechanism": "Người bán có thể báo hiệu căn cứ chứng minh quyền.",
+      "evidence": "bảy phẩy hai phần trăm",
+      "figures": [
+        "2.954 tin, 1998–2001",
+        "7,2%"
+      ],
+      "assumptions_and_limits": [
+        "Chỉ đo giá chào và thông tin tự khai trong tin nhà đô thị TP.HCM."
+      ],
+      "sources": [
+        "S07"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "bảy phẩy hai phần trăm",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "claim": "Giảm công xác minh có thể tạo giá trị thực.",
+      "mechanism": "Kết quả ghi nhận có thể được nhiều người dùng lại.",
+      "evidence": "chi phí giao dịch",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Tình huống đi tìm nhân chứng là minh họa; chưa đo số giờ tiết kiệm."
+      ],
+      "sources": [
+        "S02",
+        "S07",
+        "S09"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B06"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "chi phí giao dịch",
+            "block_id": "B06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "claim": "Nợ vay và của cải ròng là hai đại lượng khác nhau.",
+      "mechanism": "Khi giải ngân, tiền mặt và nợ gốc cùng tăng.",
+      "evidence": "một khoản nợ gốc một trăm triệu",
+      "figures": [
+        "100 triệu đồng"
+      ],
+      "assumptions_and_limits": [
+        "Khoản vay và máy bơm là ví dụ giả định."
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B07"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "một khoản nợ gốc một trăm triệu",
+            "block_id": "B07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "claim": "Cho thuê có thể đưa quyền canh tác đến hộ có khả năng sử dụng tốt hơn.",
+      "mechanism": "Ghép đất với lao động và thiết bị khi hai bên tin vào thỏa thuận.",
+      "evidence": "có xu hướng thuê thêm đất",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Bằng chứng chọn lọc hộ thuê; chưa đo sản lượng gia tăng của cùng một thửa."
+      ],
+      "sources": [
+        "S03",
+        "S08",
+        "S09"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B09"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "có xu hướng thuê thêm đất",
+            "block_id": "B09"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "claim": "Tăng giá chào và của cải cả cộng đồng cần được đo riêng.",
+      "mechanism": "Giá tài sản có thể phản ánh lợi ích tương lai; tiền chuyển giữa hai người khác sản phẩm ròng tăng thêm.",
+      "evidence": "hai món của cải độc lập",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Thí dụ tăng giá cả xóm là phép thử suy luận."
+      ],
+      "sources": [
+        "S02",
+        "S07"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "hai món của cải độc lập",
+            "block_id": "B11"
+          }
+        }
+      ]
+    }
+  ]
+}

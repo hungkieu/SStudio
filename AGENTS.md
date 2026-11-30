@@ -23,6 +23,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 
 3. Thứ dùng lại cho nhiều video để ở `shared/` (theme, motion, cảnh, footage, audio, brand). Không copy vào từng video. Dùng lại trước, làm mới sau.
    Shot (cảnh chuyển động dựng sẵn, 1080×1080, 5s) ở `shared/shots/`: chọn shot bằng `shared/shots/catalog.json`, cách dùng và cách tạo shot mới ở `shared/shots/README.md`. Xem ở preview `docs` (`/shots/`).
+   Asset 3D làm trong Blender (mô hình, nhân vật, chuyển động): chọn bằng `shared/3d/catalog.json`, cách thêm ở `shared/3d/README.md`. File `.blend` nằm trên máy Windows, không vào git. Xem ở preview `docs` (`/shots/#3d`).
    Kịch bản viết trước, dựng hình sau (chỉ khi người dùng yêu cầu): cách đặt thư mục, mẫu file, điểm dừng ở `videos/README.md`. Người dùng đọc kịch bản ở preview `docs` (`/scripts/`).
 4. Màu, font, easing, độ dài lấy từ theme/motion chung. Không cứng màu trong cảnh dùng chung.
 5. Mọi thứ chạy local. Không dùng dịch vụ render/sinh media trả phí hay API có key khi chưa được người dùng đồng ý cho video đó.

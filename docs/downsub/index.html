@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải phụ đề</title>
+<!-- Tải sub YouTube qua /api/subs (scripts/docs-server.mjs gọi yt-dlp). Đổi .vtt sang .srt/.txt ngay trong trang, không cần ffmpeg. -->
+<style>
+  :root { --bg: #f6f6f4; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --hover: #e4e4de; --err: #dc2626; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d12; --card: #13161d; --ink: #e8e9ec; --muted: #8b909a; --line: #232733; --hover: #1a1e27; --err: #f87171; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; display: flex; flex-direction: column; gap: 16px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.4px; }
+  .navlink { color: var(--muted); font-size: 14px; text-decoration: none; margin-left: 12px; }
+  .navlink:hover { color: var(--ink); }
+  form { display: grid; grid-template-columns: 1fr 140px auto; gap: 8px; }
+  input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; min-width: 0; }
+  .btn { border: 1px solid var(--line); background: none; color: var(--ink); font: 14px/1 inherit; padding: 9px 12px; border-radius: 8px; cursor: pointer; }
+  .btn:hover { background: var(--hover); }
+  .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .btn:disabled { opacity: 0.5; cursor: wait; }
+  .hint, #msg { color: var(--muted); font-size: 13px; margin: 0; }
+  #msg.err { color: var(--err); white-space: pre-wrap; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card b { word-break: break-word; }
+  .row { display: flex; gap: 6px; flex-wrap: wrap; }
+  pre { margin: 0; font: 12.5px/1.55 ui-monospace, Menlo, monospace; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; max-height: 280px; overflow: auto; white-space: pre-wrap; }
+  @media (max-width: 600px) { form { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Tải phụ đề</h1>
+    <nav><a class="navlink" href="/scripts/">Kịch bản</a><a class="navlink" href="/shots/">Thư viện shot</a></nav>
+  </header>
+  <form id="f">
+    <input name="url" type="url" required placeholder="https://www.youtube.com/watch?v=..." aria-label="Link YouTube">
+    <input name="langs" value="vi,en" aria-label="Ngôn ngữ" title="Mã ngôn ngữ, cách nhau dấu phẩy. all = tất cả">
+    <button class="btn primary" id="go">Tải sub</button>
+  </form>
+  <p class="hint">Lấy sub người đăng tải lên, không có thì lấy sub tự sinh. Ngôn ngữ: <code>vi,en</code>, <code>en.*</code>, <code>all</code>.</p>
+  <p id="msg"></p>
+  <div id="out" style="display:grid;gap:12px"></div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const ts = /(\d\d:\d\d:\d\d)\.(\d{3})/g;
+const clean = (l) => l.replace(/<[^>]+>/g, "").trim();
+const cues = (vtt) =>
+  vtt.replace(/\r/g, "").split(/\n\n+/).map((b) => b.split("\n")).filter((b) => b.some((l) => l.includes("-->")))
+    .map((b) => { const i = b.findIndex((l) => l.includes("-->")); return { time: b[i].split(/\s+/).slice(0, 3).join(" "), lines: b.slice(i + 1).map(clean).filter(Boolean) }; });
+const toSrt = (vtt) => cues(vtt).map((c, i) => `${i + 1}\n${c.time.replace(ts, "$1,$2")}\n${c.lines.join("\n")}\n`).join("\n");
+// Sub tự sinh của YouTube lặp dòng cuốn lên, bỏ dòng trùng dòng ngay trước.
+const toTxt = (vtt) => cues(vtt).flatMap((c) => c.lines).filter((l, i, a) => l !== a[i - 1]).join("\n");
+
+const save = (name, text) => {
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([text], { type: "text/plain" })), download: name });
+  a.click(); URL.revokeObjectURL(a.href);
+};
+const btn = (label, fn) => Object.assign(document.createElement("button"), { className: "btn", textContent: label, onclick: fn });
+
+$("#f").onsubmit = async (e) => {
+  e.preventDefault();
+  const q = new URLSearchParams(new FormData(e.target));
+  $("#go").disabled = true; $("#out").replaceChildren(); $("#msg").className = ""; $("#msg").textContent = "Đang tải...";
+  try {
+    const r = await fetch("/api/subs?" + q);
+    if (!r.ok) throw new Error(await r.text());
+    const { files, errors } = await r.json();
+    $("#msg").textContent = files.length ? `${files.length} file` : "Video không có sub ở ngôn ngữ này. Thử all.";
+    // Bản YouTube tự dịch hay bị chặn 429: báo kèm, vẫn hiện các file tải được.
+    if (errors.length) $("#msg").textContent += `. Không tải được: ${errors.map((l) => l.match(/for '([^']+)'/)?.[1] || l).join(", ")} (YouTube chặn, thường là bản tự dịch; thử lại sau hoặc dùng bản gốc).`;
+    for (const f of files) {
+      const base = f.name.replace(/\.vtt$/, ""), txt = toTxt(f.text);
+      const card = document.createElement("div"); card.className = "card";
+      const pre = Object.assign(document.createElement("pre"), { textContent: txt });
+      const row = document.createElement("div"); row.className = "row";
+      row.append(
+        btn(".srt", () => save(base + ".srt", toSrt(f.text))),
+        btn(".txt", () => save(base + ".txt", txt)),
+        btn(".vtt", () => save(f.name, f.text)),
+        btn("Chép chữ", (ev) => navigator.clipboard.writeText(txt).then(() => (ev.target.textContent = "Đã chép"))),
+      );
+      card.append(Object.assign(document.createElement("b"), { textContent: `${f.lang} · ${base}` }), row, pre);
+      $("#out").append(card);
+    }
+  } catch (err) {
+    $("#msg").className = "err"; $("#msg").textContent = err.message;
+  } finally { $("#go").disabled = false; }
+};
+</script>
+</body>
+</html>

@@ -43,3 +43,8 @@ videos/*/assets/tham-khao-*
 
 # Thư mục tải lên Gemini web (scripts/gemini-prompt.mjs tạo lại được)
 videos/*/gemini/
+
+# File Blender nặng, lưu ngoài git (danh mục ở shared/3d/catalog.json)
+*.blend
+*.blend1
+*.fbx

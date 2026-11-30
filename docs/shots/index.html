@@ -61,6 +61,19 @@
   .docbtn:hover { background: var(--hover); }
   .docbtn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .docbtn svg { width: 16px; height: 16px; flex: none; }
+  #b3dBtn { margin-top: auto; }
+  #b3dBtn + .docbtn { margin-top: -12px; }
+
+  /* Asset 3D: thẻ ảnh 16:9 kèm bảng thông tin */
+  #assets { padding: 28px 24px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); align-content: start; min-width: 0; }
+  #assets .lead { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 14px; }
+  #assets .card video, #assets .card img { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; object-fit: cover; }
+  .meta { margin: 0; padding: 10px 14px 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 13px; }
+  .meta dt { color: var(--muted); }
+  .meta dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .meta a { color: inherit; }
+  .meta .warn { color: #b4541a; }
+  @media (prefers-color-scheme: dark) { .meta .warn { color: #f0a868; } }
 
   #doc { max-width: 820px; padding: 32px 24px 64px; line-height: 1.65; }
   #doc h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.4px; }
@@ -84,7 +97,8 @@
     nav { flex-direction: row; overflow-x: auto; gap: 6px; }
     nav button { width: auto; flex: none; gap: 8px; border: 1px solid var(--line); border-radius: 999px; }
     main { padding: 16px; }
-    .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
+    .docbtn, #b3dBtn, #b3dBtn + .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
+    #assets { padding: 16px; grid-template-columns: 1fr; }
     #doc { padding: 20px 16px 48px; }
   }
 </style>
@@ -94,9 +108,12 @@
   <h1>Shot Studio</h1>
   <nav id="filters"></nav>
   <a class="navlink" href="/scripts/">Kịch bản →</a>
+  <a class="navlink" href="/downsub/">Tải phụ đề →</a>
+  <button id="b3dBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg>Asset 3D</button>
   <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
 </aside>
 <main id="grid"></main>
+<section id="assets" hidden></section>
 <dialog id="zoom"></dialog>
 <!-- Tài liệu cho chủ repo. Luật (README.md): đổi quy trình, luật hoặc trường catalog thì sửa cả mục này trong cùng lần sửa. -->
 <section id="doc" hidden>
@@ -181,7 +198,15 @@
     <li>Việc có mặc định hợp lý thì agent tự chọn và ghi một dòng "đã chọn X", không hỏi lại. Việc cần chọn bằng mắt hoặc tai thì agent làm sẵn nhiều bản rồi hỏi bạn một lần.</li>
   </ul>
 
-  <h2>7. Danh sách shot đúng như agent thấy</h2>
+  <h2>7. Asset 3D từ Blender</h2>
+  <p>Màn <b>Asset 3D</b> (nút trên sidebar, <code>/shots/#3d</code>) liệt kê mô hình, nhân vật và chuyển động làm trong Blender. Danh sách đọc từ <code>shared/3d/catalog.json</code> qua <code>/api/3d</code>, cách thêm asset ở <code>shared/3d/README.md</code>, quy trình gắn chuyển động Mixamo ở <code>docs/BLENDER.md</code>.</p>
+  <ul>
+    <li>File <code>.blend</code> nặng (tới 117 MB), nằm trên máy Windows và không vào git (<code>.gitignore</code> bỏ qua <code>*.blend</code>, <code>*.fbx</code>).</li>
+    <li>Ảnh bìa <code>docs/shots/media/3d/&lt;id&gt;.jpg</code> vào git. Clip thử <code>&lt;id&gt;.mp4</code> không vào git.</li>
+    <li>Giấy phép chưa rõ thì ghi "Chưa ghi" và thẻ hiện chữ màu cam. Asset CC BY 4.0 phải ghi công tác giả khi dùng trong video.</li>
+  </ul>
+
+  <h2>8. Danh sách shot đúng như agent thấy</h2>
   <p>Bảng này đọc trực tiếp từ <code>catalog.json</code>, nên luôn khớp với thông tin agent nhận được.</p>
   <div class="tbl"><table id="docCatalog"></table></div>
 </section>
@@ -226,9 +251,9 @@ const copy = async (text) => {
   }
 };
 
-const copyBtn = (btn, s) => {
+const copyBtn = (btn, s, make = guide) => {
   btn.onclick = async () => {
-    const ok = await copy(guide(s));
+    const ok = await copy(make(s));
     btn.innerHTML = ok ? `${ICON.check}<span>Đã chép</span>` : `<span>Không chép được</span>`;
     setTimeout(() => (btn.innerHTML = `${ICON.copy}<span>Copy</span>`), 1500);
   };
@@ -281,14 +306,63 @@ const doc = document.getElementById("doc");
 const docBtn = document.getElementById("docBtn");
 const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 
-// Hai màn: thư viện (mặc định) và tài liệu (#doc).
+// Asset 3D: đọc shared/3d/catalog.json qua /api/3d mỗi lần mở màn #3d.
+const assets = document.getElementById("assets");
+const b3dBtn = document.getElementById("b3dBtn");
+const guide3d = (a) => `Dùng asset 3D "${a.id}" (${a.name}) của studio-v2.
+- Hình: ${a.one}
+- File: E:\\Git\\studio-v2\\${a.file.replaceAll("/", "\\")} trên máy Windows (${a.size}), mở bằng Blender 5.3 E:\\Programs\\Blender\\blender.exe. File không có trong git.
+- Gốc: ${a.base}
+- Nguồn: ${a.source}
+- Giấy phép: ${a.license}
+- Rig: ${a.rig}
+- Ghi chú: ${a.notes}
+- Ghi nguồn và giấy phép vào assets/SOURCES.md của video. Danh mục: shared/3d/catalog.json, cách dùng: shared/3d/README.md.`;
+const card3d = (a) => {
+  const el = document.createElement("article");
+  el.className = "card";
+  el.innerHTML = `
+    <video src="media/3d/${a.id}.mp4" poster="media/3d/${a.id}.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <p><b>${esc(a.name)}</b>${esc(a.one)}</p>
+    <dl class="meta">
+      <dt>File</dt><dd><code>${esc(a.file)}</code> · ${esc(a.size)}</dd>
+      <dt>Gốc</dt><dd>${esc(a.base)}</dd>
+      <dt>Giấy phép</dt><dd class="${/^Chưa ghi|chưa ghi/.test(a.license) ? "warn" : ""}">${esc(a.license)}</dd>
+      <dt>Rig</dt><dd>${esc(a.rig)}</dd>
+      <dt>Ghi chú</dt><dd>${esc(a.notes)}</dd>
+      <dt>Nguồn</dt><dd><a href="${esc(a.source)}" target="_blank" rel="noopener">${esc(new URL(a.source).hostname)}</a></dd>
+    </dl>
+    <div class="foot">
+      <span class="id">${esc(a.id)}</span>
+      <button class="copy" type="button" title="Chép thông tin asset này cho agent">${ICON.copy}<span>Copy</span></button>
+    </div>`;
+  copyBtn(el.querySelector(".copy"), a, guide3d);
+  // Chưa có clip thử thì để ảnh bìa
+  el.querySelector("video").addEventListener("error", (e) => (e.target.outerHTML = `<img src="media/3d/${a.id}.jpg" alt="">`));
+  return el;
+};
+const load3d = () =>
+  fetch("/api/3d")
+    .then((r) => r.json())
+    .then((list) => {
+      if (location.hash !== "#3d") return;
+      const lead = Object.assign(document.createElement("p"), { className: "lead", textContent: `${list.length} asset. File .blend nằm trên máy Windows, không vào git. Thêm asset: shared/3d/README.md.` });
+      assets.replaceChildren(lead, ...list.map(card3d));
+    })
+    .catch(() => (assets.innerHTML = `<p class="lead">Không đọc được /api/3d. Mở trang qua preview "docs".</p>`));
+
+// Ba màn: thư viện (mặc định), asset 3D (#3d) và tài liệu (#doc).
 const render = () => {
   const isDoc = location.hash === "#doc";
-  grid.hidden = isDoc;
+  const is3d = location.hash === "#3d";
+  grid.hidden = isDoc || is3d;
   doc.hidden = !isDoc;
+  assets.hidden = !is3d;
   docBtn.setAttribute("aria-pressed", isDoc);
+  b3dBtn.setAttribute("aria-pressed", is3d);
+  if (is3d) load3d();
   grid.replaceChildren(...SHOTS.filter((s) => active === ALL || s.cat === active).map(card));
-  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", !isDoc && b.dataset.cat === active));
+  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", !isDoc && !is3d && b.dataset.cat === active));
   if (isDoc && SHOTS.length) {
     document.getElementById("docPrompt").textContent = guide(SHOTS[0]);
     document.getElementById("docCatalog").innerHTML =
@@ -297,6 +371,7 @@ const render = () => {
   }
 };
 docBtn.onclick = () => { location.hash = "doc"; };
+b3dBtn.onclick = () => { location.hash = "3d"; };
 addEventListener("hashchange", render);
 
 let SHOTS = [];

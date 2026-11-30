@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ca-koi-boi-thu",
+    "cat": "Cá",
+    "name": "Cá koi bơi",
+    "one": "Cá koi low poly, chuyển động bơi có sẵn, nền xanh",
+    "file": "out/ca-koi-blender-test/ca-koi-boi-thu.blend",
+    "size": "4 MB",
+    "base": "Free Low Poly Cartoon Koi Fish with Simple Animations (Marko J), gốc ở E:\\Downloads\\cakoi\\Fish.blend",
+    "source": "https://www.fab.com/listings/81b90809-c778-4678-9ae0-54f1a0c26fc0",
+    "license": "CC BY 4.0, phải ghi công Marko J",
+    "rig": "Armature của mẫu gốc, Action bơi có sẵn",
+    "notes": "Bản thử: đổi fps, chỉnh khung máy, ghép nền xanh cho MP4."
+  },
+  {
+    "id": "ca-tron-khong-ria",
+    "cat": "Cá",
+    "name": "Cá tròn không ria",
+    "one": "Cá thân tròn màu cam kem, bơi lặp",
+    "file": "out/ca-tron-blender-test/ca-tron-khong-ria.blend",
+    "size": "4 MB",
+    "base": "Phái sinh từ ca-koi-boi-thu (Marko J)",
+    "source": "https://www.fab.com/listings/81b90809-c778-4678-9ae0-54f1a0c26fc0",
+    "license": "CC BY 4.0, phải ghi công Marko J",
+    "rig": "Armature và Action bơi của mẫu gốc",
+    "notes": "Bỏ ria, chỉnh tỉ lệ thân, hạ vây lưng, đổi màu."
+  },
+  {
+    "id": "ca-tram-co",
+    "cat": "Cá",
+    "name": "Cá trắm cỏ",
+    "one": "Cá trắm cỏ xanh, mở được miệng",
+    "file": "out/ca-tram-co-blender-test/ca-tram-co.blend",
+    "size": "4 MB",
+    "base": "Phái sinh từ ca-tron-khong-ria (Marko J)",
+    "source": "https://www.fab.com/listings/81b90809-c778-4678-9ae0-54f1a0c26fc0",
+    "license": "CC BY 4.0, phải ghi công Marko J",
+    "rig": "Xương \"Hàm dưới\", điều khiển \"Mở miệng\" (0–1) trên Armature, Action bơi gốc",
+    "notes": "Đã vá lưới bụng, thêm khoang miệng. Chưa có MP4 thử."
+  },
+  {
+    "id": "nhan-vat-vay-tay",
+    "cat": "Nhân vật",
+    "name": "Nhân vật nữ vẫy tay",
+    "one": "Cô gái áo đỏ đứng vẫy tay, toàn thân",
+    "file": "out/thu-chuyen-dong-nhan-vat/nhan-vat-vay-tay.blend",
+    "size": "117 MB",
+    "base": "Modern Female Character, gốc ở E:\\Downloads\\girl\\girl.blend",
+    "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
+    "license": "Chưa ghi. Kiểm giấy phép trên Fab trước khi dùng trong video",
+    "rig": "Rig root, 52 xương",
+    "notes": "Chưa ghi nguồn chuyển động vẫy tay."
+  },
+  {
+    "id": "nhan-vat-dao",
+    "cat": "Nhân vật",
+    "name": "Nhân vật nữ đào đất",
+    "one": "Cô gái làm động tác đào, tay không",
+    "file": "out/thu-dong-tac-dao/nhan-vat-dao.blend",
+    "size": "117 MB",
+    "base": "Modern Female Character + Mixamo Digging (scripts/retarget-mixamo.py)",
+    "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
+    "license": "Model: chưa ghi, kiểm trên Fab. Chuyển động Mixamo: dùng thương mại được",
+    "rig": "Rig root, Action \"Mixamo - Digging\", khung 1–146 @30fps",
+    "notes": "Đã chỉnh đế giày theo sàn. Quy trình ở docs/BLENDER.md."
+  },
+  {
+    "id": "nhan-vat-dao-co-xeng",
+    "cat": "Nhân vật",
+    "name": "Nhân vật nữ đào bằng xẻng",
+    "one": "Cô gái cầm xẻng đào đất",
+    "file": "out/thu-dong-tac-dao-co-xeng/nhan-vat-dao-co-xeng.blend",
+    "size": "117 MB",
+    "base": "nhan-vat-dao + đạo cụ xẻng",
+    "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
+    "license": "Model: chưa ghi, kiểm trên Fab. Chuyển động Mixamo: dùng thương mại được",
+    "rig": "Rig root, Action \"Mixamo - Digging\", xẻng gắn vào tay",
+    "notes": "Chưa ghi nguồn mô hình xẻng."
+  }
+]
