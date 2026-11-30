@@ -168,5 +168,55 @@
     "use": "Collage 2D nền xanh để giải thích cách lọc hồ sơ hoặc phương án theo một tiêu chí.",
     "props": "data?: {title?, criterion?, items?: [Item,Item,Item,Item]}, Item = {label: string, pass: boolean, photo?: string} (mặc định: có giấy tờ, Lô B và Lô D đạt)",
     "end": "Thẻ đạt nằm dưới khuôn, các thẻ còn lại ở trên, tiêu chí ở cuối khung."
+  },
+  {
+    "id": "intro-city-pop-up",
+    "cat": "Intro",
+    "name": "Thành phố bật ra",
+    "one": "Mở phong thư, ba lớp nhà giấy bật lên.",
+    "component": "CityPopUp",
+    "use": "Mở cảnh giới thiệu một thành phố hoặc một câu chuyện từ lá thư. Nắp mở và ba lớp nhà bật lên ngay trong giây đầu.",
+    "props": "Không cần prop. Shot dùng hình cắt giấy tự tạo, không chữ và không âm thanh.",
+    "end": "Phong thư mở, ba lớp nhà dựng đứng và giữ hình."
+  },
+  {
+    "id": "intro-city-train",
+    "cat": "Intro",
+    "name": "Chuyến tàu qua phố",
+    "one": "Tàu giấy lướt qua các lớp nhà.",
+    "component": "CityTrain",
+    "use": "Nối sau Thành phố bật ra hoặc dùng làm cảnh di chuyển qua phố. Nhà gần trượt nhanh hơn nhà xa.",
+    "props": "Không cần prop. Shot dùng hình cắt giấy tự tạo, không chữ và không âm thanh.",
+    "end": "Tàu khuất sau một tòa nhà sát máy, giữ hình ở ô cửa sổ."
+  },
+  {
+    "id": "intro-city-rain",
+    "cat": "Intro",
+    "name": "Mưa sau cửa sổ",
+    "one": "Mưa giấy rơi qua ô cửa, giọt lớn vỡ.",
+    "component": "CityRain",
+    "use": "Nối từ khung cửa cuối Chuyến tàu qua phố. Mưa rơi chéo, một giọt lớn vỡ trên bậu cửa.",
+    "props": "Không cần prop. Hình cắt giấy tự tạo, không chữ và không âm thanh.",
+    "end": "Giọt mưa lớn vỡ trên bậu, giữ lại ô cửa và vệt nước."
+  },
+  {
+    "id": "intro-city-lights",
+    "cat": "Intro",
+    "name": "Đèn lên từng ô",
+    "one": "Phố lên đèn, cửa cuối hé bóng mèo.",
+    "component": "CityLights",
+    "use": "Nối sau Mưa sau cửa sổ để chuyển sang phố đêm. Các ô cửa sáng dần, cửa cuối mở và hiện bóng mèo.",
+    "props": "Không cần prop. Hình cắt giấy tự tạo, không chữ và không âm thanh.",
+    "end": "Giữ dãy phố lên đèn và bóng mèo trong ô cửa cuối."
+  },
+  {
+    "id": "intro-city-fold",
+    "cat": "Intro",
+    "name": "Gấp thành phố lại",
+    "one": "Ba lớp nhà trượt xuống phong thư.",
+    "component": "CityFold",
+    "use": "Kết chuỗi thành phố trong phong thư. Ba lớp nhà giữ thẳng và trượt xuống sau mép thư, rồi nắp khép và tem đỏ rơi xuống góc.",
+    "props": "Không cần prop. Hình cắt giấy tự tạo, không chữ và không âm thanh.",
+    "end": "Giữ phong thư đã khép trên nền kem với con tem đỏ gạch."
   }
 ]

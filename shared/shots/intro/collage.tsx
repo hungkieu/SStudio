@@ -5,11 +5,14 @@ import { Khung, mau } from "../chung";
 import grain from "./assets/van-giay.png";
 
 const SIDE = 1080;
+const blue = `color-mix(in srgb, ${mau.series[1]} 69%, ${mau.bg})`;
+const paper = `color-mix(in srgb, ${mau.mapInk} 84%, ${mau.ink})`;
 export const collage = {
   ink: `color-mix(in srgb, ${mau.bg} 88%, ${mau.mapInk})`,
   red: `color-mix(in srgb, ${mau.down} 69%, ${mau.bg})`,
-  blue: `color-mix(in srgb, ${mau.series[1]} 69%, ${mau.bg})`,
-  paper: `color-mix(in srgb, ${mau.mapInk} 84%, ${mau.ink})`,
+  blue,
+  paleBlue: `color-mix(in srgb, ${blue} 46%, ${paper})`,
+  paper,
   ivory: `color-mix(in srgb, ${mau.mapInk} 52%, white)`,
   serif: '"Times New Roman", "Liberation Serif", "Noto Serif", serif',
   texture: `url("${grain}")`,
