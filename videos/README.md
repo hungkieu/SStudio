@@ -73,13 +73,29 @@ Trang đọc dòng `# ` (tiêu đề) và mọi dòng `- Tên: giá trị`. Th�
 
 ## Dựng hình (chỉ khi người dùng yêu cầu)
 
-Trang có nút "Copy lệnh dựng hình". Lệnh đó trỏ về mục này.
+Trang có nút "Copy lệnh dựng hình". Lệnh đó trỏ về mục này: làm tiếp từ bước 2 của mục "Quy trình làm một video".
 
 - `Video.tsx` trong thư mục video. Đăng ký composition trong `src/Root.tsx`, trong `<Folder name="videos">`, id `<slug>-<tiktok|shorts|youtube>` (khớp tên file xuất trong `AGENTS.md`).
 - Dùng lại trước: shot ở `shared/shots/`, easing ở `shared/motion.ts`.
 - File riêng của video vào `assets/`, nguồn và giấy phép ghi `assets/SOURCES.md`.
 - Thông số, bố cục 9:16, kiểm trước khi báo xong: theo `AGENTS.md`.
 
+## Quy trình làm một video (7 bước)
+
+Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp. Xong bước nào tick trong `TASKS.md` của video. Không render bản dựng thô để duyệt (tốn token, tốn máy): người dùng nghe thẳng audio ở bước 4 và xem trong Remotion Studio (`npm run dev`) ở bước 5.
+
+1. **Kịch bản, ý tưởng.** `SPEC.md`, `script.md`, `TASKS.md` theo mục "Tạo kịch bản mới". **DỪNG: duyệt kịch bản.**
+2. **Thumbnail + Title.** Làm 3 phương án title và 2–3 thumbnail, hỏi người dùng một lần. Thumbnail là `<Still id="<slug>-thumb">` 1280×720 trong `Video.tsx`, xem bằng `npx remotion still … --scale=0.5`. Title chốt ghi vào dòng `# ` của `SPEC.md`, ý thumbnail chốt ghi dòng `- Thumbnail:`. **DỪNG: chọn title, thumbnail.**
+3. **Lời.** Sửa lời thoại trong `script.md` cho khớp lời hứa của title và thumbnail (hook ở cụm đầu trả đúng câu hỏi của title). Viết để đọc thành tiếng: số, năm, ký hiệu viết bằng chữ như sẽ đọc.
+4. **Audio.** Đọc giọng chính thức (giọng người dùng chọn, ghi trong `SPEC.md` dòng `- Giọng đọc:`; mặc định giọng thật của người dùng, tự thu; chỉ dùng giọng máy khi spec ghi rõ). Mỗi cụm một file `assets/vo/Bxx.m4a`. Đo độ dài từng câu, ghi `assets/vo.json`: `[{ block, i, text, start, dur }]` (`start` tính trong file của cụm). Người dùng nghe thẳng các file. Góp ý thì sửa lời và đọc lại đúng cụm đó, không đọc lại cả bài. **DỪNG: nghe duyệt audio.**
+5. **Phân nhịp hình, dựng khung, chuyển cảnh, camera.**
+   - Bảng phân nhịp trong `TASKS.md`, mục `## Phân nhịp hình`: mỗi cụm chia nhịp 5–15 giây theo câu trong `vo.json`. Mỗi nhịp ghi: câu từ–tới, hình gì, loại (shot có sẵn kèm id / shot mới / hình riêng của video / tư liệu thật kèm nguồn).
+   - `Video.tsx`: mỗi nhịp một `Sequence`, thời điểm tính từ `vo.json`, không ghi cứng giây. Hình chưa làm thì để khung tạm ghi chữ mô tả. Đặt chuyển cảnh giữa các cụm, camera chỉ bay trong một cụm (luật ở `shared/motion.ts`).
+   - Hình lặp lại qua nhiều cụm thì dựng một lần, thay props theo cụm.
+   - **DỪNG: người dùng xem trong Studio, duyệt nhịp hình.**
+6. **Hoàn thiện hình + khớp âm thanh.** Thay khung tạm bằng hình thật theo từng cụm. Shot dùng được cho video khác thì làm ở `shared/shots/` theo README ở đó. Số liệu trên hình đối chiếu `ledger.json`/`research.md`. Điểm nhấn hình rơi đúng câu đang đọc. Thêm nhạc nền, tiếng động có giấy phép (ghi `SOURCES.md`), nhạc hạ xuống khi có lời. Xong cụm nào kiểm 2–3 khung của cụm đó (`npx remotion still … --scale=0.4`).
+7. **Kiểm tra và xuất.** Video dài render nền trên máy Windows (`bash scripts/win.sh push` rồi `run`). Chuẩn hóa loudness, kiểm `ffprobe` và `ebur128` theo `AGENTS.md`. Xuất thêm `out/<slug>-thumb.jpg` và phụ đề `out/<slug>.srt` từ `vo.json`. Giọng AI ghi rõ trong `SOURCES.md` để bật nhãn khi đăng. **DỪNG: báo kết quả kiểm, người dùng tự đăng.**
+
 ## Giữ tài liệu cho chủ repo
 
-Trang `docs/scripts/index.html` có mục **Hướng dẫn**. Đổi quy trình, mẫu file, tên trường SPEC hoặc cách suy trạng thái: **sửa cả mục đó trong cùng lần sửa.** Đổi cách suy trạng thái thì sửa `scripts/docs-server.mjs`.
+Trang `docs/scripts/index.html` có mục **Hướng dẫn**, trang `docs/shots/index.html` có mục **Tài liệu** (phần quy trình làm một video). Đổi quy trình, mẫu file, tên trường SPEC hoặc cách suy trạng thái: **sửa cả hai trang trong cùng lần sửa.** Đổi cách suy trạng thái thì sửa `scripts/docs-server.mjs`.

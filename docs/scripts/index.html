@@ -102,10 +102,22 @@
     <li><b>Bạn kể ý tưởng.</b> Agent tạo thư mục video mới với <code>SPEC.md</code>, <code>script.md</code>, <code>TASKS.md</code>, rồi dừng lại để bạn đọc trên trang này.</li>
     <li><b>Bạn duyệt hoặc góp ý.</b> Agent sửa kịch bản cho tới khi bạn ưng. Ghi chú duyệt nằm ở <code>TASKS.md</code>.</li>
     <li><b>Bạn bảo dựng hình.</b> Mở một kịch bản, bấm <b>Copy lệnh dựng hình</b> rồi dán cho agent. <b>Agent không tự dựng hình khi bạn chưa bảo.</b></li>
-    <li>Agent dựng <code>Video.tsx</code>, ưu tiên dùng shot có sẵn, rồi xuất và kiểm theo luật trong <code>AGENTS.md</code>. Agent không tự đăng video.</li>
+    <li>Agent làm tiếp theo quy trình 7 bước bên dưới. Agent không tự đăng video.</li>
   </ol>
   <p>Câu mẫu để giao ý tưởng mới (bấm để chép):</p>
   <pre id="newPrompt" style="cursor:pointer" title="Bấm để chép"></pre>
+
+  <h2>Quy trình làm một video (7 bước)</h2>
+  <p>Chữ <b>Dừng</b> là chỗ agent chờ bạn duyệt. Agent không render bản dựng thô để duyệt: bạn nghe thẳng audio ở bước 4 và xem trong Remotion Studio (<code>npm run dev</code>) ở bước 5. Bản đầy đủ cho agent ở <code>videos/README.md</code>, trang Tài liệu của Shot Studio có cùng nội dung.</p>
+  <ol>
+    <li><b>Kịch bản, ý tưởng:</b> <code>SPEC.md</code>, <code>script.md</code>, <code>TASKS.md</code>. <b>Dừng: duyệt kịch bản.</b></li>
+    <li><b>Thumbnail + Title:</b> agent làm 3 title, 2–3 thumbnail 1280×720 cho bạn chọn một lần. Title chốt vào dòng <code>#</code> của <code>SPEC.md</code>. <b>Dừng: chọn.</b></li>
+    <li><b>Lời:</b> sửa lời thoại cho khớp lời hứa của title và thumbnail, viết số và năm bằng chữ như sẽ đọc.</li>
+    <li><b>Audio:</b> đọc giọng chính thức, mỗi cụm một file <code>assets/vo/Bxx.m4a</code>, thời gian từng câu ở <code>assets/vo.json</code>. Góp ý cụm nào thì đọc lại cụm đó. <b>Dừng: bạn nghe duyệt.</b></li>
+    <li><b>Phân nhịp hình, dựng khung, chuyển cảnh, camera:</b> bảng nhịp 5–15 giây trong <code>TASKS.md</code>, khung <code>Video.tsx</code> bám thời gian của audio, hình chưa làm để khung tạm. <b>Dừng: bạn xem trong Studio.</b></li>
+    <li><b>Hoàn thiện hình + khớp âm thanh:</b> hình thật theo từng cụm, điểm nhấn đúng câu đang đọc, nhạc nền và tiếng động có giấy phép.</li>
+    <li><b>Kiểm tra và xuất:</b> render trên máy Windows, kiểm kích thước, fps, loudness, xuất thumbnail và phụ đề <code>.srt</code>. <b>Dừng: agent báo kết quả kiểm.</b> Bạn tự đăng.</li>
+  </ol>
 
   <h2>2. Thư mục và file của một video</h2>
   <p>Mỗi video là một thư mục <code>videos/NNNN-&lt;slug&gt;/</code>. <code>NNNN</code> là số tăng dần 4 chữ số (số lớn nhất đang có cộng 1). <code>slug</code> là tên ngắn tiếng Việt không dấu, nối bằng gạch ngang, ví dụ <code>videos/0001-gia-vang-2026/</code>.</p>
@@ -193,7 +205,7 @@ const ICON_COPY = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const NEW_PROMPT = `Viết kịch bản mới theo videos/README.md (chưa dựng hình).
 Ý tưởng: …
 Nền tảng, thời lượng: …`;
-const buildPrompt = (v) => `Dựng hình cho videos/${v.id}/ (${v.title}). Kịch bản script.md đã duyệt. Làm theo mục "Dựng hình" trong videos/README.md.`;
+const buildPrompt = (v) => `Dựng hình cho videos/${v.id}/ (${v.title}). Kịch bản script.md đã duyệt. Làm theo mục "Dựng hình" và quy trình 7 bước trong videos/README.md, bắt đầu từ bước 2 (Thumbnail + Title).`;
 
 const copy = async (text) => {
   try { await navigator.clipboard.writeText(text); return true; }

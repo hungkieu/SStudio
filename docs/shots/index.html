@@ -120,26 +120,39 @@
   <h1>Tài liệu thư viện shot</h1>
   <p class="lead">Trang này dành cho bạn. Nó ghi agent được dặn những gì, theo luật nào, làm theo quy trình nào. Agent không có bước nào nằm ngoài trang này: khi đổi quy trình, agent phải sửa cả trang này trong cùng lần sửa.</p>
 
-  <h2>1. Agent đọc chỉ dẫn từ đâu</h2>
+  <h2>1. Quy trình làm một video (7 bước)</h2>
+  <p>Shot dùng ở bước 5 và 6. Chữ <b>Dừng</b> là chỗ agent chờ bạn duyệt. Agent không render bản dựng thô để duyệt: bạn nghe thẳng audio ở bước 4 và xem trong Remotion Studio (<code>npm run dev</code>) ở bước 5. Bản đầy đủ cho agent ở <code>videos/README.md</code>, trang Kịch bản có cùng nội dung.</p>
+  <div class="tbl"><table>
+    <tr><th>Bước</th><th>Làm gì, ra file nào</th><th>Dừng</th></tr>
+    <tr><td>1. Kịch bản, ý tưởng</td><td><code>SPEC.md</code>, <code>script.md</code>, <code>TASKS.md</code></td><td>Duyệt kịch bản</td></tr>
+    <tr><td>2. Thumbnail + Title</td><td>3 title, 2–3 thumbnail 1280×720 (<code>&lt;Still&gt;</code> trong <code>Video.tsx</code>). Title chốt vào dòng <code>#</code> của <code>SPEC.md</code></td><td>Chọn một lần</td></tr>
+    <tr><td>3. Lời</td><td>Sửa lời thoại trong <code>script.md</code> cho khớp lời hứa của title, thumbnail. Số, năm viết bằng chữ như sẽ đọc</td><td></td></tr>
+    <tr><td>4. Audio</td><td>Giọng chính thức, mỗi cụm <code>assets/vo/Bxx.m4a</code>, thời gian từng câu <code>assets/vo.json</code>. Sửa cụm nào đọc lại cụm đó</td><td>Nghe duyệt</td></tr>
+    <tr><td>5. Phân nhịp hình, dựng khung, chuyển cảnh, camera</td><td>Bảng nhịp 5–15 giây trong <code>TASKS.md</code> (câu từ–tới, shot id hoặc hình mới). <code>Video.tsx</code> bám thời gian <code>vo.json</code>, hình chưa có để khung tạm. Camera chỉ bay trong một cụm</td><td>Xem trong Studio</td></tr>
+    <tr><td>6. Hoàn thiện hình + khớp âm thanh</td><td>Hình thật từng cụm (shot mới dùng chung thì làm ở <code>shared/shots/</code>, mục 5), điểm nhấn đúng câu đang đọc, nhạc nền và tiếng động có giấy phép</td><td></td></tr>
+    <tr><td>7. Kiểm tra và xuất</td><td>Render trên máy Windows, kiểm <code>ffprobe</code> và loudness, xuất thumbnail và phụ đề <code>.srt</code></td><td>Agent báo kết quả, bạn tự đăng</td></tr>
+  </table></div>
+
+  <h2>2. Agent đọc chỉ dẫn từ đâu</h2>
   <p>Đầu mỗi phiên, agent tự nạp <code>AGENTS.md</code> (qua <code>CLAUDE.md</code>). Trong đó có một dòng trỏ tới thư viện shot. Khi việc có dính tới shot, agent đọc tiếp <code>README.md</code>, rồi chọn shot bằng <code>catalog.json</code>. Agent không mở code từng shot, để đỡ tốn token.</p>
   <div class="tbl"><table>
     <tr><th>File</th><th>Ai đọc, khi nào</th><th>Nội dung</th></tr>
     <tr><td><code>AGENTS.md</code></td><td>Mọi agent, mỗi phiên</td><td>Luật chung của repo, cộng một dòng trỏ về thư viện shot</td></tr>
     <tr><td><code>shared/shots/README.md</code></td><td>Agent khi dùng hoặc tạo shot</td><td>Cách dùng, 6 bước tạo shot, luật viết code shot</td></tr>
-    <tr><td><code>shared/shots/catalog.json</code></td><td>Agent, trang này, nút Copy</td><td>Danh sách shot. Đây là nguồn duy nhất, mục 7 hiện nguyên nội dung</td></tr>
+    <tr><td><code>shared/shots/catalog.json</code></td><td>Agent, trang này, nút Copy</td><td>Danh sách shot. Đây là nguồn duy nhất, mục 9 hiện nguyên nội dung</td></tr>
     <tr><td><code>shared/shots/index.ts</code></td><td>Code</td><td>Cửa import duy nhất, nối id với component</td></tr>
     <tr><td><code>shared/shots/chung.tsx</code></td><td>Code</td><td>Bảng màu, khung nền kèm tiêu đề, định dạng số kiểu Việt Nam</td></tr>
     <tr><td><code>shared/shots/&lt;nhóm&gt;/&lt;Tên&gt;.tsx</code></td><td>Code</td><td>Từng shot, ví dụ <code>chart/LineChart.tsx</code></td></tr>
-    <tr><td><code>scripts/render-shots.sh</code></td><td>Agent chạy</td><td>Render video và ảnh bìa cho trang này (mục 5)</td></tr>
+    <tr><td><code>scripts/render-shots.sh</code></td><td>Agent chạy</td><td>Render video và ảnh bìa cho trang này (mục 6)</td></tr>
     <tr><td><code>src/Root.tsx</code></td><td>Remotion</td><td>Tự đăng ký mọi shot có trong catalog, không sửa tay</td></tr>
     <tr><td><code>docs/shots/index.html</code></td><td>Bạn</td><td>Trang này: thư viện và tài liệu</td></tr>
   </table></div>
 
-  <h2>2. Nút Copy dán gì cho agent</h2>
+  <h2>3. Nút Copy dán gì cho agent</h2>
   <p>Mỗi thẻ có một nút Copy. Nội dung chép ra được dựng hoàn toàn từ <code>catalog.json</code>, nên shot thêm sau tự có nút này. Ví dụ với shot đầu tiên, đây đúng là chữ sẽ vào clipboard:</p>
   <pre id="docPrompt"></pre>
 
-  <h2>3. Khi agent dùng shot trong video</h2>
+  <h2>4. Khi agent dùng shot trong video</h2>
   <ol>
     <li>Chọn shot theo trường "Dùng khi" trong catalog.</li>
     <li>Import từ <code>shared/shots</code> và đặt trong một <code>&lt;Sequence&gt;</code> dài 150 khung.</li>
@@ -148,7 +161,7 @@
     <li>Shot Collage 2D tự căn trong video ngang hoặc dọc khi đặt trực tiếp vào <code>Sequence</code>. Với shot vuông khác trong video 9:16, đặt khung vuông 1080×1080 cách mép trên 420px. Có thể dùng <code>Freeze</code> để giữ khung cuối lâu hơn.</li>
   </ol>
 
-  <h2>4. Khi agent tạo shot mới</h2>
+  <h2>5. Khi agent tạo shot mới</h2>
   <ol>
     <li><b>Kiểm catalog trước.</b> Có shot gần giống thì thêm prop cho shot đó, không tạo shot mới.</li>
     <li>Chép shot gần nhất làm điểm xuất phát.</li>
@@ -180,7 +193,7 @@
     <tr><td><code>end</code></td><td>Khung cuối hiện gì</td><td>Nút Copy</td></tr>
   </table></div>
 
-  <h2>5. Việc tự động và những gì không vào git</h2>
+  <h2>6. Việc tự động và những gì không vào git</h2>
   <ul>
     <li><code>bash scripts/render-shots.sh</code>: không truyền id thì render mọi shot trong catalog. Mỗi shot ra <code>docs/shots/media/&lt;id&gt;.mp4</code> và ảnh bìa <code>&lt;id&gt;.jpg</code> (khung cuối, rộng 540px). Lệnh này cũng chép <code>catalog.json</code> sang trang.</li>
     <li><b>File mp4 không vào git</b>, theo luật repo không đưa video lên git. Clone repo về thì phải chạy lại lệnh render. Ảnh bìa jpg thì có trong git.</li>
@@ -188,7 +201,7 @@
     <li>Trang này đọc <code>catalog.json</code> mỗi lần mở, nên phải mở qua preview <code>docs</code> (localhost:8091/shots/), không mở thẳng file.</li>
   </ul>
 
-  <h2>6. Luật chung của repo cũng áp dụng cho shot</h2>
+  <h2>7. Luật chung của repo cũng áp dụng cho shot</h2>
   <p>Các luật sau lấy từ <code>AGENTS.md</code>:</p>
   <ul>
     <li><b>Báo cáo trung thực:</b> "đã viết code", "đã render" và "đã kiểm" là ba việc khác nhau. Chỉ báo "đã kiểm" khi đã thật sự xem khung hình.</li>
@@ -198,7 +211,7 @@
     <li>Việc có mặc định hợp lý thì agent tự chọn và ghi một dòng "đã chọn X", không hỏi lại. Việc cần chọn bằng mắt hoặc tai thì agent làm sẵn nhiều bản rồi hỏi bạn một lần.</li>
   </ul>
 
-  <h2>7. Asset 3D từ Blender</h2>
+  <h2>8. Asset 3D từ Blender</h2>
   <p>Màn <b>Asset 3D</b> (nút trên sidebar, <code>/shots/#3d</code>) liệt kê mô hình, nhân vật và chuyển động làm trong Blender. Danh sách đọc từ <code>shared/3d/catalog.json</code> qua <code>/api/3d</code>, cách thêm asset ở <code>shared/3d/README.md</code>, quy trình gắn chuyển động Mixamo ở <code>docs/BLENDER.md</code>.</p>
   <ul>
     <li>File <code>.blend</code> nặng (tới 117 MB), nằm trên máy Windows và không vào git (<code>.gitignore</code> bỏ qua <code>*.blend</code>, <code>*.fbx</code>).</li>
@@ -206,7 +219,7 @@
     <li>Giấy phép chưa rõ thì ghi "Chưa ghi" và thẻ hiện chữ màu cam. Asset CC BY 4.0 phải ghi công tác giả khi dùng trong video.</li>
   </ul>
 
-  <h2>8. Danh sách shot đúng như agent thấy</h2>
+  <h2>9. Danh sách shot đúng như agent thấy</h2>
   <p>Bảng này đọc trực tiếp từ <code>catalog.json</code>, nên luôn khớp với thông tin agent nhận được.</p>
   <div class="tbl"><table id="docCatalog"></table></div>
 </section>

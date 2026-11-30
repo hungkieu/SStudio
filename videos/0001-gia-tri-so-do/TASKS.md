@@ -4,8 +4,18 @@
 - [x] Lập mạch kể và xác định nguồn cho hai giả thuyết về cây trồng và tín dụng.
 - [x] Đã viết đủ 12 cảnh, đo bản đọc thử giọng Linh và cộng khoảng giữ hình.
 - [ ] Chủ video duyệt lời và nhịp trên trang Kịch bản.
-- [ ] Sau duyệt, chuẩn bị hình minh họa cuốn sổ, thửa đất và đồ thị hai kỳ khảo sát. Kiểm bảng 4A khi đưa số lên hình.
-- [ ] Thu giọng chính thức, dựng thô và duyệt trước khi hoàn thiện hình.
+
+## Quy trình 7 bước (theo `videos/README.md`)
+
+- [ ] 1. Kịch bản, ý tưởng: đã viết 12 cảnh, chờ tick duyệt.
+- [ ] 2. Thumbnail + Title: 3 title, 2–3 thumbnail. Ý gốc: hai thửa đất cạnh nhau, một bên có cuốn sổ, hai ô giá để trống.
+- [ ] 3. Lời: khớp lời hứa của title; số và năm đã viết bằng chữ, soát lại.
+- [ ] 4. Audio: giọng thật của chủ kênh, tự thu → `assets/vo/B01–B12.m4a`, `assets/vo.json`.
+- [ ] 5. Phân nhịp hình (khoảng 100–150 nhịp cho 21 phút), khung `Video.tsx`, chuyển cảnh, camera.
+  - Hình xuyên suốt: hai thửa đất nhìn từ trên cao (B01, B02, B04, B09, B10, B11, B12). Dựng một lần, thay vật đặt lên theo cụm: cuốn sổ, tờ trả giá, bầu cà phê, máy bơm, giếng, nét ranh.
+  - Shot có sẵn có thể hợp: `intro-paper-scale` (hai lời trả giá), `intro-fine-print` (tin rao, B03), `intro-cabinet` (hồ sơ, B06), `intro-timeline-fold` (1993–1998), `chart-bar` (+5,02 / −0,58 điểm %, B05), `intro-paper-breakdown` (B11).
+- [ ] 6. Hoàn thiện hình + khớp âm thanh. Kiểm bảng 4A khi đưa số lên hình.
+- [ ] 7. Kiểm tra và xuất `out/gia-tri-so-do-youtube.mp4`, `out/gia-tri-so-do-thumb.jpg`, `out/gia-tri-so-do.srt`.
 
 ## Ghi chú duyệt
 

@@ -6,6 +6,7 @@
 - Thời lượng: 20–22 phút, nhắm 21 phút
 - Giọng: Người dẫn mời người xem ra giá, sau đó đổi vai giữa người sử dụng, người thuê và ngân hàng
 - Ngôn ngữ: Tiếng Việt
+- Giọng đọc: Giọng thật của chủ kênh, tự thu
 - Khán giả: Người xem phổ thông ở Việt Nam, khoảng 25–45 tuổi
 - Hook: Cùng con đường, cùng diện tích, hai thửa cạnh nhau. Chỉ một chủ đất đặt được cuốn sổ lên bàn. Bạn đổi giá nào?
 - CTA: Quay lại lời trả giá ban đầu và chỉ ra khoản lợi cụ thể đáng để trả thêm
