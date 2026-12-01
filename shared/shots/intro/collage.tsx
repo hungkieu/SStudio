@@ -107,10 +107,11 @@ export const CollageBoard = ({
   </AbsoluteFill>
 );
 
-export const CollageTitle = ({ children }: { readonly children: string }) => (
+export const CollageTitle = ({ children, center = false }: { readonly children: string; readonly center?: boolean }) => (
   <div
     style={{
       ...box(78, 90, 925, 175),
+      textAlign: center ? "center" : undefined,
       ...lineClamp(2),
       color: collage.ivory,
       fontFamily: collage.serif,

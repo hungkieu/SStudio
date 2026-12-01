@@ -21,6 +21,8 @@ type Event = {
   readonly label: string;
   readonly photo?: string;
   readonly photoPosition?: string;
+  // Ảnh cắt giấy nền trong suốt: giữ màu, thu vừa khung thay vì cắt kín.
+  readonly cutout?: boolean;
 };
 
 type Props = {
@@ -53,7 +55,7 @@ export const TimelineFold = ({ data = {} }: Props) => {
   return (
     <CollageStage len={HOLD_AT}>
       <CollageBoard name="Dải giấy thời gian">
-        <CollageTitle>{data.title ?? "Ba mốc của một câu chuyện"}</CollageTitle>
+        <CollageTitle center>{data.title ?? "Ba mốc của một câu chuyện"}</CollageTitle>
         <div
           style={{
             ...box(x - 14, 339, width * events.length + 28, 546),
@@ -85,6 +87,7 @@ export const TimelineFold = ({ data = {} }: Props) => {
                   ...paperSurface(i % 2 === 0 ? collage.ivory : collage.paper),
                   padding: "28px 21px",
                   boxSizing: "border-box",
+                  textAlign: "center",
                   borderLeft: i ? `1px solid ${collage.red}` : undefined,
                   clipPath:
                     "polygon(0 0.5%, 32% 0, 67% 0.5%, 100% 0%, 100% 99%, 70% 100%, 28% 99.4%, 0% 100%)",
@@ -114,6 +117,7 @@ export const TimelineFold = ({ data = {} }: Props) => {
                     <CollagePhoto
                       src={event.photo}
                       position={event.photoPosition}
+                      style={event.cutout ? { objectFit: "contain", filter: "none" } : undefined}
                     />
                   </div>
                 ) : (

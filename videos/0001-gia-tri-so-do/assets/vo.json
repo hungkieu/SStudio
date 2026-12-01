@@ -1,0 +1,1675 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Bạn đi xem hai mảnh đất nằm sát nhau.",
+  "start": 0,
+  "dur": 2.258
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Cùng một con đường, cùng diện tích, cao ráo như nhau.",
+  "start": 2.708,
+  "dur": 3.207
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Bạn đang định trả cho hai bên cùng một mức giá, thì một người nói với bạn rằng mảnh đất của họ không có sổ đỏ.",
+  "start": 6.365,
+  "dur": 7.559
+ },
+ {
+  "block": "B01",
+  "i": 4,
+  "text": "Người còn lại đặt cuốn sổ đỏ lên bàn.",
+  "start": 14.375,
+  "dur": 2.61
+ },
+ {
+  "block": "B01",
+  "i": 5,
+  "text": "Bạn có thay đổi mức giá vừa đưa ra không?",
+  "start": 17.435,
+  "dur": 2.653
+ },
+ {
+  "block": "B01",
+  "i": 6,
+  "text": "Bây giờ, hãy tưởng tượng ngay sáng hôm sau, người thứ hai cũng sẽ nhận được sổ đỏ.",
+  "start": 20.537,
+  "dur": 5.426
+ },
+ {
+  "block": "B01",
+  "i": 7,
+  "text": "Mảnh đất không thay đổi, nhưng số tiền bạn muốn trả đã khác.",
+  "start": 26.413,
+  "dur": 3.858
+ },
+ {
+  "block": "B01",
+  "i": 8,
+  "text": "Vậy nếu sáng nay bạn sẵn sàng trả thêm tiền, bạn đang mua thứ gì mà hôm qua mảnh đất ấy chưa có?",
+  "start": 30.721,
+  "dur": 6.141
+ },
+ {
+  "block": "B02",
+  "i": 1,
+  "text": "Ở Việt Nam, đất đai thuộc sở hữu toàn dân.",
+  "start": 0,
+  "dur": 2.813
+ },
+ {
+  "block": "B02",
+  "i": 2,
+  "text": "Thứ chúng ta thường gọi là mua đất, về mặt pháp lý, là nhận chuyển nhượng quyền sử dụng đất.",
+  "start": 3.263,
+  "dur": 6.279
+ },
+ {
+  "block": "B02",
+  "i": 3,
+  "text": "Điều đó có nghĩa là khi mua một mảnh đất, thứ bạn nhận được không chỉ là một khu đất với diện tích và vị trí cụ thể, mà còn là quyền sử dụng khu đất ấy được pháp luật công nhận.",
+  "start": 9.992,
+  "dur": 11.671
+ },
+ {
+  "block": "B02",
+  "i": 4,
+  "text": "Một dấu mốc quan trọng trong câu chuyện này là năm một nghìn chín trăm chín mươi ba, khi Việt Nam ban hành Luật Đất đai, mở rộng các quyền của hộ gia đình và cá nhân được giao đất.",
+  "start": 22.113,
+  "dur": 11.585
+ },
+ {
+  "block": "B02",
+  "i": 5,
+  "text": "Người sử dụng đất có thể chuyển nhượng, cho thuê, thừa kế hoặc thế chấp quyền sử dụng đất theo những điều kiện pháp luật quy định.",
+  "start": 34.148,
+  "dur": 8.818
+ },
+ {
+  "block": "B02",
+  "i": 6,
+  "text": "Cũng trong năm ấy, nhà kinh tế học Douglass North cùng Robert Fogel nhận giải Nobel Kinh tế.",
+  "start": 43.416,
+  "dur": 5.309
+ },
+ {
+  "block": "B02",
+  "i": 7,
+  "text": "North dành nhiều năm nghiên cứu những quy tắc và thể chế chi phối cách con người làm ăn với nhau.",
+  "start": 49.175,
+  "dur": 6.087
+ },
+ {
+  "block": "B02",
+  "i": 8,
+  "text": "Một trong những vấn đề ông quan tâm là quyền tài sản: khi quyền của một người được xác định rõ ràng, người khác sẽ có cơ sở để tin tưởng và giao dịch với họ.",
+  "start": 55.712,
+  "dur": 10.572
+ },
+ {
+  "block": "B02",
+  "i": 9,
+  "text": "Hãy quay lại với hai mảnh đất lúc đầu.",
+  "start": 66.734,
+  "dur": 2.397
+ },
+ {
+  "block": "B02",
+  "i": 10,
+  "text": "Khi người bán mở cuốn sổ đỏ ra, thứ bạn quan tâm không phải màu bìa.",
+  "start": 69.581,
+  "dur": 4.381
+ },
+ {
+  "block": "B02",
+  "i": 11,
+  "text": "Bạn muốn biết người đang ngồi trước mặt có quyền chuyển nhượng mảnh đất hay không.",
+  "start": 74.411,
+  "dur": 5.511
+ },
+ {
+  "block": "B02",
+  "i": 12,
+  "text": "Bạn muốn biết diện tích, ranh giới được ghi nhận thế nào, và nếu xảy ra tranh chấp thì mình có căn cứ gì để bảo vệ quyền lợi.",
+  "start": 80.373,
+  "dur": 8.519
+ },
+ {
+  "block": "B02",
+  "i": 13,
+  "text": "Nói cách khác, cuốn sổ đỏ không làm mảnh đất tốt hơn, nhưng nó giúp bạn yên tâm hơn về quyền mà mình sắp nhận được.",
+  "start": 89.342,
+  "dur": 7.751
+ },
+ {
+  "block": "B02",
+  "i": 14,
+  "text": "Và sự khác biệt ấy có thể xuất hiện ngay trong cách thị trường định giá nhà đất.",
+  "start": 97.543,
+  "dur": 4.797
+ },
+ {
+  "block": "B02",
+  "i": 15,
+  "text": "Nhà nghiên cứu Annette Kim từng phân tích gần ba nghìn tin rao bán nhà tại Thành phố Hồ Chí Minh trong giai đoạn một nghìn chín trăm chín mươi tám đến hai nghìn lẻ một.",
+  "start": 102.79,
+  "dur": 10.284
+ },
+ {
+  "block": "B02",
+  "i": 16,
+  "text": "Bà nhận thấy những tin có nhắc đến giấy tờ hoặc chủ quyền có mức giá chào cao hơn khoảng bảy phẩy hai phần trăm so với nhóm không nhắc đến điều đó, sau khi xét đến một số khác biệt về vị trí và đặc điểm căn nhà.",
+  "start": 113.524,
+  "dur": 14.412
+ },
+ {
+  "block": "B02",
+  "i": 17,
+  "text": "Đây là giá người bán đưa ra, không phải giá giao dịch thực tế.",
+  "start": 128.386,
+  "dur": 3.826
+ },
+ {
+  "block": "B02",
+  "i": 18,
+  "text": "Vì vậy, con số này không có nghĩa cứ có sổ đỏ thì bất động sản sẽ tăng giá bảy phẩy hai phần trăm.",
+  "start": 132.662,
+  "dur": 6.429
+ },
+ {
+  "block": "B02",
+  "i": 19,
+  "text": "Nhưng nó cho chúng ta một manh mối: giấy tờ pháp lý có thể là một yếu tố mà thị trường sẵn sàng trả thêm tiền để có được.",
+  "start": 139.541,
+  "dur": 8.189
+ },
+ {
+  "block": "B02",
+  "i": 20,
+  "text": "Hãy thử một ví dụ đơn giản.",
+  "start": 148.179,
+  "dur": 1.703
+ },
+ {
+  "block": "B02",
+  "i": 21,
+  "text": "Một mảnh đất có thể mang lại cho bạn khoản lợi ích một tỷ đồng.",
+  "start": 150.333,
+  "dur": 4.37
+ },
+ {
+  "block": "B02",
+  "i": 22,
+  "text": "Nhưng nếu có hai mươi phần trăm khả năng bạn mất toàn bộ khoản lợi ích đó, giá trị kỳ vọng chỉ còn tám trăm triệu đồng.",
+  "start": 155.153,
+  "dur": 8.029
+ },
+ {
+  "block": "B02",
+  "i": 23,
+  "text": "Nếu rủi ro ấy giảm xuống còn hai phần trăm, giá trị kỳ vọng sẽ tăng lên chín trăm tám mươi triệu đồng.",
+  "start": 163.631,
+  "dur": 6.578
+ },
+ {
+  "block": "B02",
+  "i": 24,
+  "text": "Chênh lệch một trăm tám mươi triệu đồng, dù mảnh đất chẳng thay đổi một mét vuông nào.",
+  "start": 170.659,
+  "dur": 5.693
+ },
+ {
+  "block": "B02",
+  "i": 25,
+  "text": "Đây chỉ là phép tính giả định để minh họa cho tác động của rủi ro, không phải công thức định giá bất động sản.",
+  "start": 176.802,
+  "dur": 7.25
+ },
+ {
+  "block": "B02",
+  "i": 26,
+  "text": "Nhưng nó cho thấy một điều: giá trị của tài sản không chỉ nằm ở những gì chúng ta nhìn thấy, mà còn nằm ở mức độ chắc chắn rằng chúng ta có thể thực sự sử dụng và hưởng lợi từ nó.",
+  "start": 184.502,
+  "dur": 12.183
+ },
+ {
+  "block": "B02",
+  "i": 27,
+  "text": "Và điều thú vị hơn là bạn không nhất thiết phải bán đất mới hưởng được lợi ích này.",
+  "start": 197.135,
+  "dur": 5.533
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Bây giờ, hãy cất tờ giấy trả giá đi.",
+  "start": 0,
+  "dur": 2.507
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Bạn không còn là người đi mua đất nữa.",
+  "start": 2.957,
+  "dur": 2.397
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Bạn là chủ một khu vườn.",
+  "start": 5.803,
+  "dur": 1.554
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Trước cửa nhà có vài bầu cà phê giống đang chờ được trồng.",
+  "start": 7.807,
+  "dur": 3.901
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Trong vườn còn một dải đất trống nằm sát ranh giới với nhà bên cạnh.",
+  "start": 12.158,
+  "dur": 4.434
+ },
+ {
+  "block": "B03",
+  "i": 6,
+  "text": "Bạn biết rằng cà phê không thể cho thu hoạch ngay trong mùa này.",
+  "start": 17.042,
+  "dur": 3.826
+ },
+ {
+  "block": "B03",
+  "i": 7,
+  "text": "Bạn phải bỏ tiền mua giống, dành đất, chăm sóc và đợi vài năm mới bắt đầu có thu nhập.",
+  "start": 21.318,
+  "dur": 5.895
+ },
+ {
+  "block": "B03",
+  "i": 8,
+  "text": "Nhưng có một vấn đề.",
+  "start": 27.663,
+  "dur": 1.266
+ },
+ {
+  "block": "B03",
+  "i": 9,
+  "text": "Gia đình bên cạnh cũng cho rằng dải đất ấy thuộc về họ.",
+  "start": 29.379,
+  "dur": 3.613
+ },
+ {
+  "block": "B03",
+  "i": 10,
+  "text": "Khi đất còn bỏ trống, hai nhà có thể chưa cần giải quyết chuyện này.",
+  "start": 33.442,
+  "dur": 4.423
+ },
+ {
+  "block": "B03",
+  "i": 11,
+  "text": "Ngay khi bạn trồng cây xuống, tình hình bắt đầu khác.",
+  "start": 38.315,
+  "dur": 3.186
+ },
+ {
+  "block": "B03",
+  "i": 12,
+  "text": "Một năm sau, cây đã bén rễ.",
+  "start": 41.951,
+  "dur": 1.789
+ },
+ {
+  "block": "B03",
+  "i": 13,
+  "text": "Hai năm sau, nếu xảy ra tranh chấp, bạn không thể nhổ cái cây lên, gói luôn hai năm công chăm rồi mang về.",
+  "start": 44.19,
+  "dur": 6.578
+ },
+ {
+  "block": "B03",
+  "i": 14,
+  "text": "Ngay cả khi tin rằng mình có thể thắng trong một vụ tranh chấp, bạn vẫn phải tính đến thời gian và tiền bạc để giải quyết nó.",
+  "start": 51.218,
+  "dur": 8.189
+ },
+ {
+  "block": "B03",
+  "i": 15,
+  "text": "Thay vì trồng cà phê, có lẽ bạn sẽ chọn một loại cây ngắn ngày.",
+  "start": 59.857,
+  "dur": 3.975
+ },
+ {
+  "block": "B03",
+  "i": 16,
+  "text": "Thu hoạch xong trong vài tháng, có chuyện gì xảy ra cũng đỡ thiệt hại.",
+  "start": 64.282,
+  "dur": 4.359
+ },
+ {
+  "block": "B03",
+  "i": 17,
+  "text": "Bây giờ chúng ta chỉ thay đổi một điều.",
+  "start": 69.091,
+  "dur": 2.557
+ },
+ {
+  "block": "B03",
+  "i": 18,
+  "text": "Ranh giới được kiểm tra, hai hộ cùng xác nhận và nếu xảy ra bất đồng, đã có căn cứ để giải quyết.",
+  "start": 72.098,
+  "dur": 6.493
+ },
+ {
+  "block": "B03",
+  "i": 19,
+  "text": "Tiền tiết kiệm của bạn vẫn bằng ấy.",
+  "start": 79.041,
+  "dur": 2.045
+ },
+ {
+  "block": "B03",
+  "i": 20,
+  "text": "Giá cà phê dự kiến vẫn như hôm qua.",
+  "start": 81.535,
+  "dur": 2.141
+ },
+ {
+  "block": "B03",
+  "i": 21,
+  "text": "Nhưng bạn có thêm lý do để trồng những cái cây mà trước đó mình còn do dự.",
+  "start": 84.126,
+  "dur": 4.85
+ },
+ {
+  "block": "B03",
+  "i": 22,
+  "text": "Đây là cách quyền sử dụng đất có thể ảnh hưởng đến một quyết định đầu tư.",
+  "start": 89.426,
+  "dur": 5.33
+ },
+ {
+  "block": "B03",
+  "i": 23,
+  "text": "Không phải vì người chủ bỗng có thêm tiền, mà vì họ có cơ sở để tin rằng công sức bỏ ra hôm nay sẽ đem lại lợi ích cho mình trong tương lai.",
+  "start": 95.206,
+  "dur": 9.245
+ },
+ {
+  "block": "B03",
+  "i": 24,
+  "text": "Hai nhà kinh tế Đỗ Quy Toàn và Lakshmi Iyer từng nghiên cứu dấu vết của sự thay đổi này tại Việt Nam.",
+  "start": 104.901,
+  "dur": 6.439
+ },
+ {
+  "block": "B03",
+  "i": 25,
+  "text": "Họ so sánh tình hình sử dụng đất giữa những tỉnh có mức độ cấp giấy chứng nhận khác nhau trong giai đoạn từ năm một nghìn chín trăm chín mươi ba đến năm một nghìn chín trăm chín mươi tám.",
+  "start": 111.79,
+  "dur": 12.126
+ },
+ {
+  "block": "B03",
+  "i": 26,
+  "text": "Thay vì hỏi người dân cảm thấy yên tâm hơn bao nhiêu, họ xem người dân đã dành đất cho những loại cây gì.",
+  "start": 124.366,
+  "dur": 6.813
+ },
+ {
+  "block": "B03",
+  "i": 27,
+  "text": "Ban đầu, nhóm tỉnh về sau cấp giấy rộng hơn thực ra dành tỷ trọng diện tích thấp hơn cho cây công nghiệp lâu năm và cây ăn quả.",
+  "start": 131.629,
+  "dur": 8.317
+ },
+ {
+  "block": "B03",
+  "i": 28,
+  "text": "Năm năm sau, nhóm này vượt lên.",
+  "start": 140.395,
+  "dur": 1.831
+ },
+ {
+  "block": "B03",
+  "i": 29,
+  "text": "Chênh lệch về mức thay đổi tỷ trọng diện tích giữa hai nhóm là năm phẩy sáu điểm phần trăm.",
+  "start": 142.677,
+  "dur": 5.949
+ },
+ {
+  "block": "B03",
+  "i": 30,
+  "text": "Các tỉnh vẫn có thể khác nhau bởi những yếu tố khác trong cùng giai đoạn, nên chúng ta cần thận trọng khi diễn giải con số này.",
+  "start": 149.075,
+  "dur": 8.061
+ },
+ {
+  "block": "B03",
+  "i": 31,
+  "text": "Nhưng nghiên cứu còn cho thấy một chi tiết đáng chú ý.",
+  "start": 157.586,
+  "dur": 3.271
+ },
+ {
+  "block": "B03",
+  "i": 32,
+  "text": "Trong thời kỳ đó, số liệu chưa cho thấy việc cấp giấy rộng hơn đi cùng sự gia tăng rõ rệt trong vay vốn.",
+  "start": 161.307,
+  "dur": 6.781
+ },
+ {
+  "block": "B03",
+  "i": 33,
+  "text": "Thu nhập nông nghiệp cũng chưa tăng rõ ràng trong kỳ khảo sát.",
+  "start": 168.538,
+  "dur": 3.549
+ },
+ {
+  "block": "B03",
+  "i": 34,
+  "text": "Các tác giả nghiêng về lời giải thích rằng người dân có thể an tâm hơn khi thực hiện những khoản đầu tư dài hạn trên đất.",
+  "start": 172.537,
+  "dur": 8.018
+ },
+ {
+  "block": "B03",
+  "i": 35,
+  "text": "Điều này khá phù hợp với câu chuyện về những cây cà phê.",
+  "start": 181.005,
+  "dur": 3.314
+ },
+ {
+  "block": "B03",
+  "i": 36,
+  "text": "Ngày người nông dân nhận được giấy, rổ thu hoạch vẫn còn trống.",
+  "start": 184.769,
+  "dur": 4.114
+ },
+ {
+  "block": "B03",
+  "i": 37,
+  "text": "Nhưng nếu nhờ đó mà họ quyết định trồng thêm cây, và những cái cây sau này đem lại sản phẩm có giá trị lớn hơn chi phí đã bỏ ra, nền kinh tế có thêm của cải.",
+  "start": 189.333,
+  "dur": 10.359
+ },
+ {
+  "block": "B03",
+  "i": 38,
+  "text": "Một thay đổi trong quyền tài sản có thể dẫn đến một thay đổi trong cách con người sử dụng tài nguyên.",
+  "start": 200.141,
+  "dur": 6.578
+ },
+ {
+  "block": "B03",
+  "i": 39,
+  "text": "Tuy nhiên, đầu tư mới chỉ là một phần của câu chuyện.",
+  "start": 207.169,
+  "dur": 3.559
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Hãy tưởng tượng bạn chuyển đến một vùng quê và muốn thuê một mảnh đất để trồng rau.",
+  "start": 0,
+  "dur": 5.586
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Người chủ nói rằng gia đình họ đã sử dụng mảnh đất này suốt mấy chục năm.",
+  "start": 6.036,
+  "dur": 5.063
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Bạn hỏi làm sao để biết điều đó.",
+  "start": 11.549,
+  "dur": 2.258
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "Họ bảo: “Cứ ra hỏi bác ở đầu ngõ.",
+  "start": 14.257,
+  "dur": 2.45
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Bác ấy sống ở đây từ nhỏ, chuyện nhà nào bác cũng biết.”",
+  "start": 17.157,
+  "dur": 3.762
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Nếu bác ấy đang ở nhà, nhớ đúng mọi chuyện và được cả hai bên tin tưởng, giao dịch có thể diễn ra khá thuận lợi.",
+  "start": 21.369,
+  "dur": 7.463
+ },
+ {
+  "block": "B04",
+  "i": 7,
+  "text": "Nhưng nếu bác ấy đang đi thăm con vài tháng thì sao?",
+  "start": 29.283,
+  "dur": 2.706
+ },
+ {
+  "block": "B04",
+  "i": 8,
+  "text": "Người trong làng có thể tìm được những người khác để hỏi.",
+  "start": 32.439,
+  "dur": 3.634
+ },
+ {
+  "block": "B04",
+  "i": 9,
+  "text": "Còn bạn là người từ nơi xa đến, ngày mai phải trở về thành phố.",
+  "start": 36.523,
+  "dur": 4.199
+ },
+ {
+  "block": "B04",
+  "i": 10,
+  "text": "Bạn có dám đặt cọc ngay không?",
+  "start": 41.172,
+  "dur": 1.639
+ },
+ {
+  "block": "B04",
+  "i": 11,
+  "text": "Để một giao dịch diễn ra, con người phải thực hiện rất nhiều công việc ngoài chuyện trao tiền và nhận tài sản.",
+  "start": 43.261,
+  "dur": 7.282
+ },
+ {
+  "block": "B04",
+  "i": 12,
+  "text": "Bạn phải tìm người bán, kiểm tra thông tin, xác minh quyền của họ, thương lượng và chuẩn bị cách xử lý nếu thỏa thuận không được thực hiện.",
+  "start": 50.993,
+  "dur": 9.181
+ },
+ {
+  "block": "B04",
+  "i": 13,
+  "text": "Thời gian đi lại, tiền xác minh, buổi làm việc phải nghỉ và công sức giải quyết bất đồng đều là những khoản chi phí.",
+  "start": 60.624,
+  "dur": 7.485
+ },
+ {
+  "block": "B04",
+  "i": 14,
+  "text": "Trong kinh tế học, chúng thuộc một nhóm được gọi là chi phí giao dịch.",
+  "start": 68.559,
+  "dur": 4.253
+ },
+ {
+  "block": "B04",
+  "i": 15,
+  "text": "Đây cũng là một nội dung quan trọng trong các nghiên cứu của Douglass North.",
+  "start": 73.261,
+  "dur": 4.519
+ },
+ {
+  "block": "B04",
+  "i": 16,
+  "text": "Một thị trường không chỉ phụ thuộc vào việc có người muốn mua và người muốn bán.",
+  "start": 78.231,
+  "dur": 5.106
+ },
+ {
+  "block": "B04",
+  "i": 17,
+  "text": "Nó còn phụ thuộc vào việc hai người ấy phải tốn bao nhiêu công sức mới có thể tin tưởng và làm ăn với nhau.",
+  "start": 83.787,
+  "dur": 6.823
+ },
+ {
+  "block": "B04",
+  "i": 18,
+  "text": "Trong nghiên cứu về thị trường nhà ở Thành phố Hồ Chí Minh, Annette Kim mô tả những trường hợp người giữ nhà có cả một xấp giấy tờ.",
+  "start": 91.06,
+  "dur": 8.786
+ },
+ {
+  "block": "B04",
+  "i": 19,
+  "text": "Tờ sau nối với tờ trước qua những lần chuyển giao được địa phương xác nhận, lần ngược về giấy gốc.",
+  "start": 100.296,
+  "dur": 6.749
+ },
+ {
+  "block": "B04",
+  "i": 20,
+  "text": "Hãy tưởng tượng bạn phải tự kiểm tra toàn bộ xấp giấy ấy.",
+  "start": 107.495,
+  "dur": 3.538
+ },
+ {
+  "block": "B04",
+  "i": 21,
+  "text": "Tên trên tờ mới nhất dẫn đến một cái tên khác.",
+  "start": 111.483,
+  "dur": 3.09
+ },
+ {
+  "block": "B04",
+  "i": 22,
+  "text": "Rồi thêm một cái tên nữa.",
+  "start": 115.023,
+  "dur": 1.469
+ },
+ {
+  "block": "B04",
+  "i": 23,
+  "text": "Nếu hai tờ giấy ở giữa không khớp nhau, bạn phải dừng lại để tìm hiểu.",
+  "start": 116.941,
+  "dur": 4.711
+ },
+ {
+  "block": "B04",
+  "i": 24,
+  "text": "Căn nhà trước mặt vẫn đẹp như lúc bạn bước vào, nhưng việc mua nó trở nên tốn kém và phức tạp hơn.",
+  "start": 122.103,
+  "dur": 6.578
+ },
+ {
+  "block": "B04",
+  "i": 25,
+  "text": "Một hệ thống hồ sơ đáng tin cậy, được cập nhật và có thể tra cứu giúp những người đến sau sử dụng lại một phần kết quả xác minh của những người đi trước.",
+  "start": 129.131,
+  "dur": 10.604
+ },
+ {
+  "block": "B04",
+  "i": 26,
+  "text": "Họ vẫn phải kiểm tra tài sản và giấy tờ cần thiết, nhưng có thể bớt được một số công việc không cần làm lại từ đầu.",
+  "start": 140.185,
+  "dur": 8.103
+ },
+ {
+  "block": "B04",
+  "i": 27,
+  "text": "Và đây là một lợi ích kinh tế ngay cả khi mảnh đất chưa sản xuất thêm một cân rau nào.",
+  "start": 148.738,
+  "dur": 5.479
+ },
+ {
+  "block": "B04",
+  "i": 28,
+  "text": "Thời gian trước đây dùng để tìm người làm chứng hay giải quyết bất đồng có thể được dùng vào những việc khác.",
+  "start": 154.667,
+  "dur": 7.421
+ },
+ {
+  "block": "B04",
+  "i": 29,
+  "text": "Quan trọng hơn, người chủ đất không còn chỉ phải tìm kiếm đối tác trong số những người quen biết mình.",
+  "start": 162.538,
+  "dur": 6.183
+ },
+ {
+  "block": "B04",
+  "i": 30,
+  "text": "Một người từ nơi khác đến cũng có thể có đủ cơ sở để thực hiện giao dịch.",
+  "start": 169.171,
+  "dur": 5.159
+ },
+ {
+  "block": "B04",
+  "i": 31,
+  "text": "Thị trường của mảnh đất ấy có thể trở nên rộng hơn.",
+  "start": 174.781,
+  "dur": 3.677
+ },
+ {
+  "block": "B04",
+  "i": 32,
+  "text": "Và trong số những người sẵn sàng giao dịch với chủ đất, có một người khá đặc biệt.",
+  "start": 178.907,
+  "dur": 5.586
+ },
+ {
+  "block": "B04",
+  "i": 33,
+  "text": "Họ sẵn sàng đưa tiền, mặc dù chẳng có ý định trồng bất kỳ cái cây nào trên đó.",
+  "start": 184.943,
+  "dur": 5.245
+ },
+ {
+  "block": "B04",
+  "i": 34,
+  "text": "Đó là người cho vay.",
+  "start": 190.638,
+  "dur": 1.234
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Gia đình bạn có một khu vườn.",
+  "start": 0,
+  "dur": 1.767
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Mỗi năm, vào những tuần khô nhất, một phần cây trồng bị ảnh hưởng vì thiếu nước.",
+  "start": 2.217,
+  "dur": 5.351
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Bạn biết rằng nếu có thêm một chiếc máy bơm, gia đình có thể giữ được nhiều sản phẩm hơn.",
+  "start": 8.019,
+  "dur": 5.682
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Vấn đề là bạn không đủ tiền mua máy.",
+  "start": 14.151,
+  "dur": 2.429
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Thứ có giá trị nhất mà gia đình đang nắm giữ lại chính là khu vườn.",
+  "start": 17.029,
+  "dur": 4.274
+ },
+ {
+  "block": "B05",
+  "i": 6,
+  "text": "Nếu bán quyền sử dụng đất đi để lấy tiền, bạn chẳng còn khu vườn nào để lắp máy bơm.",
+  "start": 21.753,
+  "dur": 5.842
+ },
+ {
+  "block": "B05",
+  "i": 7,
+  "text": "Quyền thế chấp mở ra một cách thu xếp khác, nếu tài sản đáp ứng các điều kiện và bên cho vay chấp nhận.",
+  "start": 28.045,
+  "dur": 6.791
+ },
+ {
+  "block": "B05",
+  "i": 8,
+  "text": "Gia đình vẫn tiếp tục sử dụng đất, đồng thời dùng quyền sử dụng đất làm tài sản bảo đảm cho nghĩa vụ trả nợ.",
+  "start": 35.287,
+  "dur": 7.495
+ },
+ {
+  "block": "B05",
+  "i": 9,
+  "text": "Ngân hàng có thêm căn cứ để xem xét khả năng thu hồi tiền nếu người vay không thực hiện được nghĩa vụ của mình.",
+  "start": 43.232,
+  "dur": 7.218
+ },
+ {
+  "block": "B05",
+  "i": 10,
+  "text": "Tất nhiên, ngân hàng còn phải đánh giá thu nhập, khả năng trả nợ và việc xử lý tài sản bảo đảm nếu có vấn đề xảy ra.",
+  "start": 50.9,
+  "dur": 7.986
+ },
+ {
+  "block": "B05",
+  "i": 11,
+  "text": "Có sổ đỏ không đồng nghĩa với việc cứ đến ngân hàng là vay được tiền.",
+  "start": 59.336,
+  "dur": 4.775
+ },
+ {
+  "block": "B05",
+  "i": 12,
+  "text": "Nhưng hãy tưởng tượng khoản vay được chấp thuận.",
+  "start": 64.561,
+  "dur": 2.887
+ },
+ {
+  "block": "B05",
+  "i": 13,
+  "text": "Một trăm triệu đồng xuất hiện trong tài khoản của bạn.",
+  "start": 67.899,
+  "dur": 3.495
+ },
+ {
+  "block": "B05",
+  "i": 14,
+  "text": "Gia đình đã giàu thêm một trăm triệu đồng chưa?",
+  "start": 71.844,
+  "dur": 2.685
+ },
+ {
+  "block": "B05",
+  "i": 15,
+  "text": "Nếu chỉ chụp màn hình số dư, bạn sẽ có một bức ảnh trông rất giàu.",
+  "start": 74.979,
+  "dur": 4.455
+ },
+ {
+  "block": "B05",
+  "i": 16,
+  "text": "Nhưng ở một trang khác, gia đình cũng vừa có thêm một khoản nợ gốc một trăm triệu đồng, cùng nghĩa vụ trả lãi.",
+  "start": 79.884,
+  "dur": 7.197
+ },
+ {
+  "block": "B05",
+  "i": 17,
+  "text": "Tài sản ròng chưa tăng thêm một trăm triệu nào chỉ vì khoản tiền vay được giải ngân.",
+  "start": 87.531,
+  "dur": 5.074
+ },
+ {
+  "block": "B05",
+  "i": 18,
+  "text": "Vậy giá trị thực sự được tạo ra ở đâu?",
+  "start": 93.055,
+  "dur": 2.781
+ },
+ {
+  "block": "B05",
+  "i": 19,
+  "text": "Hãy cho chiếc máy bơm hoạt động qua một mùa khô.",
+  "start": 96.285,
+  "dur": 2.706
+ },
+ {
+  "block": "B05",
+  "i": 20,
+  "text": "Nhờ có nước, gia đình giữ được một phần sản lượng mà trước đây có thể đã mất.",
+  "start": 99.441,
+  "dur": 5.469
+ },
+ {
+  "block": "B05",
+  "i": 21,
+  "text": "Nếu giá trị phần sản lượng ấy lớn hơn các chi phí đầu tư, vận hành, lãi vay và công sức bỏ thêm, dự án có thể đem lại lợi ích kinh tế.",
+  "start": 105.36,
+  "dur": 8.932
+ },
+ {
+  "block": "B05",
+  "i": 22,
+  "text": "Đó mới là phần giá trị được tạo ra.",
+  "start": 114.742,
+  "dur": 2.471
+ },
+ {
+  "block": "B05",
+  "i": 23,
+  "text": "Cuốn sổ đỏ không tự sinh ra tiền.",
+  "start": 117.663,
+  "dur": 2.066
+ },
+ {
+  "block": "B05",
+  "i": 24,
+  "text": "Nó có thể giúp người chủ tiếp cận nguồn vốn cần thiết để thực hiện một công việc có ích mà trước đó họ chưa đủ khả năng thực hiện.",
+  "start": 120.179,
+  "dur": 9.245
+ },
+ {
+  "block": "B05",
+  "i": 25,
+  "text": "Một nghiên cứu sử dụng dữ liệu khảo sát mức sống năm hai nghìn lẻ bốn tại Việt Nam cho thấy, sau khi xét đến một số đặc điểm của hộ và khác biệt giữa các tỉnh, xác suất đã vay tại Ngân hàng Nông nghiệp và Phát triển nông thôn cao hơn khoảng tám phẩy tám điểm phần trăm ở nhóm hộ có giấy chứng nhận cho ít nhất một thửa đất.",
+  "start": 129.874,
+  "dur": 21.845
+ },
+ {
+  "block": "B05",
+  "i": 26,
+  "text": "Tại Ngân hàng Chính sách xã hội, nơi có hình thức cho vay theo nhóm, nghiên cứu chưa tìm thấy mối liên hệ rõ tương tự.",
+  "start": 152.169,
+  "dur": 7.207
+ },
+ {
+  "block": "B05",
+  "i": 27,
+  "text": "Kết quả này chưa chứng minh rằng chỉ cần cấp thêm một cuốn sổ là xác suất vay sẽ tăng đúng mức đó.",
+  "start": 159.827,
+  "dur": 6.151
+ },
+ {
+  "block": "B05",
+  "i": 28,
+  "text": "Có những gia đình chủ động làm giấy vì đã có kế hoạch vay tiền.",
+  "start": 166.428,
+  "dur": 4.05
+ },
+ {
+  "block": "B05",
+  "i": 29,
+  "text": "Cũng có những gia đình đủ giấy tờ nhưng chẳng có nhu cầu vay.",
+  "start": 170.928,
+  "dur": 3.57
+ },
+ {
+  "block": "B05",
+  "i": 30,
+  "text": "Tuy nhiên, sự khác biệt giữa hai ngân hàng cho thấy giấy tờ có thể mang ý nghĩa khác nhau tùy thuộc vào cách bên cho vay hoạt động.",
+  "start": 174.948,
+  "dur": 8.125
+ },
+ {
+  "block": "B05",
+  "i": 31,
+  "text": "Giá trị của một quyền không chỉ nằm ở việc nó được ghi nhận trên giấy, mà còn phụ thuộc vào khả năng sử dụng và thực thi quyền ấy trong thực tế.",
+  "start": 183.523,
+  "dur": 9.682
+ },
+ {
+  "block": "B05",
+  "i": 32,
+  "text": "Và nếu gia đình bạn không muốn vay tiền mua máy bơm thì sao?",
+  "start": 193.655,
+  "dur": 3.389
+ },
+ {
+  "block": "B05",
+  "i": 33,
+  "text": "Có thể ngay bên kia bờ đã có sẵn một chiếc máy mà chẳng cần ai vay thêm đồng nào.",
+  "start": 197.493,
+  "dur": 4.999
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Trong làng có hai gia đình.",
+  "start": 0,
+  "dur": 1.426
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Gia đình thứ nhất có một khu vườn, nhưng các thành viên vừa tìm được công việc ở thị trấn.",
+  "start": 1.876,
+  "dur": 5.906
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Họ muốn giữ quyền sử dụng đất để sau này còn có thể quay về, nhưng không đủ thời gian chăm sóc khu vườn.",
+  "start": 8.232,
+  "dur": 6.887
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Gia đình thứ hai thì ngược lại.",
+  "start": 15.569,
+  "dur": 1.949
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Họ có máy bơm, có người biết chăm cây, còn đủ sức lao động, nhưng lại thiếu đất canh tác.",
+  "start": 17.968,
+  "dur": 5.842
+ },
+ {
+  "block": "B06",
+  "i": 6,
+  "text": "Nếu nhìn riêng từng gia đình, mỗi bên đều thiếu một thứ.",
+  "start": 24.26,
+  "dur": 3.442
+ },
+ {
+  "block": "B06",
+  "i": 7,
+  "text": "Nhưng nếu nhìn cả hai gia đình cùng lúc, mọi thứ cần thiết cho một vụ mùa thực ra đã có đủ.",
+  "start": 28.152,
+  "dur": 5.97
+ },
+ {
+  "block": "B06",
+  "i": 8,
+  "text": "Đất nằm ở bên này.",
+  "start": 34.572,
+  "dur": 1.309
+ },
+ {
+  "block": "B06",
+  "i": 9,
+  "text": "Người và máy móc nằm ở bên kia.",
+  "start": 36.331,
+  "dur": 2.002
+ },
+ {
+  "block": "B06",
+  "i": 10,
+  "text": "Việc còn thiếu là một cách để kết hợp chúng với nhau.",
+  "start": 38.783,
+  "dur": 3.41
+ },
+ {
+  "block": "B06",
+  "i": 11,
+  "text": "Nếu quyền sử dụng đất được xác định rõ, pháp luật cho phép và hai bên có thể tin tưởng vào thỏa thuận, họ có thể ký hợp đồng thuê đất.",
+  "start": 42.643,
+  "dur": 9.234
+ },
+ {
+  "block": "B06",
+  "i": 12,
+  "text": "Gia đình đi làm ở thị trấn có thêm tiền thuê.",
+  "start": 52.327,
+  "dur": 2.866
+ },
+ {
+  "block": "B06",
+  "i": 13,
+  "text": "Gia đình còn lại có thêm đất để phát huy khả năng canh tác của mình.",
+  "start": 55.643,
+  "dur": 4.263
+ },
+ {
+  "block": "B06",
+  "i": 14,
+  "text": "Nhưng hãy cẩn thận khi tính xem cả làng giàu thêm bao nhiêu.",
+  "start": 60.356,
+  "dur": 3.474
+ },
+ {
+  "block": "B06",
+  "i": 15,
+  "text": "Tiền thuê mà một gia đình nhận được cũng chính là tiền mà gia đình kia phải trả.",
+  "start": 64.28,
+  "dur": 5.117
+ },
+ {
+  "block": "B06",
+  "i": 16,
+  "text": "Nếu cộng khoản tiền ấy vào của cải mới của cả làng, chúng ta đã nhầm lẫn giữa việc chuyển tiền từ người này sang người khác và việc tạo ra giá trị.",
+  "start": 69.847,
+  "dur": 9.938
+ },
+ {
+  "block": "B06",
+  "i": 17,
+  "text": "Phần giá trị mới có thể nằm ở những sản phẩm thu hoạch được trên khu đất trước đó chưa được sử dụng hết khả năng, sau khi trừ những chi phí cần thiết.",
+  "start": 80.235,
+  "dur": 9.682
+ },
+ {
+  "block": "B06",
+  "i": 18,
+  "text": "Nó cũng có thể nằm ở công việc mà gia đình thứ nhất thực hiện tại thị trấn.",
+  "start": 90.367,
+  "dur": 5.085
+ },
+ {
+  "block": "B06",
+  "i": 19,
+  "text": "Không cần thêm đất.",
+  "start": 95.901,
+  "dur": 1.042
+ },
+ {
+  "block": "B06",
+  "i": 20,
+  "text": "Không nhất thiết phải mua thêm máy móc.",
+  "start": 97.393,
+  "dur": 2.29
+ },
+ {
+  "block": "B06",
+  "i": 21,
+  "text": "Chỉ cần những nguồn lực đang có được kết hợp theo một cách hiệu quả hơn.",
+  "start": 100.133,
+  "dur": 4.455
+ },
+ {
+  "block": "B06",
+  "i": 22,
+  "text": "Hai nhà nghiên cứu Klaus Deininger và Songqing Jin từng nghiên cứu thị trường thuê đất ở nông thôn Việt Nam.",
+  "start": 105.039,
+  "dur": 6.567
+ },
+ {
+  "block": "B06",
+  "i": 23,
+  "text": "Họ nhận thấy những hộ có nhiều lao động và năng lực canh tác ước tính cao hơn có xu hướng thuê thêm đất.",
+  "start": 112.056,
+  "dur": 6.802
+ },
+ {
+  "block": "B06",
+  "i": 24,
+  "text": "Nghiên cứu không đo được rằng cứ chuyển một thửa đất từ người này sang người khác thì sản lượng sẽ tăng chính xác bao nhiêu.",
+  "start": 119.308,
+  "dur": 8.071
+ },
+ {
+  "block": "B06",
+  "i": 25,
+  "text": "Nhưng kết quả phù hợp với một khả năng quan trọng: thị trường thuê đất giúp tài nguyên tìm đến những người có khả năng sử dụng chúng hiệu quả hơn.",
+  "start": 127.829,
+  "dur": 9.373
+ },
+ {
+  "block": "B06",
+  "i": 26,
+  "text": "Trong kinh tế học, đây là vấn đề phân bổ nguồn lực.",
+  "start": 137.652,
+  "dur": 3.389
+ },
+ {
+  "block": "B06",
+  "i": 27,
+  "text": "Và khi hàng nghìn, hàng triệu gia đình có thể đưa ra những lựa chọn tương tự, tác động không còn giới hạn trong một khu vườn.",
+  "start": 141.491,
+  "dur": 8.061
+ },
+ {
+  "block": "B06",
+  "i": 28,
+  "text": "Đất đai, lao động và vốn có thể được kết hợp theo những cách trước đây khó thực hiện hơn.",
+  "start": 150.001,
+  "dur": 6.151
+ },
+ {
+  "block": "B06",
+  "i": 29,
+  "text": "Đến đây, chúng ta đã bắt đầu nhìn thấy mối liên hệ giữa một cuốn sổ đỏ và sự phát triển của cả nền kinh tế.",
+  "start": 156.603,
+  "dur": 7.57
+ },
+ {
+  "block": "B06",
+  "i": 30,
+  "text": "Nhưng vẫn còn một câu hỏi.",
+  "start": 164.623,
+  "dur": 1.586
+ },
+ {
+  "block": "B06",
+  "i": 31,
+  "text": "Liệu cứ cấp thêm giấy tờ, làm giá đất tăng lên, thì xã hội sẽ giàu có hơn?",
+  "start": 166.659,
+  "dur": 4.957
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Hãy trở lại ngôi làng của chúng ta.",
+  "start": 0,
+  "dur": 2.045
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Ở ranh giới giữa hai gia đình có một cái giếng mà cả hai bên đã cùng sử dụng suốt nhiều năm.",
+  "start": 2.495,
+  "dur": 6.013
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Trong quá trình lập hồ sơ đất đai, đường ranh bị ghi lệch, khiến cái giếng nằm hoàn toàn trong phần đất được ghi nhận cho một gia đình.",
+  "start": 8.957,
+  "dur": 8.722
+ },
+ {
+  "block": "B07",
+  "i": 4,
+  "text": "Bây giờ, mảnh đất của gia đình ấy có thể được định giá cao hơn.",
+  "start": 18.129,
+  "dur": 4.37
+ },
+ {
+  "block": "B07",
+  "i": 5,
+  "text": "Ngoài diện tích đất, người mua còn nhìn thấy một nguồn nước mà họ có thể kiểm soát.",
+  "start": 22.949,
+  "dur": 5.469
+ },
+ {
+  "block": "B07",
+  "i": 6,
+  "text": "Nếu chỉ nhìn vào giá trị tài sản của gia đình này, chúng ta có thể nghĩ rằng một nét mực đã tạo ra của cải.",
+  "start": 28.868,
+  "dur": 7.079
+ },
+ {
+  "block": "B07",
+  "i": 7,
+  "text": "Nhưng hãy bước sang nhà bên cạnh.",
+  "start": 36.397,
+  "dur": 1.938
+ },
+ {
+  "block": "B07",
+  "i": 8,
+  "text": "Gia đình ấy vừa mất khả năng tiếp cận một nguồn nước mà họ đã sử dụng từ lâu.",
+  "start": 38.785,
+  "dur": 5.479
+ },
+ {
+  "block": "B07",
+  "i": 9,
+  "text": "Cái giếng vẫn ở nguyên chỗ cũ.",
+  "start": 44.715,
+  "dur": 1.927
+ },
+ {
+  "block": "B07",
+  "i": 10,
+  "text": "Lượng nước vẫn bằng ấy.",
+  "start": 47.092,
+  "dur": 1.629
+ },
+ {
+  "block": "B07",
+  "i": 11,
+  "text": "Thứ vừa thay đổi chủ yếu là cách quyền kiểm soát được phân chia giữa hai gia đình.",
+  "start": 49.171,
+  "dur": 5.287
+ },
+ {
+  "block": "B07",
+  "i": 12,
+  "text": "Nếu sau đó cả hai còn phải bỏ nhiều ngày làm việc để giải quyết tranh chấp, ngôi làng có thể mất thêm thời gian và tiền bạc.",
+  "start": 54.908,
+  "dur": 8.135
+ },
+ {
+  "block": "B07",
+  "i": 13,
+  "text": "Một hồ sơ rất rõ mà lại ghi sai có thể khiến sai lầm bền hơn.",
+  "start": 63.493,
+  "dur": 3.89
+ },
+ {
+  "block": "B07",
+  "i": 14,
+  "text": "Ngay cả khi hồ sơ ban đầu chính xác, giá trị sử dụng của nó cũng có thể suy giảm nếu những thay đổi về quyền sử dụng đất ngoài thực tế không được cập nhật.",
+  "start": 67.833,
+  "dur": 10.359
+ },
+ {
+  "block": "B07",
+  "i": 15,
+  "text": "Người mua đến sau lại phải tìm người hỏi chuyện, lần từng tờ giấy và xác minh những điều đáng lẽ đã có thể kiểm tra từ hồ sơ.",
+  "start": 78.642,
+  "dur": 8.359
+ },
+ {
+  "block": "B07",
+  "i": 16,
+  "text": "Điều đó đưa chúng ta trở lại một phần quan trọng trong tư tưởng của North.",
+  "start": 87.451,
+  "dur": 4.541
+ },
+ {
+  "block": "B07",
+  "i": 17,
+  "text": "Không chỉ cần có những quy tắc trên giấy.",
+  "start": 92.442,
+  "dur": 2.589
+ },
+ {
+  "block": "B07",
+  "i": 18,
+  "text": "Cách những quy tắc ấy được thực hiện cũng ảnh hưởng đến kết quả kinh tế.",
+  "start": 95.481,
+  "dur": 4.935
+ },
+ {
+  "block": "B07",
+  "i": 19,
+  "text": "Bây giờ, hãy tưởng tượng một tình huống khác.",
+  "start": 100.866,
+  "dur": 2.834
+ },
+ {
+  "block": "B07",
+  "i": 20,
+  "text": "Một buổi sáng, tất cả gia đình trong làng đều quyết định tăng giá rao bán đất của mình lên hai mươi phần trăm.",
+  "start": 104.15,
+  "dur": 7.175
+ },
+ {
+  "block": "B07",
+  "i": 21,
+  "text": "Chưa có ai mua.",
+  "start": 111.775,
+  "dur": 0.807
+ },
+ {
+  "block": "B07",
+  "i": 22,
+  "text": "Chưa có hợp đồng thuê mới.",
+  "start": 113.033,
+  "dur": 1.511
+ },
+ {
+  "block": "B07",
+  "i": 23,
+  "text": "Cây trồng vẫn chưa đến kỳ thu hoạch.",
+  "start": 114.994,
+  "dur": 2.354
+ },
+ {
+  "block": "B07",
+  "i": 24,
+  "text": "Cả làng đã giàu thêm hai mươi phần trăm chưa?",
+  "start": 117.798,
+  "dur": 2.685
+ },
+ {
+  "block": "B07",
+  "i": 25,
+  "text": "Giá đất có thể phản ánh những lợi ích kinh tế thực sự mà người mua kỳ vọng nhận được trong tương lai.",
+  "start": 120.933,
+  "dur": 6.813
+ },
+ {
+  "block": "B07",
+  "i": 26,
+  "text": "Chẳng hạn, chi phí giao dịch thấp hơn, khả năng đầu tư thuận lợi hơn hoặc thu nhập dự kiến từ việc sử dụng đất cao hơn.",
+  "start": 128.195,
+  "dur": 7.805
+ },
+ {
+  "block": "B07",
+  "i": 27,
+  "text": "Người mua có thể sẵn sàng trả trước một phần lợi ích tương lai ấy cho người bán thông qua giá đất hôm nay.",
+  "start": 136.45,
+  "dur": 6.973
+ },
+ {
+  "block": "B07",
+  "i": 28,
+  "text": "Nhưng khi những lợi ích đó thực sự xuất hiện, chúng ta không nên tính cả phần giá tăng và toàn bộ lợi ích tương lai ấy thành hai món của cải độc lập.",
+  "start": 143.873,
+  "dur": 9.725
+ },
+ {
+  "block": "B07",
+  "i": 29,
+  "text": "Một phần lợi ích đã được phản ánh vào giá tài sản.",
+  "start": 154.047,
+  "dur": 3.079
+ },
+ {
+  "block": "B07",
+  "i": 30,
+  "text": "Và nếu giá rao chỉ tăng vì mọi người cùng kỳ vọng rằng sẽ có người khác mua với giá cao hơn, chưa có căn cứ để kết luận nền kinh tế đã tạo ra thêm sản phẩm hay sử dụng tài nguyên hiệu quả hơn.",
+  "start": 157.577,
+  "dur": 12.759
+ },
+ {
+  "block": "B07",
+  "i": 31,
+  "text": "Muốn biết một thay đổi về quyền sử dụng đất có tạo ra giá trị kinh tế hay không, chúng ta cần nhìn xa hơn bảng giá bất động sản.",
+  "start": 170.785,
+  "dur": 8.551
+ },
+ {
+  "block": "B07",
+  "i": 32,
+  "text": "Có thêm cái cây nào được trồng không?",
+  "start": 179.787,
+  "dur": 2.098
+ },
+ {
+  "block": "B07",
+  "i": 33,
+  "text": "Có thửa đất nào trước đây bị bỏ phí, bây giờ được đưa vào sản xuất không?",
+  "start": 182.335,
+  "dur": 5.138
+ },
+ {
+  "block": "B07",
+  "i": 34,
+  "text": "Có khoản đầu tư hữu ích nào trước đây không thực hiện được, bây giờ đã trở thành hiện thực không?",
+  "start": 187.923,
+  "dur": 6.663
+ },
+ {
+  "block": "B07",
+  "i": 35,
+  "text": "Có bao nhiêu công sức mà con người không còn phải bỏ ra chỉ để xác minh quyền của mình hoặc giải quyết một tranh chấp?",
+  "start": 195.036,
+  "dur": 7.602
+ },
+ {
+  "block": "B07",
+  "i": 36,
+  "text": "Đó là những nơi chúng ta có thể tìm thấy phần giá trị kinh tế được tạo ra.",
+  "start": 203.088,
+  "dur": 4.818
+ },
+ {
+  "block": "B08",
+  "i": 1,
+  "text": "Bây giờ, hãy quay trở lại hai mảnh đất mà chúng ta đi xem lúc đầu.",
+  "start": 0,
+  "dur": 4.071
+ },
+ {
+  "block": "B08",
+  "i": 2,
+  "text": "Cùng diện tích.",
+  "start": 4.521,
+  "dur": 0.882
+ },
+ {
+  "block": "B08",
+  "i": 3,
+  "text": "Cùng vị trí.",
+  "start": 5.853,
+  "dur": 0.754
+ },
+ {
+  "block": "B08",
+  "i": 4,
+  "text": "Cùng một con đường chạy ngang qua.",
+  "start": 7.057,
+  "dur": 1.991
+ },
+ {
+  "block": "B08",
+  "i": 5,
+  "text": "Nhưng lần này, khi nhìn vào cuốn sổ đỏ, có lẽ bạn sẽ thấy nhiều thứ hơn.",
+  "start": 9.499,
+  "dur": 4.85
+ },
+ {
+  "block": "B08",
+  "i": 6,
+  "text": "Bạn thấy khả năng xác định người có quyền chuyển nhượng mảnh đất.",
+  "start": 14.799,
+  "dur": 4.349
+ },
+ {
+  "block": "B08",
+  "i": 7,
+  "text": "Bạn thấy căn cứ để thực hiện những thỏa thuận với người khác.",
+  "start": 19.597,
+  "dur": 3.954
+ },
+ {
+  "block": "B08",
+  "i": 8,
+  "text": "Bạn thấy cơ hội đầu tư dài hạn, khả năng huy động vốn và khả năng cho thuê khi bản thân không còn trực tiếp sử dụng đất.",
+  "start": 24.001,
+  "dur": 7.951
+ },
+ {
+  "block": "B08",
+  "i": 9,
+  "text": "Nếu những quyền ấy được ghi nhận và thực thi đáng tin cậy, người chủ có thể làm được những việc mà trước đó họ còn do dự hoặc không có điều kiện thực hiện.",
+  "start": 32.402,
+  "dur": 10.519
+ },
+ {
+  "block": "B08",
+  "i": 10,
+  "text": "Đó là lý do vì sao người mua có thể sẵn sàng trả thêm tiền, mặc dù bản thân mảnh đất không thay đổi.",
+  "start": 43.371,
+  "dur": 6.535
+ },
+ {
+  "block": "B08",
+  "i": 11,
+  "text": "Một cuốn sổ đỏ không tự tạo ra một vụ mùa.",
+  "start": 50.356,
+  "dur": 2.983
+ },
+ {
+  "block": "B08",
+  "i": 12,
+  "text": "Nó không xây nên một căn nhà.",
+  "start": 53.789,
+  "dur": 1.682
+ },
+ {
+  "block": "B08",
+  "i": 13,
+  "text": "Nó cũng không tự mua được chiếc máy bơm cho người nông dân.",
+  "start": 55.921,
+  "dur": 3.442
+ },
+ {
+  "block": "B08",
+  "i": 14,
+  "text": "Giá trị của nó nằm ở những cơ hội kinh tế mà việc xác lập quyền sử dụng đất đáng tin cậy có thể mở ra.",
+  "start": 59.813,
+  "dur": 6.962
+ },
+ {
+  "block": "B08",
+  "i": 15,
+  "text": "Và đây cũng là một cách tiếp cận để hiểu công trình nghiên cứu của Douglass North, người nhận giải Nobel Kinh tế năm một nghìn chín trăm chín mươi ba.",
+  "start": 67.225,
+  "dur": 9.415
+ },
+ {
+  "block": "B08",
+  "i": 16,
+  "text": "Khi tìm hiểu sự giàu có của một quốc gia, chúng ta thường nghĩ đến những thứ mà quốc gia ấy đang sở hữu.",
+  "start": 77.091,
+  "dur": 6.781
+ },
+ {
+  "block": "B08",
+  "i": 17,
+  "text": "Bao nhiêu đất đai, bao nhiêu tài nguyên, bao nhiêu nhà máy và bao nhiêu người lao động.",
+  "start": 84.321,
+  "dur": 5.053
+ },
+ {
+  "block": "B08",
+  "i": 18,
+  "text": "Nhưng còn một câu hỏi khác cũng quan trọng không kém.",
+  "start": 89.824,
+  "dur": 3.186
+ },
+ {
+  "block": "B08",
+  "i": 19,
+  "text": "Con người có thể làm được những gì với tất cả những thứ mà họ đang có?",
+  "start": 93.46,
+  "dur": 4.829
+ },
+ {
+  "block": "B08",
+  "i": 20,
+  "text": "Hai nền kinh tế có thể sở hữu những nguồn lực tương tự nhau, nhưng khác nhau về cách xác lập quyền tài sản, tổ chức giao dịch và thực hiện những cam kết.",
+  "start": 98.739,
+  "dur": 9.932
+ },
+ {
+  "block": "B08",
+  "i": 21,
+  "text": "Những khác biệt ấy có thể dẫn đến những quyết định đầu tư, sản xuất và hợp tác rất khác nhau.",
+  "start": 109.121,
+  "dur": 6.29
+ },
+ {
+  "block": "B08",
+  "i": 22,
+  "text": "Và đôi khi, để hiểu một phần sự khác biệt đó, chúng ta có thể bắt đầu từ một vật hết sức quen thuộc.",
+  "start": 115.861,
+  "dur": 6.749
+ },
+ {
+  "block": "B08",
+  "i": 23,
+  "text": "Một cuốn sổ đỏ.",
+  "start": 123.059,
+  "dur": 1.117
+ },
+ {
+  "block": "B08",
+  "i": 24,
+  "text": "Mảnh đất vẫn nằm nguyên ở đó.",
+  "start": 124.626,
+  "dur": 2.013
+ },
+ {
+  "block": "B08",
+  "i": 25,
+  "text": "Nhưng những gì con người có thể làm với nó đã thay đổi.",
+  "start": 127.089,
+  "dur": 3.314
+ },
+ {
+  "block": "B08",
+  "i": 26,
+  "text": "Cảm ơn bạn đã cùng mình đi xem hai mảnh đất này đến cuối buổi.",
+  "start": 130.853,
+  "dur": 4.167
+ },
+ {
+  "block": "B08",
+  "i": 27,
+  "text": "Nếu bạn từng mua, bán hay cho thuê đất, điều gì khiến bạn dám tin người ở phía bên kia?",
+  "start": 135.47,
+  "dur": 5.629
+ },
+ {
+  "block": "B08",
+  "i": 28,
+  "text": "Hãy kể cho mình nghe ở phần bình luận.",
+  "start": 141.549,
+  "dur": 2.141
+ },
+ {
+  "block": "B08",
+  "i": 29,
+  "text": "Đây là tập về giải Nobel Kinh tế năm một nghìn chín trăm chín mươi ba.",
+  "start": 144.139,
+  "dur": 4.423
+ },
+ {
+  "block": "B08",
+  "i": 30,
+  "text": "Nếu thấy video có ích, bạn có thể đăng ký kênh để xem những tập tiếp theo.",
+  "start": 149.013,
+  "dur": 4.797
+ },
+ {
+  "block": "B08",
+  "i": 31,
+  "text": "Hẹn gặp lại bạn ở video sau.",
+  "start": 154.259,
+  "dur": 1.842
+ }
+]

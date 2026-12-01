@@ -43,7 +43,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B03"
+        "B02"
       ],
       "checks": [
         {
@@ -68,7 +68,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B05"
+        "B03"
       ],
       "checks": [
         {
@@ -93,7 +93,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B05"
+        "B03"
       ],
       "checks": [
         {
@@ -118,7 +118,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B08"
+        "B05"
       ],
       "checks": [
         {
@@ -143,7 +143,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B05"
+        "B03"
       ],
       "checks": [
         {
@@ -171,7 +171,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B03"
+        "B02"
       ],
       "checks": [
         {
@@ -198,7 +198,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B06"
+        "B04"
       ],
       "checks": [
         {
@@ -226,7 +226,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B07"
+        "B05"
       ],
       "checks": [
         {
@@ -253,7 +253,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B09"
+        "B06"
       ],
       "checks": [
         {
@@ -279,7 +279,7 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B11"
+        "B07"
       ],
       "checks": [
         {
