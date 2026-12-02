@@ -1,5 +1,5 @@
 // Phân nhịp hình 0001 (bước 5). Nguồn duy nhất: Video.tsx dựng Sequence từ đây, bảng trong TASKS.md sinh từ đây
-// (`node scripts/beats-table.mjs videos/0001-gia-tri-so-do` in bảng markdown).
+// (`node scripts/beats-table.mjs videos/kinh-te-88/0001-gia-tri-so-do` in bảng markdown).
 // Mỗi nhịp: [cụm, câu bắt đầu, loại, hình]. Nhịp kéo tới câu trước nhịp sau (hoặc hết cụm); thời điểm lấy từ vo.json.
 // Loại: thua = hình xuyên suốt hai thửa (Lots trong scenes.tsx), shot:<id> = shot có sẵn (SHOTS trong Video.tsx),
 // canh = cảnh collage riêng của nhịp (SCENES trong scenes.tsx, key "<cụm>-<câu bắt đầu>").

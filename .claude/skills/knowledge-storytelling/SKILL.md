@@ -39,7 +39,7 @@ Người kể cần giữ đúng đối tượng, thời điểm, đơn vị, m�
 
 ## Hồ sơ trong repo
 
-Khi làm cho một video, lưu hồ sơ trong `videos/NNNN-<slug>/` (xem `AGENTS.md`). Ở nơi khác thì dùng thư mục người dùng giao.
+Khi làm cho một video, lưu hồ sơ trong `videos/<kênh>/NNNN-<slug>/` (xem `AGENTS.md`). Ở nơi khác thì dùng thư mục người dùng giao.
 
 | Hồ sơ | Tệp |
 |---|---|

@@ -1,0 +1,525 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Giải Kinh tế 1995 của Robert Lucas ghi nhận việc phát triển và áp dụng giả thuyết kỳ vọng hợp lý.",
+      "mechanism": "Khi dự liệu thay đổi chính sách, các bên có thể điều chỉnh giá và lương trước. Trong những mô hình Lucas bàn tới, hệ quả đối với sản lượng và việc làm có thể khác khi thay đổi gây bất ngờ.",
+      "evidence": "Nội dung giải và bài giảng nhận giải của Lucas.",
+      "figures": [
+        "Năm 1995"
+      ],
+      "assumptions_and_limits": [
+        "Ví dụ trong mô hình tiền tệ",
+        "Ca ECCO là ứng dụng góc nhìn vào quyết định, chưa kiểm được kỳ vọng nội bộ"
+      ],
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B02",
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "giả thuyết kỳ vọng hợp lý",
+            "block_id": "B02"
+          }
+        },
+        {
+          "before": {
+            "text": "một đợt tăng bất ngờ",
+            "block_id": "B02"
+          }
+        },
+        {
+          "before": {
+            "text": "thời điểm kế hoạch nội bộ đổi",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "claim": "ECCO Bàu Bàng công bố nhu cầu tuyển tháng 2 và dừng sản xuất tháng 11/2026. Hãng dẫn nhu cầu giảm, dư công suất và tái cơ cấu sản xuất.",
+      "mechanism": "Khi lượng sản xuất cần thiết giảm và tập đoàn gom sản xuất, cơ sở có thể ngừng hoạt động và các vị trí tại cơ sở mất đi.",
+      "evidence": "Ghi nhận nhu cầu tuyển tại nhà máy, thông báo của ECCO và số liệu hỗ trợ công đoàn.",
+      "figures": [
+        "Khoảng 500 người cần tuyển tháng 2/2026 tại nhà máy",
+        "Dừng sản xuất 02/11/2026",
+        "1.518 người thuộc diện hỗ trợ công đoàn"
+      ],
+      "assumptions_and_limits": [
+        "Số cần tuyển khác số đã tuyển",
+        "Số thuộc diện hỗ trợ theo quyết định công đoàn"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B01",
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Cần tuyển khoảng 500 người",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "02/11/2026 · Dừng sản xuất",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "1.518 người thuộc diện hỗ trợ công đoàn",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "claim": "Tổ chức lại có thể đổi vị trí cần người. Ước tính ILO cho biết nhiệm vụ có thể chịu tác động của AI tạo sinh.",
+      "mechanism": "Cơ cấu mới phân bổ người cho vai trò khác. AI tạo sinh có thể đổi cách thực hiện nhiệm vụ nếu doanh nghiệp sử dụng công nghệ đó.",
+      "evidence": "Công bố mô hình mới của Sacombank và ước tính theo nghề của ILO tại Việt Nam.",
+      "figures": [
+        "Khoảng 11,5 triệu lao động thuộc các nghề có nhiệm vụ có khả năng chịu tác động ở Việt Nam"
+      ],
+      "assumptions_and_limits": [
+        "Đây là độ phơi nhiễm tiềm năng theo nhiệm vụ",
+        "Đo ảnh hưởng thực tế cần quan sát mức sử dụng và kết quả việc làm"
+      ],
+      "sources": [
+        "S05",
+        "S06"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B04"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "tầng quản lý trung gian",
+            "block_id": "B04"
+          }
+        },
+        {
+          "before": {
+            "text": "11,5 triệu lao động",
+            "block_id": "B04"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B04",
+            "text": "hay thu bớt vị trí"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "claim": "Số nộp hồ sơ 9 tháng đầu 2026 nhích lên từ nền 2025 và thấp hơn 2024. Quý III/2026 gần ngang quý III/2024.",
+      "mechanism": "Hồ sơ đo hành vi nộp đề nghị trong kỳ. Số có việc là tồn lượng sau các lượt gia nhập và rời. Tỷ lệ thất nghiệp đo trạng thái trên lực lượng lao động tương ứng.",
+      "evidence": "11 Bản tin thị trường lao động và Điều tra Lao động – Việc làm.",
+      "figures": [
+        "Quý III các năm 2024–2026: 243.732, 220.428, 243.412 người nộp",
+        "Cộng quý I–III: 747.767, 649.594, 664.523",
+        "Cộng quý I–III/2026: +2,3% so 2025, −11,1% so 2024",
+        "Quý III/2026: 2,22% thất nghiệp trong độ tuổi và gần 53 triệu có việc, tăng 706.400 so cùng kỳ"
+      ],
+      "assumptions_and_limits": [
+        "Cộng số từ từng bản công bố, chưa kiểm người trùng giữa các quý",
+        "Chưa có quý IV/2026 hoàn tất",
+        "Hồ sơ trợ cấp khác lý do chấm dứt việc làm"
+      ],
+      "sources": [
+        "S07",
+        "S08",
+        "S18",
+        "S19",
+        "S20",
+        "S26"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05",
+        "B11",
+        "B13",
+        "B09"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B05",
+            "text": "243.732 → 220.428 → 243.412 người nộp"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B05",
+            "text": "747.767 → 649.594 → 664.523"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B05",
+            "text": "+2,3% so 2025 · −11,1% so 2024"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B11",
+            "text": "2,24% → 2,22% → 2,22%"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B11",
+            "text": "Gần 53 triệu có việc · +706.400 so cùng kỳ"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B13",
+            "text": "Còn thiếu số liệu để xác nhận tổng số người bị doanh nghiệp cho nghỉ trên toàn quốc đã tăng"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "claim": "Ngay trong khu công nghiệp Bàu Bàng có nhu cầu tuyển khi nhà máy ECCO dừng. Hai bên vẫn tốn thời gian, công sức để tìm việc và ứng viên phù hợp.",
+      "mechanism": "Tay nghề, ca làm, lương, chi phí đi lại và thời hạn việc làm ảnh hưởng đến khả năng hai bên đồng ý. Thất nghiệp có thể tồn tại cùng vị trí trống.",
+      "evidence": "Nhu cầu công đoàn xã ghi nhận, tiêu chí tin Polytex, lời công nhân và đại diện tuyển dụng, nghiên cứu về ma sát tìm kiếm được trao giải Kinh tế 2010.",
+      "figures": [
+        "Khoảng 2.000 lao động các doanh nghiệp trong khu công nghiệp cần tuyển đầu tháng 11/2026"
+      ],
+      "assumptions_and_limits": [
+        "Số cần tuyển chưa phải số người đã có việc mới",
+        "Tin Polytex là một vị trí minh họa",
+        "Việc thời vụ của chị Thơ mới có lịch dự kiến tại lúc phỏng vấn"
+      ],
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B06",
+        "B07",
+        "B09"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Nhu cầu tuyển khoảng 2.000 người",
+            "block_id": "B06"
+          }
+        },
+        {
+          "before": {
+            "text": "Cao đẳng ngành liên quan · Có thể đi ca",
+            "block_id": "B06"
+          }
+        },
+        {
+          "before": {
+            "text": "Nobel Kinh tế 2010",
+            "block_id": "B07"
+          }
+        },
+        {
+          "before": {
+            "text": "Công việc mới dự kiến: thời vụ",
+            "block_id": "B09"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "claim": "ITviec ghi nhận thay đổi cơ cấu kỹ năng trong tin đăng và Cốc Cốc ghi nhận mức quan tâm, các truy vấn việc làm.",
+      "mechanism": "Một nguồn ghi nhận tỷ trọng tin gắn kỹ năng. Nguồn kia đếm lượt tìm và cho biết truy vấn người dùng gõ. Số liệu cho thấy hai phía đang chú ý tới điều gì trong phạm vi từng nền tảng.",
+      "evidence": "Phân tích dữ liệu ITviec quý III/2026 và báo cáo Cốc Cốc quý II, III/2026.",
+      "figures": [
+        "ITviec quý III/2026 so với quý III/2025: JavaScript −9,4 điểm phần trăm, SQL +2,5 điểm phần trăm",
+        "Cốc Cốc quý II/2026 so quý I/2026: +27% lượt tìm chủ đề việc làm"
+      ],
+      "assumptions_and_limits": [
+        "Tin có thể có nhiều kỹ năng",
+        "Lượt tìm có thể lặp lại từ một người",
+        "Truy vấn quý III và mức tăng của cả chủ đề quý II là hai mốc riêng"
+      ],
+      "sources": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "JavaScript −9,4 điểm % · SQL +2,5 điểm %"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "QII so QI/2026 · +27% lượt tìm"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "tải mẫu CV xin việc Word"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Một người có thể tìm nhiều lần"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "claim": "Trong Google Trends quý III/2026, mức quan tâm “layoff” tăng, “cắt giảm nhân sự” nhích lên từ nền thấp, “tìm việc” giảm và “bảo hiểm thất nghiệp” gần ngang.",
+      "mechanism": "Chỉ số chuẩn hóa lượng tìm theo nơi và thời điểm, với thang riêng cho mỗi biểu đồ. Lượt tìm còn đến từ đọc tin và chuyển việc chủ động. Trình tự mất việc, tra cứu và nộp hồ sơ có thể lệch nhau.",
+      "evidence": "Ba ảnh Google Trends người dùng cung cấp và tài liệu phương pháp của Google. Đối chiếu cùng quý với người nộp hồ sơ và tin Techmap.",
+      "figures": [
+        "Việt Nam, tìm kiếm trên web, 01/01/2024–30/11/2026, tất cả danh mục",
+        "Trung bình quý III từ ảnh 1: “tìm việc” khoảng 71, 56, 41",
+        "Trung bình quý III từ ảnh 2: “layoff” khoảng 15, 12, 28; “cắt giảm nhân sự” khoảng 2, 2–3, 5–6",
+        "Trung bình quý III từ ảnh 3: “bảo hiểm thất nghiệp” khoảng 21 mỗi năm",
+        "Đỉnh “layoff” trong ảnh 2 vào khoảng giữa tháng 10/2026"
+      ],
+      "assumptions_and_limits": [
+        "Số theo quý là ước lượng từ ảnh và xếp tuần theo ngày giữa tuần",
+        "Mỗi ảnh có thang riêng",
+        "Ảnh 3 dùng hai cụm không ngoặc kép",
+        "Hồ sơ dừng ở quý III, đỉnh tháng 10 nằm ngoài quý",
+        "Chỉ số tìm kiếm không phải số lượt tìm hoặc số người mất việc"
+      ],
+      "sources": [
+        "S27",
+        "S32",
+        "S33",
+        "S34",
+        "S08",
+        "S18",
+        "S19",
+        "S23"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08",
+        "B13"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "“layoff”, “cắt giảm nhân sự” và “tìm việc”"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Tìm việc · Quý III · ≈71 → ≈56 → ≈41"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Mức quý ba năm nay nhích lên từ nền thấp"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Layoff · Đỉnh khoảng giữa tháng 10/2026"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Bảo hiểm thất nghiệp · Quý III · ≈21 điểm mỗi năm"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B08",
+            "text": "Ước lượng từ ảnh · Thang riêng từng biểu đồ"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B13",
+            "text": "Layoff · Quý III · ≈15 → ≈12 → ≈28 điểm · Biểu đồ hai cụm"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B13",
+            "text": "Số hồ sơ đến hết tháng chín chỉ cho ta so phần trước đỉnh đó"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "claim": "Tin mới Techmap quý III giảm mạnh năm 2026 trong mẫu quan sát. Độ phủ nguồn thay đổi, giới hạn khả năng suy rộng.",
+      "mechanism": "Mỗi nguồn có nhóm doanh nghiệp, nghề và cách đăng khác nhau. Thêm bớt nguồn hoặc tin lặp có thể đổi số đếm.",
+      "evidence": "Bảng theo tháng của Techmap và mô tả đánh dấu tin trùng.",
+      "figures": [
+        "Quý III 2024–2026: 189.286, 226.837, 111.951 tin mới",
+        "Tháng 10/2025 và tháng 10/2026: 16 và 57 nguồn"
+      ],
+      "assumptions_and_limits": [
+        "Bảng không xác nhận giữ cùng tập nguồn hoặc lọc trùng nhất quán"
+      ],
+      "sources": [
+        "S23"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B12",
+        "B13"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B12",
+            "text": "Techmap · Tin mới quý III · 189.286 → 226.837 → 111.951"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B12",
+            "text": "Nguồn 16 → 57 từ 2025 đến 2026"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B12",
+            "text": "cần theo cùng nhóm doanh nghiệp và cùng cách đăng tin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "claim": "Một nền tảng có thể ghi nhận tăng ở một nghề và giảm ở nghề khác. Số bên tìm việc có thể tăng cùng lúc số tin cùng nhóm nghề giảm.",
+      "mechanism": "Nghề và yêu cầu quyết định tập việc ứng viên tiếp cận. Đơn vị khảo sát doanh nghiệp khác đơn vị tin hoặc người.",
+      "evidence": "Các mẫu JobOKO, JobsGO và Trung tâm DVVL TP.HCM.",
+      "figures": [
+        "JobOKO 10 tháng 2025 so cùng kỳ: tổng tin yêu cầu bằng cấp +2,05%, IT phần mềm −16,92%, xây dựng +55,10%",
+        "JobsGO tháng 4/2026 so cùng kỳ: tin IT −7,8%, ứng viên IT +29,1%, tin kế toán/kiểm toán +103,8%",
+        "TTDVVL TP.HCM, may dệt da giày tháng 10/2026: 1.306 vị trí và 2.473 người tìm"
+      ],
+      "assumptions_and_limits": [
+        "Giữ mẫu, kỳ, địa bàn và nghề trên từng hình",
+        "Khảo sát JobOKO hai năm khác mẫu, không đếm số người mất việc"
+      ],
+      "sources": [
+        "S17",
+        "S24",
+        "S25"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B12",
+        "B13",
+        "B06"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B12",
+            "text": "Tin yêu cầu bằng cấp +2,05% · IT phần mềm −16,92% · Xây dựng +55,10%"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B12",
+            "text": "Tin IT −7,8% · Ứng viên IT +29,1%"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B13",
+            "text": "chỉ đếm doanh nghiệp báo có cắt"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B06",
+            "text": "1.306 vị trí · 2.473 người tìm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "claim": "Diện tham gia BHTN tăng, thời điểm và lý do nộp hồ sơ có thể khác với thời điểm và lý do mất việc.",
+      "mechanism": "Thời hạn nộp kéo qua kỳ khác. Luật Việc làm áp dụng từ 01/01/2026 thay đổi diện tham gia bắt buộc. Hành vi nộp và điều kiện đóng ảnh hưởng số quan sát.",
+      "evidence": "Luật, nghị định, công bố BHXH, bản tin Hà Tĩnh.",
+      "figures": [
+        "Cuối tháng 9 các năm 2024 đến 2026: 15,31 triệu, 15,88 triệu, 18,06 triệu người tham gia",
+        "Hợp đồng xác định thời hạn từ đủ 1 tháng, thời hạn nộp 3 tháng theo quy định"
+      ],
+      "assumptions_and_limits": [
+        "Chưa định lượng tác động của từng yếu tố",
+        "Không dùng mẫu Hà Tĩnh làm cơ cấu cả nước"
+      ],
+      "sources": [
+        "S21",
+        "S22",
+        "S28"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "block_id": "B11",
+            "text": "trong ba tháng"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B11",
+            "text": "từ đủ một tháng"
+          }
+        },
+        {
+          "before": {
+            "block_id": "B11",
+            "text": "15,31 → 15,88 → 18,06 triệu"
+          }
+        }
+      ]
+    }
+  ]
+}

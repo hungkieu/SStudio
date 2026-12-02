@@ -1,6 +1,6 @@
-// Server trang xem local (preview `docs`, cổng 8091): docs/ ở gốc (/shots/, /scripts/), cộng thư mục videos/ chỉ đọc.
-//   /api/videos               danh sách videos/NNNN-*/: tiêu đề + trường trong SPEC.md, file .md có sẵn, trạng thái
-//   /videos/<NNNN-slug>/<f>.md  nội dung một file .md
+// Server trang xem local (preview `docs`, cổng 8091): docs/ ở gốc (/shots/, /scripts/, /giong/), cộng thư mục videos/ chỉ đọc.
+//   /api/videos               danh sách videos/<kênh>/NNNN-*/: kênh (dòng # của CHANNEL.md), tiêu đề + trường trong SPEC.md, file .md có sẵn, trạng thái
+//   /videos/<kênh>/<NNNN-slug>/<f>.md  nội dung một file .md (kể cả videos/<kênh>/CHANNEL.md)
 //   /api/3d                   shared/3d/catalog.json (danh mục asset Blender, trang /shots/#3d)
 //   /api/assets               shared/assets/catalog.json (ảnh, nhạc, vật vẽ bằng code dùng chung, trang /shots/#asset)
 //   /assets/<file>            file trong shared/assets/ (ảnh PNG, nhạc), chỉ đọc
@@ -19,7 +19,7 @@ const DOCS = join(ROOT, "docs");
 const VIDEOS = join(ROOT, "videos");
 const ASSETS = join(ROOT, "shared/assets");
 const PORT = Number(process.env.PORT || 8091);
-const TYPES = { ".html": "text/html", ".json": "application/json", ".md": "text/plain", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".mp3": "audio/mpeg", ".css": "text/css", ".js": "text/javascript" };
+const TYPES = { ".html": "text/html", ".json": "application/json", ".md": "text/plain", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".wav": "audio/wav", ".mp3": "audio/mpeg", ".css": "text/css", ".js": "text/javascript" };
 
 // Mac: ~/.local/bin/yt-dlp; Windows/khác: yt-dlp trong PATH hoặc biến YTDLP.
 const YTDLP = process.env.YTDLP || [join(homedir(), ".local/bin/yt-dlp")].find(existsSync) || "yt-dlp";
@@ -30,14 +30,18 @@ const ls = (d) => readdir(d).catch(() => []);
 const status = (files, out) =>
   out.some((f) => f.endsWith(".mp4")) ? "xuat" : files.includes("Video.tsx") ? "dung" : files.includes("script.md") ? "kichban" : "ytuong";
 
-const video = async (id) => {
+const title = (md, fallback) => md.match(/^#\s+(.+)$/m)?.[1].trim() || fallback;
+
+// id = "<kênh>/<NNNN-slug>"
+const video = async (id, channel) => {
   const dir = join(VIDEOS, id);
   const files = await ls(dir);
   const spec = await readFile(join(dir, "SPEC.md"), "utf8").catch(() => "");
   const fields = Object.fromEntries([...spec.matchAll(/^-\s*\**([^:*\n]+?)\**:\s*(.+)$/gm)].map((m) => [m[1].trim(), m[2].trim()]));
   return {
     id,
-    title: spec.match(/^#\s+(.+)$/m)?.[1].trim() || id,
+    channel,
+    title: title(spec, id),
     fields,
     docs: files.filter((f) => f.endsWith(".md")),
     status: status(files, await ls(join(dir, "out"))),
@@ -83,8 +87,17 @@ createServer(async (req, res) => {
   try {
     if (path === "/") return res.writeHead(302, { location: "/scripts/" }).end();
     if (path === "/api/videos") {
-      const ids = (await ls(VIDEOS)).filter((d) => /^\d{4}-/.test(d)).sort().reverse();
-      return send(res, 200, JSON.stringify(await Promise.all(ids.map(video))), "application/json");
+      // Kênh = thư mục con của videos/ có CHANNEL.md
+      const list = [];
+      for (const ch of await ls(VIDEOS)) {
+        const md = await readFile(join(VIDEOS, ch, "CHANNEL.md"), "utf8").catch(() => null);
+        if (md === null) continue;
+        const channel = { id: ch, name: title(md, ch) };
+        const ids = (await ls(join(VIDEOS, ch))).filter((d) => /^\d{4}-/.test(d));
+        list.push(...(await Promise.all(ids.map((d) => video(`${ch}/${d}`, channel)))));
+      }
+      list.sort((a, b) => b.id.split("/")[1].localeCompare(a.id.split("/")[1]));
+      return send(res, 200, JSON.stringify(list), "application/json");
     }
     if (path === "/api/3d") return send(res, 200, await readFile(join(ROOT, "shared/3d/catalog.json")), "application/json");
     if (path === "/api/assets") return send(res, 200, await readFile(join(ASSETS, "catalog.json")), "application/json");
@@ -102,9 +115,21 @@ createServer(async (req, res) => {
     if (/^\/[^/.]+$/.test(path)) return res.writeHead(301, { location: path + "/" }).end(); // /shots → /shots/
     const p = path.startsWith("/assets/") ? inside(ASSETS, path.slice(8)) : inside(DOCS, path.endsWith("/") ? path + "index.html" : path);
     if (!p) return send(res, 404, "Không có");
-    send(res, 200, await readFile(p), TYPES[extname(p)] || "application/octet-stream");
+    const buf = await readFile(p);
+    const type = TYPES[extname(p)] || "application/octet-stream";
+    // Range: thiếu thì <audio>/<video> không biết độ dài, không tua được (trang /giong/). Hỗ trợ "a-b", "a-", "-n".
+    const r = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || "");
+    if (r && (r[1] || r[2])) {
+      const s = r[1] ? +r[1] : Math.max(0, buf.length - +r[2]);
+      const e = r[1] && r[2] ? Math.min(+r[2], buf.length - 1) : buf.length - 1;
+      if (s > e) return res.writeHead(416, { "content-range": `bytes */${buf.length}` }).end();
+      res.writeHead(206, { "content-type": type, "content-range": `bytes ${s}-${e}/${buf.length}`, "content-length": e - s + 1, "accept-ranges": "bytes" });
+      return res.end(buf.subarray(s, e + 1));
+    }
+    res.writeHead(200, { "content-type": type, "content-length": buf.length, "accept-ranges": "bytes", "cache-control": "no-store" });
+    res.end(buf);
   } catch {
     send(res, 404, "Không có");
   }
-}).listen(PORT, "127.0.0.1", () => console.log(`docs: http://localhost:${PORT}/scripts/, /shots/, /downsub/`));
-// ponytail: không hỗ trợ Range, video vẫn phát và lặp được trên Chrome; Safari cần tua thì thêm Range.
+}).listen(PORT, "127.0.0.1", () => console.log(`docs: http://localhost:${PORT}/scripts/, /shots/, /downsub/, /giong/`));
+// ponytail: đọc nguyên file vào RAM mỗi lần gọi (file media ở đây vài MB); file lớn hàng trăm MB thì chuyển sang createReadStream.

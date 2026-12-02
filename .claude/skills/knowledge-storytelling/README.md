@@ -16,7 +16,7 @@ Nêu định dạng nếu đã chốt: hoạt hình 2D, phim tài liệu, motion
 
 ## Hồ sơ khi làm bài dài
 
-Hồ sơ của một video nằm trong `videos/NNNN-<slug>/`, theo bảng "Hồ sơ trong repo" ở [SKILL.md](SKILL.md). Khi tiếp tục, đưa tên chế độ và các tệp đã có. Trích riêng lời thoại để đo hoặc thu âm. Khi patch và kiểm hồi quy, dùng bản đủ các kênh. Bản làm việc dùng marker `<!-- block:B01 -->` trên dòng riêng.
+Hồ sơ của một video nằm trong `videos/<kênh>/NNNN-<slug>/`, theo bảng "Hồ sơ trong repo" ở [SKILL.md](SKILL.md). Khi tiếp tục, đưa tên chế độ và các tệp đã có. Trích riêng lời thoại để đo hoặc thu âm. Khi patch và kiểm hồi quy, dùng bản đủ các kênh. Bản làm việc dùng marker `<!-- block:B01 -->` trên dòng riêng.
 
 ## Chạy công cụ
 

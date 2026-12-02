@@ -2,12 +2,12 @@ node_modules/
 dist/
 .env
 .DS_Store
-videos/*/out/
+videos/*/*/out/
 /out/
 __pycache__/
 
 # Ghi chú riêng và log sản xuất chỉ giữ trên máy
-videos/*/TASKS.local.md
+videos/*/*/TASKS.local.md
 videos/**/*.log
 videos/**/tts-log.txt
 
@@ -33,7 +33,7 @@ videos/**/tts-log.txt
 !shared/footage/demo-luoi-ngang-01.mp4
 
 # Ảnh tham khảo (chụp bài báo, chart người dùng gửi): chỉ để đọc, không vào video, có thể có bản quyền
-videos/*/assets/tham-khao-*
+videos/*/*/assets/tham-khao-*
 
 # Khoá OAuth + công cụ đăng YouTube (scripts/dang-youtube.ps1): không commit
 .youtube/
@@ -42,7 +42,7 @@ videos/*/assets/tham-khao-*
 .thu-am/
 
 # Thư mục tải lên Gemini web (scripts/gemini-prompt.mjs tạo lại được)
-videos/*/gemini/
+videos/*/*/gemini/
 
 # File Blender nặng, lưu ngoài git (danh mục ở shared/3d/catalog.json)
 *.blend

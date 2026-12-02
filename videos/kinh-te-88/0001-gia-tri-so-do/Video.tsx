@@ -4,11 +4,11 @@
 // Phong cách Collage 2D giấy, màu lấy từ shared/shots (collage, mau). Hình tự vẽ, không dùng quốc huy hay mẫu giấy chứng nhận thật.
 import type { ComponentType, CSSProperties, ReactNode } from "react";
 import { AbsoluteFill, Composition, Freeze, Html5Audio, interpolate, Sequence, Series, Still, useCurrentFrame, useVideoConfig } from "remotion";
-import { ease } from "../../shared/motion";
-import { CabinetReveal, FinePrint, PaperScale, TimelineFold } from "../../shared/shots";
-import { mau } from "../../shared/shots/chung";
-import { collage, paperSurface } from "../../shared/shots/intro/collage";
-import vietNam from "../../shared/shots/map/assets/viet-nam.json";
+import { ease } from "../../../shared/motion";
+import { CabinetReveal, FinePrint, PaperScale, TimelineFold } from "../../../shared/shots";
+import { mau } from "../../../shared/shots/chung";
+import { collage, paperSurface } from "../../../shared/shots/intro/collage";
+import vietNam from "../../../shared/shots/map/assets/viet-nam.json";
 import { BEATS, type Beat } from "./beats";
 import { BeatCtx, House, IMG, Lot, MiniBook, SCENES } from "./scenes";
 // Audio không vào git: thiếu file thì chạy `node scripts/vo-mcp.mjs` hoặc `bash scripts/win.sh pull` trước.
@@ -21,7 +21,7 @@ import b05 from "./assets/vo/B05.m4a";
 import b06 from "./assets/vo/B06.m4a";
 import b07 from "./assets/vo/B07.m4a";
 import b08 from "./assets/vo/B08.m4a";
-import nhac from "../../shared/assets/audio/nhac-nen-moving-on-wayne-jones.mp3";
+import nhac from "../../../shared/assets/audio/nhac-nen-moving-on-wayne-jones.mp3";
 
 const alpha = (c: string, p: number) => `color-mix(in srgb, ${c} ${p}%, transparent)`;
 

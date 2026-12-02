@@ -6,13 +6,13 @@ Shot là cảnh chuyển động dựng sẵn, dùng lại được: **1080×108
 - `index.ts`: cửa vào duy nhất. Import mọi shot từ đây.
 - `chung.tsx`: phần dùng chung (`mau`, `Khung`, `so`, `tab`, vùng biểu đồ `X0 X1 Y0 Y1`).
 - `<cat>/<Ten>.tsx`: code từng shot, ví dụ `chart/CandleChart.tsx`.
-- Xem thử: preview `docs` (`http://localhost:8091/shots/`).
+- Xem thử: preview `docs` (`http://localhost:8091/shots/`). Nút **Studio** trên thẻ mở shot trong Remotion Studio (`npm run dev`, cổng 8080); thử props ở tab JSON của panel "Default props" (giữ khoá `_props`, đó là gợi ý lấy từ catalog). Studio báo không lưu được là bình thường, props thật vẫn truyền trong video.
 
 ## Dùng shot trong video
 
 ```tsx
 import { Freeze, Sequence } from "remotion";
-import { LineChart } from "../../shared/shots";
+import { LineChart } from "../../../shared/shots";
 
 <Sequence from={90} durationInFrames={150}>
   <LineChart
@@ -36,7 +36,7 @@ Các shot Collage 2D dùng hình vuông 1080×1080 làm bản mẫu. Khi đặt 
 
 ```tsx
 import { Sequence, useVideoConfig } from "remotion";
-import { TimelineFold } from "../../shared/shots";
+import { TimelineFold } from "../../../shared/shots";
 
 const CanhTienDo = () => {
   const { fps } = useVideoConfig();
@@ -68,6 +68,7 @@ Thay dữ liệu qua prop `data` theo danh mục. Khi thay ảnh, dùng URL từ
    - Easing và nảy dùng `useTween`, `usePop`, `ease` trong `shared/motion.ts`. Mốc thời gian để thành hằng ở đầu file (`T0`, `GAP`, `GROW`…).
    - Kết shot bằng một điểm nhấn (nảy, đổi màu, dòng chốt), rồi giữ yên ≥ 1s trước khung 150.
    - Không để chữ đè chữ. Ví dụ: nhãn trục phải mờ đi khi thẻ giá đi qua (xem `CandleChart`).
+   - Bố cục theo mục "Dựng bố cục" trong `AGENTS.md`: khung div flex có `gap` trước, chuyển động bằng `transform`. `box()` (tọa độ tuyệt đối) chỉ cho lớp nền, trang trí. Shot cũ đang dùng `box()` không cần sửa, shot mới làm theo luật này.
 5. **Đăng ký:**
    - `index.ts`: thêm import, export và một dòng trong `components`.
    - `catalog.json`: thêm một mục đủ các trường. `one` dưới 50 ký tự (hiện trên thẻ), `props` ghi tên prop, kiểu `data` và mặc định. Nút Copy trên thẻ tự dựng hướng dẫn dùng shot từ `component`, `use`, `props`, `end`, nên viết đủ để agent dùng mà không phải mở code.

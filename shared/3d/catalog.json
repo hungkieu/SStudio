@@ -45,9 +45,9 @@
     "one": "Cô gái áo đỏ đứng vẫy tay, toàn thân",
     "file": "out/thu-chuyen-dong-nhan-vat/nhan-vat-vay-tay.blend",
     "size": "117 MB",
-    "base": "Modern Female Character, gốc ở E:\\Downloads\\girl\\girl.blend",
+    "base": "Modern Female Character (Alpen wolf), gốc ở E:\\Downloads\\girl\\girl.blend",
     "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
-    "license": "Chưa ghi. Kiểm giấy phép trên Fab trước khi dùng trong video",
+    "license": "Fab Standard License (miễn phí, Alpen wolf): dùng thương mại và sửa được, không phân phối lại riêng file asset",
     "rig": "Rig root, 52 xương",
     "notes": "Chưa ghi nguồn chuyển động vẫy tay."
   },
@@ -60,7 +60,7 @@
     "size": "117 MB",
     "base": "Modern Female Character + Mixamo Digging (scripts/retarget-mixamo.py)",
     "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
-    "license": "Model: chưa ghi, kiểm trên Fab. Chuyển động Mixamo: dùng thương mại được",
+    "license": "Model: Fab Standard License (miễn phí, Alpen wolf): dùng thương mại và sửa được, không phân phối lại riêng file asset. Chuyển động Mixamo: dùng thương mại được",
     "rig": "Rig root, Action \"Mixamo - Digging\", khung 1–146 @30fps",
     "notes": "Đã chỉnh đế giày theo sàn. Quy trình ở docs/BLENDER.md."
   },
@@ -73,7 +73,7 @@
     "size": "117 MB",
     "base": "nhan-vat-dao + đạo cụ xẻng",
     "source": "https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2",
-    "license": "Model: chưa ghi, kiểm trên Fab. Chuyển động Mixamo: dùng thương mại được",
+    "license": "Model: Fab Standard License (miễn phí, Alpen wolf): dùng thương mại và sửa được, không phân phối lại riêng file asset. Chuyển động Mixamo: dùng thương mại được",
     "rig": "Rig root, Action \"Mixamo - Digging\", xẻng gắn vào tay",
     "notes": "Chưa ghi nguồn mô hình xẻng."
   }

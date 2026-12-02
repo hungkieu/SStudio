@@ -1,6 +1,6 @@
 // Ghép audio từ một dự án MCP Studio (F5-TTS trên Windows) thành assets/vo/Bxx.m4a và assets/vo.json của video.
 //   ssh -f -N -L 127.0.0.1:8765:127.0.0.1:8765 admin@192.168.2.105     (mở đường hầm tới MCP Studio)
-//   node scripts/vo-mcp.mjs videos/NNNN-<slug> <project_id> [project_id ...] [gap=0.45]
+//   node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...] [gap=0.45]
 // Clip đặt tên "Bxx-ii" (cụm-câu). Câu trong một cụm nối nhau, cách `gap` giây lặng. vo.json: [{ block, i, text, start, dur }], start tính trong file của cụm.
 // Nhiều dự án: cụm có trong dự án sau thay cả cụm của dự án trước (MCP Studio không xoá được clip thường, viết lại cụm thì tạo dự án riêng).
 import { execFileSync } from "node:child_process";
@@ -9,7 +9,7 @@ import { join } from "node:path";
 
 const [dir, ...rest] = process.argv.slice(2);
 const pids = rest.filter((a) => /^[0-9a-f]{32}$/.test(a));
-if (!dir || !pids.length) throw new Error("Cách dùng: node scripts/vo-mcp.mjs videos/NNNN-<slug> <project_id> [project_id ...] [gap]");
+if (!dir || !pids.length) throw new Error("Cách dùng: node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...] [gap]");
 const gap = Number(rest.find((a) => !pids.includes(a)) ?? 0.45);
 const API = "http://127.0.0.1:8765/api/f5/projects";
 const tmp = join(dir, "out/vo-clips");

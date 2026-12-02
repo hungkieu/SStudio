@@ -31,7 +31,7 @@
   .card p { margin: 0; padding: 12px 14px 0; font-size: 14px; color: var(--muted); }
   .foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px 14px; }
   .id { font: 12px/1 ui-monospace, Menlo, monospace; background: var(--hover); color: var(--muted); padding: 5px 8px; border-radius: 6px; }
-  .copy { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: none; color: var(--ink); font: 13px/1 inherit; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+  .copy { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: none; color: var(--ink); font: 13px/1 inherit; padding: 6px 10px; border-radius: 8px; cursor: pointer; text-decoration: none; }
   .copy:hover { background: var(--hover); }
   .copy svg { width: 15px; height: 15px; }
   .card b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
@@ -114,6 +114,7 @@
   <nav id="filters"></nav>
   <a class="navlink" href="/scripts/">Kịch bản →</a>
   <a class="navlink" href="/downsub/">Tải phụ đề →</a>
+  <a class="navlink" href="/giong/">Giọng đọc →</a>
   <button id="b3dBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg>Asset 3D</button>
   <button id="assetBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Hình, âm thanh</button>
   <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
@@ -184,6 +185,7 @@
     <li>Màu, khung tiêu đề, định dạng số lấy từ <code>chung.tsx</code>. Easing và hiệu ứng nảy lấy từ <code>shared/motion.ts</code>. Không tự đặt màu hay đường cong riêng.</li>
     <li>Kết shot bằng một điểm nhấn (nảy, đổi màu, dòng chốt), rồi giữ yên ít nhất 1 giây.</li>
     <li>Không để chữ đè chữ.</li>
+    <li><b>Bố cục bằng khung flex:</b> dựng đủ khung div (hàng, cột, kích thước) trước, luôn có <code>gap</code>, rồi mới đặt nội dung. Không đặt từng phần tử bằng tọa độ tuyệt đối; chỉ lớp nền, trang trí mới dùng <code>absolute</code>. Chuyển động dùng <code>transform</code>. Chữ nhiều dòng mỗi dòng một div, <code>lineHeight</code> từ 1.15 để dấu tiếng Việt không chạm nhau. Luật đầy đủ ở mục "Dựng bố cục" trong <code>AGENTS.md</code>. Shot cũ chưa theo luật này thì giữ nguyên.</li>
     <li>Đầu file đúng 3 dòng chú thích: id và tên, một câu tả chuyển động, dòng trỏ về catalog và README.</li>
   </ul>
   <p><b>Thông tin phải điền vào catalog khi tạo shot:</b></p>
@@ -201,6 +203,7 @@
 
   <h2>6. Việc tự động và những gì không vào git</h2>
   <ul>
+    <li>Video trên trang là bản render sẵn. Muốn thử props: bấm nút <b>Studio</b> trên thẻ để mở shot trong Remotion Studio (chạy <code>npm run dev</code> trước), sửa ở tab JSON của panel "Default props" thì hình đổi ngay. Giữ khoá <code>_props</code> (gợi ý lấy từ catalog). Studio báo không lưu được là bình thường.</li>
     <li><code>bash scripts/render-shots.sh</code>: không truyền id thì render mọi shot trong catalog. Mỗi shot ra <code>docs/shots/media/&lt;id&gt;.mp4</code> và ảnh bìa <code>&lt;id&gt;.jpg</code> (khung cuối, rộng 540px). Lệnh này cũng chép <code>catalog.json</code> sang trang.</li>
     <li><b>File mp4 không vào git</b>, theo luật repo không đưa video lên git. Clone repo về thì phải chạy lại lệnh render. Ảnh bìa jpg thì có trong git.</li>
     <li><code>src/Root.tsx</code> tự đăng ký shot từ catalog. Nếu catalog có id mà <code>index.ts</code> chưa có component, Remotion báo lỗi ngay, không lỗi âm thầm.</li>
@@ -240,7 +243,11 @@ let active = ALL;
 const ICON = {
   copy: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
   check: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`,
+  open: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>`,
 };
+
+// Remotion Studio (npm run dev, cổng 8080 trong remotion.config.ts) tự đăng ký mọi shot theo id, chỉnh props ở panel bên phải.
+const studioLink = (s) => `<a class="copy" href="http://${location.hostname}:8080/${s.id}" target="_blank" rel="noopener" title="Mở shot trong Remotion Studio để chỉnh props (cần chạy npm run dev)">${ICON.open}<span>Studio</span></a>`;
 
 // Hướng dẫn dán cho agent: dựng hoàn toàn từ catalog.json nên shot mới tự có, không phải viết tay.
 const guide = (s) => `Dùng shot "${s.id}" (${s.name}) của thư viện shot studio-v2 trong video.
@@ -289,7 +296,7 @@ const openZoom = (s) => {
       <b>${s.name}</b>
       <p>${s.one}</p>
       <p class="zuse">${s.use}</p>
-      <div class="foot"><span class="id">${s.id}</span><button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button></div>
+      <div class="foot"><span class="id">${s.id}</span><button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button>${studioLink(s)}</div>
     </div>`;
   copyBtn(zoom.querySelector(".copy"), s);
   zoom.querySelector(".zclose").onclick = () => zoom.close();
@@ -307,6 +314,7 @@ const card = (s) => {
     <div class="foot">
       <span class="id">${s.id}</span>
       <button class="copy" type="button" title="Chép hướng dẫn dùng shot này cho agent">${ICON.copy}<span>Copy</span></button>
+      ${studioLink(s)}
     </div>`;
   copyBtn(el.querySelector(".copy"), s);
   const v = el.querySelector("video");
@@ -379,7 +387,7 @@ const guideAsset = (a) => `Dùng asset "${a.id}" (${a.name}) của studio-v2.
 - File: ${a.file} (${a.size})${a.kind === "img" ? (a.alpha ? ", PNG nền trong suốt" : ", nền kín khung") : ""}
 - Nguồn: ${a.source}
 - Giấy phép: ${a.license}${a.notes ? `\n- Ghi chú: ${a.notes}` : ""}
-- Cách dùng: ${a.kind === "img" ? "import ảnh hoặc require.context(\"../../shared/assets/img\") như Prop trong videos/0001-gia-tri-so-do/scenes.tsx; ảnh có filter đổ bóng thì chữ đè lên phải có position: relative" : a.kind === "audio" ? "import file mp3 vào Html5Audio; file không vào git, chép sang Windows bằng bash scripts/win.sh push" : "import trực tiếp file code"}.
+- Cách dùng: ${a.kind === "img" ? "import ảnh hoặc require.context(\"../../../shared/assets/img\") như Prop trong videos/kinh-te-88/0001-gia-tri-so-do/scenes.tsx; ảnh có filter đổ bóng thì chữ đè lên phải có position: relative" : a.kind === "audio" ? "import file mp3 vào Html5Audio; file không vào git, chép sang Windows bằng bash scripts/win.sh push" : "import trực tiếp file code"}.
 - Ghi vào assets/SOURCES.md của video. Danh mục: shared/assets/catalog.json, cách dùng và kinh nghiệm: shared/assets/README.md.`;
 const cardAsset = (a) => {
   const el = document.createElement("article");

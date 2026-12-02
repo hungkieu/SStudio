@@ -2,7 +2,7 @@
 
 ## Dùng chuyển động Mixamo cho model nữ
 
-Quy trình này dùng Blender 5.3 trên Windows và rig `root` của model Modern Female Character. Nhân vật đã có trọng số xương. Bản tải về chưa có Action hoạt ảnh. [Trang model trên Fab](https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2)
+Quy trình này dùng Blender 5.3 trên Windows và rig `root` của model Modern Female Character. Nhân vật đã có trọng số xương. Bản tải về chưa có Action hoạt ảnh. Model miễn phí của Alpen wolf, giấy phép Fab Standard License: dùng thương mại và sửa được, không phân phối lại riêng file asset. [Trang model trên Fab](https://www.fab.com/listings/468f4d31-a500-430d-b832-736cc9896aa2) · [Điều khoản Fab](https://www.fab.com/eula)
 
 1. Trong Mixamo, chọn một nhân vật mẫu và chọn động tác trong mục **Animations**. Tải **FBX → Without Skin**, 30 fps cho quy trình studio. Có thể dùng chuyển động Mixamo trong video thương mại. [Thư viện Mixamo](https://www.mixamo.com/) · [Điều khoản của Adobe](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html)
 2. Chạy lệnh dưới đây trong một phiên PowerShell riêng. Đổi đường dẫn FBX và tên file đích cho từng động tác. File đích cần là tên mới.

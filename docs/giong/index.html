@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giọng đọc</title>
+<!-- Nghe thử giọng clone F5-TTS 6000h. Sinh trên máy Windows ở E:\tts-studio\thu-giong-thuam (prep.py, dai.py, tts-f5.py).
+     File wav ở docs/giong/media/ (không vào git), chép từ Windows. Thêm giọng/bản nghe: sửa mảng MAU và NHOM bên dưới. -->
+<style>
+  :root { --bg: #f6f6f4; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --pick: #15803d; --pick-bg: #dcfce7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d12; --card: #13161d; --ink: #e8e9ec; --muted: #8b909a; --line: #232733; --pick: #4ade80; --pick-bg: #14321f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; display: flex; flex-direction: column; gap: 28px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.4px; }
+  h2 { margin: 0; font-size: 18px; }
+  section { display: flex; flex-direction: column; gap: 12px; }
+  .navlink { color: var(--muted); font-size: 14px; text-decoration: none; margin-left: 12px; }
+  .navlink:hover { color: var(--ink); }
+  .hint { color: var(--muted); font-size: 13px; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+  .card.pick { border-color: var(--pick); }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .tag { font-size: 12px; font-weight: 600; color: var(--pick); background: var(--pick-bg); border-radius: 999px; padding: 2px 8px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  audio { width: 100%; height: 36px; }
+  blockquote { margin: 0; color: var(--muted); font-size: 13px; border-left: 3px solid var(--line); padding-left: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Giọng đọc</h1>
+    <nav><a class="navlink" href="/scripts/">Kịch bản</a><a class="navlink" href="/shots/">Thư viện shot</a><a class="navlink" href="/downsub/">Tải phụ đề</a></nav>
+  </header>
+  <p class="hint">Clone bằng F5-TTS model 6000h từ bản thu của bạn. Nhịp giọng clone bám nhịp bản mẫu (chữ/giây). PhoWhisper nghe lại từng câu, câu lệch chữ đã sinh lại.</p>
+  <div id="out" style="display:flex;flex-direction:column;gap:28px"></div>
+</main>
+<script>
+// Bản thu mẫu (đã chuẩn hoá: mono 24 kHz, cắt lặng, ≤ 11s, đỉnh 0,8). nhip = chữ/giây.
+const MAU = {
+  "01": { nhip: 2.2, dai: 11.1 },
+  "02": { nhip: 2.4, dai: 10.2 },
+  "03": { nhip: 2.1, dai: 11.2, ghi: "Bản gốc chạm đỉnh 1,0, có thể vỡ tiếng" },
+  "04": { nhip: 3.8, dai: 6.3 },
+  "05": { nhip: 2.8, dai: 8.7 },
+  "06": { nhip: 3.1, dai: 7.8, chon: true },
+  "07": { nhip: 2.7, dai: 9.0, chon: true },
+  "08": { nhip: 2.8, dai: 9.0 },
+  "old-studio": { nhip: 2.5, dai: 8.9, ghi: "banghi7.wav, mẫu F5 của E:\\tts-studio (0030-b01)",
+    loi: "Xin chào mọi người. Chào mừng mọi người đến với kênh Kinh Tế Tám Tám. Hôm nay mình bắt đầu bằng hai con số." },
+};
+const LOI_MAU = "Mẫu 01–08 cùng đọc: Hãy tưởng tượng bạn có một mảnh đất nhỏ, bạn có thể trồng rau, nuôi cá hoặc xây một căn nhà để cho thuê.";
+const NHOM = [
+  { ten: "Video 0001 · B01 · Hai mảnh đất", ghi: "11 câu mở đầu, kịch bản ước 0:55.", ban: [
+    { mau: "06", file: "clone-b01-06.wav", dai: "0:47" },
+    { mau: "07", file: "clone-b01-07.wav", dai: "1:03" },
+    { mau: "03", file: "clone-b01-x1.25-03.wav", dai: "1:03", toc: "1,25x" },
+    { mau: "old-studio", file: "clone-b01-old-studio.wav", dai: "0:56" },
+  ] },
+  { ten: "Bài thử 13 câu", ghi: "Đủ phụ âm đầu, vần, âm cuối và 6 thanh. Cảnh quê, chuyện tiền, câu kêu gọi theo dõi.", ban: [
+    { mau: "02", file: "clone-dai-02.wav", dai: "1:47" },
+    { mau: "03", file: "clone-dai-03.wav", dai: "2:00" },
+    { mau: "04", file: "clone-dai-04.wav", dai: "1:07" },
+    { mau: "05", file: "clone-dai-05.wav", dai: "1:21" },
+    { mau: "06", file: "clone-dai-06.wav", dai: "1:12" },
+    { mau: "07", file: "clone-dai-07.wav", dai: "1:37" },
+    { mau: "08", file: "clone-dai-08.wav", dai: "1:33" },
+    { mau: "old-studio", file: "clone-dai-old-studio.wav", dai: "1:25" },
+  ] },
+];
+const so = (x) => x.toLocaleString("vi");
+const tag = (m) => (MAU[m].chon ? `<span class="tag">Đã chọn</span>` : "");
+const card = (tieu, meta, file, m) => `<div class="card${MAU[m].chon ? " pick" : ""}">
+  <div class="top"><b>${tieu}</b>${tag(m)}</div>
+  <div class="meta">${meta}</div>
+  <audio controls preload="none" src="media/${file}"></audio></div>`;
+document.querySelector("#out").innerHTML =
+  NHOM.map((g) => `<section><h2>${g.ten}</h2><p class="hint">${g.ghi}</p><div class="grid">${g.ban
+    .map((b) => card(`Mẫu ${b.mau}${b.toc ? " · " + b.toc : ""}`, `Dài ${b.dai} · nhịp mẫu ${so(MAU[b.mau].nhip)} chữ/s`, b.file, b.mau)).join("")}</div></section>`).join("") +
+  `<section><h2>Bản thu mẫu</h2><blockquote>${LOI_MAU}</blockquote><div class="grid">${Object.entries(MAU)
+    .map(([m, v]) => card(`Mẫu ${m}`, `${so(v.dai)}s · ${so(v.nhip)} chữ/s${v.ghi ? " · " + v.ghi : ""}${v.loi ? "<br>Lời: " + v.loi : ""}`, `ref-${m}.wav`, m)).join("")}</div></section>`;
+</script>
+</body>
+</html>

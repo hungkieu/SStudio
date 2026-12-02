@@ -84,9 +84,11 @@
 <body>
 <aside>
   <h1>Kịch bản</h1>
+  <nav id="channels"></nav>
   <nav id="filters"></nav>
   <a class="navlink" href="/shots/">Thư viện shot →</a>
   <a class="navlink" href="/downsub/">Tải phụ đề →</a>
+  <a class="navlink" href="/giong/">Giọng đọc →</a>
   <button id="docBtn" class="btn docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Hướng dẫn</button>
 </aside>
 <main id="grid"></main>
@@ -120,7 +122,8 @@
   </ol>
 
   <h2>2. Thư mục và file của một video</h2>
-  <p>Mỗi video là một thư mục <code>videos/NNNN-&lt;slug&gt;/</code>. <code>NNNN</code> là số tăng dần 4 chữ số (số lớn nhất đang có cộng 1). <code>slug</code> là tên ngắn tiếng Việt không dấu, nối bằng gạch ngang, ví dụ <code>videos/0001-gia-vang-2026/</code>.</p>
+  <p>Video chia theo kênh. Mỗi kênh là một thư mục <code>videos/&lt;kênh&gt;/</code> có <code>CHANNEL.md</code>: tên kênh (dòng <code>#</code>), chủ đề, giọng, phong cách và bảng mạng xã hội kênh đăng. Đây là mặc định cho mọi video của kênh. Hiện có <code>kinh-te-88</code> (Kinh tế 88, YouTube) và <code>10-gio-di-ngu</code> (10 giờ đi ngủ, Facebook, sắp mở). Bộ lọc kênh ở cột trái chỉ hiện kênh đã có video.</p>
+  <p>Mỗi video là một thư mục <code>videos/&lt;kênh&gt;/NNNN-&lt;slug&gt;/</code>. <code>NNNN</code> là số tăng dần 4 chữ số trong kênh (số lớn nhất của kênh cộng 1). <code>slug</code> là tên ngắn tiếng Việt không dấu, nối bằng gạch ngang, ví dụ <code>videos/kinh-te-88/0004-gia-vang-2026/</code>.</p>
   <div class="tbl"><table>
     <tr><th>File</th><th>Tạo ở bước</th><th>Nội dung</th></tr>
     <tr><td><code>SPEC.md</code></td><td>Kịch bản</td><td>Tiêu đề, tóm tắt, nền tảng, thời lượng, ngôn ngữ, hook, CTA, theme. Trang lấy thông tin thẻ từ đây.</td></tr>
@@ -183,7 +186,7 @@
     <li>Hình, nhạc, tư liệu phải có quyền dùng và ghi nguồn trong <code>assets/SOURCES.md</code>. Không giả mạo người thật hay thương hiệu.</li>
     <li>Số liệu trong kịch bản phải có nguồn. Không dùng số giả trong video thật.</li>
     <li>Video, âm thanh và thư mục <code>out/</code> không vào git.</li>
-    <li>Không tự đăng video lên TikTok hay YouTube.</li>
+    <li>Không tự đăng video lên TikTok, YouTube hay Facebook.</li>
   </ul>
 </section>
 
@@ -196,13 +199,14 @@ const ST = {
 };
 const ALL = "all";
 const $ = (id) => document.getElementById(id);
-const grid = $("grid"), view = $("view"), doc = $("doc"), filters = $("filters"), docBtn = $("docBtn");
+const grid = $("grid"), view = $("view"), doc = $("doc"), filters = $("filters"), channels = $("channels"), docBtn = $("docBtn");
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const pill = (s) => `<span class="st" style="--c:var(${ST[s][1]})">${ST[s][0]}</span>`;
 const ICON_COPY = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`;
 
 // Lệnh dán cho agent. Đổi chữ ở đây thì sửa cả videos/README.md nếu nghĩa thay đổi.
 const NEW_PROMPT = `Viết kịch bản mới theo videos/README.md (chưa dựng hình).
+Kênh: …
 Ý tưởng: …
 Nền tảng, thời lượng: …`;
 const buildPrompt = (v) => `Dựng hình cho videos/${v.id}/ (${v.title}). Kịch bản script.md đã duyệt. Làm theo mục "Dựng hình" và quy trình 7 bước trong videos/README.md, bắt đầu từ bước 2 (Thumbnail + Title).`;
@@ -260,10 +264,10 @@ const md = (src) => {
   return out.join("");
 };
 
-let VIDEOS = [], active = ALL;
+let VIDEOS = [], active = ALL, activeCh = ALL;
 
 const card = (v) => `<a class="card" href="#v=${encodeURIComponent(v.id)}">
-  <div class="row"><span class="id">${esc(v.id.slice(0, 4))}</span>${pill(v.status)}</div>
+  <div class="row"><span class="id">${esc(v.id.split("/")[1].slice(0, 4))}</span><span>${esc(v.channel.name)}</span>${pill(v.status)}</div>
   <b>${esc(v.title)}</b>
   ${v.fields["Tóm tắt"] ? `<p>${esc(v.fields["Tóm tắt"])}</p>` : ""}
   <div class="row">${[v.fields["Nền tảng"], v.fields["Thời lượng"]].filter(Boolean).map(esc).join(" · ")}</div>
@@ -299,8 +303,9 @@ const render = () => {
   grid.hidden = mode !== "list"; view.hidden = mode !== "view"; doc.hidden = mode !== "doc";
   docBtn.setAttribute("aria-pressed", mode === "doc");
   filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", mode === "list" && b.dataset.s === active));
+  channels.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", mode === "list" && b.dataset.c === activeCh));
   if (mode === "view") showVideo(h.get("v"), h.get("f"));
-  const list = VIDEOS.filter((v) => active === ALL || v.status === active);
+  const list = VIDEOS.filter((v) => (active === ALL || v.status === active) && (activeCh === ALL || v.channel.id === activeCh));
   grid.innerHTML = list.length ? list.map(card).join("")
     : `<div class="empty"><p>${VIDEOS.length ? "Không có kịch bản ở trạng thái này." : "Chưa có kịch bản nào."}</p><p>Kể ý tưởng cho agent, ví dụ:</p><pre class="md" style="white-space:pre-wrap">${esc(NEW_PROMPT)}</pre><p>Xem thêm ở mục Hướng dẫn.</p></div>`;
 };
@@ -314,6 +319,15 @@ fetch("/api/videos")
   .then((r) => r.json())
   .then((list) => {
     VIDEOS = list;
+    // Lọc theo kênh (videos/<kênh>/CHANNEL.md). Kênh chưa có video thì chưa hiện.
+    const chs = [...new Map(list.map((v) => [v.channel.id, v.channel])).values()];
+    [{ id: ALL, name: "Mọi kênh" }, ...chs].forEach((c) => {
+      const b = document.createElement("button");
+      b.dataset.c = c.id;
+      b.innerHTML = `${esc(c.name)}<span>${c.id === ALL ? list.length : list.filter((v) => v.channel.id === c.id).length}</span>`;
+      b.onclick = () => { activeCh = c.id; if (location.hash) history.pushState(null, "", location.pathname); render(); };
+      channels.append(b);
+    });
     [ALL, ...Object.keys(ST)].forEach((s) => {
       const b = document.createElement("button");
       b.dataset.s = s;

@@ -1,11 +1,11 @@
 // In bảng phân nhịp (markdown) của một video từ beats.ts + assets/vo.json, để dán vào TASKS.md mục "## Phân nhịp hình".
-//   node scripts/beats-table.mjs videos/NNNN-<slug>
+//   node scripts/beats-table.mjs videos/<kênh>/NNNN-<slug>
 import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const dir = process.argv[2];
-if (!dir) throw new Error("Cách dùng: node scripts/beats-table.mjs videos/NNNN-<slug>");
+if (!dir) throw new Error("Cách dùng: node scripts/beats-table.mjs videos/<kênh>/NNNN-<slug>");
 const { BEATS } = await import(pathToFileURL(resolve(dir, "beats.ts")).href);
 const vo = JSON.parse(readFileSync(join(dir, "assets/vo.json"), "utf8"));
 const rows = BEATS.map(([b, from, kind, desc], k) => {

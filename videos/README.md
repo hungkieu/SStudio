@@ -1,16 +1,40 @@
 # Kịch bản và video
 
-Mỗi video một thư mục `videos/NNNN-<slug>/`. **Viết kịch bản trước, dựng hình sau:** chỉ dựng hình khi người dùng yêu cầu. Người dùng đọc kịch bản ở preview `docs` (`http://localhost:8091/scripts/`). Trang đó đọc thẳng thư mục này, không cần bước dựng.
+Mỗi video một thư mục `videos/<kênh>/NNNN-<slug>/`. **Viết kịch bản trước, dựng hình sau:** chỉ dựng hình khi người dùng yêu cầu. Người dùng đọc kịch bản ở preview `docs` (`http://localhost:8091/scripts/`). Trang đó đọc thẳng thư mục này, không cần bước dựng.
 
 ## Tạo kịch bản mới
 
-1. **Đặt tên thư mục:**
-   - `NNNN`: số lớn nhất trong `videos/` cộng 1, đủ 4 chữ số (`0001`).
+1. **Chọn kênh** (người dùng nói rõ, không thì hỏi): một thư mục `videos/<kênh>/` có `CHANNEL.md`. Đọc `CHANNEL.md` trước, nó cho mặc định về mạng xã hội, thông số, giọng, phong cách. Kênh mới: tạo thư mục slug không dấu và `CHANNEL.md` theo mẫu bên dưới.
+2. **Đặt tên thư mục:**
+   - `NNNN`: số lớn nhất trong `videos/<kênh>/` cộng 1, đủ 4 chữ số (`0001`). Mỗi kênh đánh số riêng.
    - `slug`: tiếng Việt không dấu, kebab, 2–5 từ (`gia-vang-2026`).
-2. **Tạo đúng 3 file** theo mẫu bên dưới: `SPEC.md`, `script.md`, `TASKS.md`. Chưa tạo `Video.tsx`, `assets/`.
-3. **Chủ đề cần nghiên cứu, giải thích kiến thức, hoặc video dài:** dùng skill `knowledge-storytelling`. Hồ sơ thêm (`research.md`, `story-map.md`, `ledger.json`, `review.md`) để cùng thư mục, theo bảng "Hồ sơ trong repo" của skill.
-4. **Kiểm:** `curl -s localhost:8091/api/videos` (preview `docs` phải đang chạy) thấy thư mục mới với đúng `title`, `fields`, `status: "kichban"`.
-5. **Dừng và báo người dùng duyệt** trên trang. Góp ý thì sửa `script.md`, ghi chú duyệt vào `TASKS.md`.
+3. **Tạo đúng 3 file** theo mẫu bên dưới: `SPEC.md`, `script.md`, `TASKS.md`. Chưa tạo `Video.tsx`, `assets/`. `Nền tảng` trong SPEC lấy từ bảng mạng xã hội của kênh.
+4. **Chủ đề cần nghiên cứu, giải thích kiến thức, hoặc video dài:** dùng skill `knowledge-storytelling`. Hồ sơ thêm (`research.md`, `story-map.md`, `ledger.json`, `review.md`) để cùng thư mục, theo bảng "Hồ sơ trong repo" của skill.
+5. **Kiểm:** `curl -s localhost:8091/api/videos` (preview `docs` phải đang chạy) thấy thư mục mới với đúng `id` (`<kênh>/NNNN-<slug>`), `channel`, `title`, `fields`, `status: "kichban"`.
+6. **Dừng và báo người dùng duyệt** trên trang. Góp ý thì sửa `script.md`, ghi chú duyệt vào `TASKS.md`.
+
+## Mẫu CHANNEL.md
+
+Trang lấy tên kênh từ dòng `# `. Thư mục trong `videos/` không có `CHANNEL.md` thì trang bỏ qua.
+
+```md
+# <Tên kênh>
+
+- Trạng thái: Đang đăng | Sắp mở
+- Chủ đề: <…>
+- Khán giả: <…>
+- Ngôn ngữ: Tiếng Việt
+- Giọng đọc: <…>
+- Phong cách hình: <…>
+
+## Mạng xã hội
+
+| Mạng | Định dạng | Thông số | Ghi chú |
+|---|---|---|---|
+| YouTube | Video dài | 1920×1080, 16:9, … | Thumbnail, mốc chương |
+```
+
+Một video đăng nhiều mạng: một thư mục, nhiều composition trong `Video.tsx` (id `<slug>-<tiktok|shorts|youtube|facebook>`), mỗi mạng một file xuất theo bảng thông số trong `AGENTS.md`.
 
 ## Mẫu SPEC.md
 
@@ -75,7 +99,7 @@ Trang đọc dòng `# ` (tiêu đề) và mọi dòng `- Tên: giá trị`. Th�
 
 Trang có nút "Copy lệnh dựng hình". Lệnh đó trỏ về mục này: làm tiếp từ bước 2 của mục "Quy trình làm một video".
 
-- `Video.tsx` trong thư mục video. Đăng ký composition trong `src/Root.tsx`, trong `<Folder name="videos">`, id `<slug>-<tiktok|shorts|youtube>` (khớp tên file xuất trong `AGENTS.md`).
+- `Video.tsx` trong thư mục video. Đăng ký composition trong `src/Root.tsx`, trong `<Folder name="videos">`, id `<slug>-<tiktok|shorts|youtube|facebook>` (khớp tên file xuất trong `AGENTS.md`).
 - Dùng lại trước: shot ở `shared/shots/`, easing ở `shared/motion.ts`.
 - File riêng của video vào `assets/`, nguồn và giấy phép ghi `assets/SOURCES.md`.
 - Thông số, bố cục 9:16, kiểm trước khi báo xong: theo `AGENTS.md`.
@@ -87,14 +111,14 @@ Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp.
 1. **Kịch bản, ý tưởng.** `SPEC.md`, `script.md`, `TASKS.md` theo mục "Tạo kịch bản mới". **DỪNG: duyệt kịch bản.**
 2. **Thumbnail + Title.** Làm 3 phương án title và 2–3 thumbnail, hỏi người dùng một lần. Thumbnail là `<Still id="<slug>-thumb">` 1280×720 trong `Video.tsx`, xem bằng `npx remotion still … --scale=0.5`. Title chốt ghi vào dòng `# ` của `SPEC.md`, ý thumbnail chốt ghi dòng `- Thumbnail:`. **DỪNG: chọn title, thumbnail.**
 3. **Lời.** Sửa lời thoại trong `script.md` cho khớp lời hứa của title và thumbnail (hook ở cụm đầu trả đúng câu hỏi của title). Viết để đọc thành tiếng: số, năm, ký hiệu viết bằng chữ như sẽ đọc.
-4. **Audio.** Đọc giọng chính thức (giọng người dùng chọn, ghi trong `SPEC.md` dòng `- Giọng đọc:`; mặc định giọng thật của người dùng, tự thu; chỉ dùng giọng máy khi spec ghi rõ). Mỗi cụm một file `assets/vo/Bxx.m4a`. Đo độ dài từng câu, ghi `assets/vo.json`: `[{ block, i, text, start, dur }]` (`start` tính trong file của cụm). Giọng clone tạo trên MCP Studio (Windows): mỗi câu một clip tên `Bxx-ii`, ghép bằng `node scripts/vo-mcp.mjs videos/NNNN-<slug> <project_id> [project_id ...]`. Sửa vài câu thì sửa lời clip và tạo lại trên dashboard; viết lại cả cụm (số câu đổi) thì tạo dự án mới chỉ gồm các cụm đó và ghi thêm id vào lệnh ghép, dự án sau thay cả cụm của dự án trước. Người dùng nghe thẳng các file. Góp ý thì sửa lời và đọc lại đúng cụm đó, không đọc lại cả bài. **DỪNG: nghe duyệt audio.**
+4. **Audio.** Đọc giọng chính thức (giọng người dùng chọn, ghi trong `SPEC.md` dòng `- Giọng đọc:`; mặc định giọng thật của người dùng, tự thu; chỉ dùng giọng máy khi spec ghi rõ). Mỗi cụm một file `assets/vo/Bxx.m4a`. Đo độ dài từng câu, ghi `assets/vo.json`: `[{ block, i, text, start, dur }]` (`start` tính trong file của cụm). Giọng clone tạo trên MCP Studio (Windows): mỗi câu một clip tên `Bxx-ii`, ghép bằng `node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...]`. Sửa vài câu thì sửa lời clip và tạo lại trên dashboard; viết lại cả cụm (số câu đổi) thì tạo dự án mới chỉ gồm các cụm đó và ghi thêm id vào lệnh ghép, dự án sau thay cả cụm của dự án trước. Người dùng nghe thẳng các file. Góp ý thì sửa lời và đọc lại đúng cụm đó, không đọc lại cả bài. **DỪNG: nghe duyệt audio.**
 5. **Phân nhịp hình, dựng khung, chuyển cảnh, camera.**
    - Bảng phân nhịp trong `TASKS.md`, mục `## Phân nhịp hình`: mỗi cụm chia nhịp 5–15 giây theo câu trong `vo.json`. Mỗi nhịp ghi: câu từ–tới, hình gì, loại (shot có sẵn kèm id / shot mới / hình riêng của video / tư liệu thật kèm nguồn).
    - `Video.tsx`: mỗi nhịp một `Sequence`, thời điểm tính từ `vo.json`, không ghi cứng giây. Hình chưa làm thì để khung tạm ghi chữ mô tả. Đặt chuyển cảnh giữa các cụm, camera chỉ bay trong một cụm (luật ở `shared/motion.ts`).
    - Hình lặp lại qua nhiều cụm thì dựng một lần, thay props theo cụm.
-   - Nhịp dài (nhiều chục nhịp) nên giữ ở `beats.ts` trong thư mục video làm nguồn duy nhất, `Video.tsx` đọc từ đó; in bảng cho `TASKS.md` bằng `node scripts/beats-table.mjs videos/NNNN-<slug>`. Ví dụ: video 0001.
+   - Nhịp dài (nhiều chục nhịp) nên giữ ở `beats.ts` trong thư mục video làm nguồn duy nhất, `Video.tsx` đọc từ đó; in bảng cho `TASKS.md` bằng `node scripts/beats-table.mjs videos/<kênh>/NNNN-<slug>`. Ví dụ: video 0001.
    - **DỪNG: người dùng xem trong Studio, duyệt nhịp hình.**
-6. **Hoàn thiện hình + khớp âm thanh.** Thay khung tạm bằng hình thật theo từng cụm. **Dùng lại trước:** chọn ảnh cắt giấy, nhạc nền, nhân vật giấy, bản đồ trong `shared/assets/catalog.json` (xem ở `/shots/#asset`), đọc phần kinh nghiệm trong `shared/assets/README.md`. Thiếu vật thì agent viết prompt theo đoạn phong cách chung trong `shared/assets/img/PROMPTS.md`, người dùng tạo bằng ChatGPT và lưu vào `shared/assets/img/`, agent thêm mục vào catalog; cảnh đọc ảnh theo tên, thiếu ảnh thì vẽ tạm (ví dụ `videos/0001-gia-tri-so-do/scenes.tsx`). Nhân vật giấy chuyển động dùng `shared/shots/intro/paperPerson.tsx`. Shot dùng được cho video khác thì làm ở `shared/shots/` theo README ở đó. Số liệu trên hình đối chiếu `ledger.json`/`research.md`. Điểm nhấn hình rơi đúng câu đang đọc. Thêm nhạc nền, tiếng động có giấy phép (ghi `SOURCES.md`), nhạc hạ xuống khi có lời. Nhạc mới để ở `shared/assets/audio/` và ghi vào catalog. Xong cụm nào kiểm 2–3 khung của cụm đó (`npx remotion still … --scale=0.4`).
+6. **Hoàn thiện hình + khớp âm thanh.** Thay khung tạm bằng hình thật theo từng cụm. **Dùng lại trước:** chọn ảnh cắt giấy, nhạc nền, nhân vật giấy, bản đồ trong `shared/assets/catalog.json` (xem ở `/shots/#asset`), đọc phần kinh nghiệm trong `shared/assets/README.md`. Thiếu vật thì agent viết prompt theo đoạn phong cách chung trong `shared/assets/img/PROMPTS.md`, người dùng tạo bằng ChatGPT và lưu vào `shared/assets/img/`, agent thêm mục vào catalog; cảnh đọc ảnh theo tên, thiếu ảnh thì vẽ tạm (ví dụ `videos/kinh-te-88/0001-gia-tri-so-do/scenes.tsx`). Nhân vật giấy chuyển động dùng `shared/shots/intro/paperPerson.tsx`. Shot dùng được cho video khác thì làm ở `shared/shots/` theo README ở đó. Số liệu trên hình đối chiếu `ledger.json`/`research.md`. Điểm nhấn hình rơi đúng câu đang đọc. Thêm nhạc nền, tiếng động có giấy phép (ghi `SOURCES.md`), nhạc hạ xuống khi có lời. Nhạc mới để ở `shared/assets/audio/` và ghi vào catalog. Xong cụm nào kiểm 2–3 khung của cụm đó (`npx remotion still … --scale=0.4`).
 7. **Kiểm tra và xuất.** Video dài render nền trên máy Windows (`bash scripts/win.sh push` rồi `run`). Chuẩn hóa loudness, kiểm `ffprobe` và `ebur128` theo `AGENTS.md`. Xuất thêm `out/<slug>-thumb.jpg`, phụ đề `out/<slug>.srt` từ `vo.json` và `out/<slug>-youtube.txt` (title, mô tả có mốc chương, nguồn, ghi công nhạc, dòng ghi nội dung AI). Giọng AI ghi rõ trong `SOURCES.md` để bật nhãn khi đăng. **DỪNG: báo kết quả kiểm, người dùng tự đăng.**
 
 ## Kinh nghiệm xuất và kiểm (video 0001, 12/2026)
@@ -108,6 +132,18 @@ Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp.
 - **Kiểm code:** `npm run lint` chỉ quét `src/` và `shared/` (cộng `tsc` toàn repo), không quét eslint thư mục `videos/`. Bảng cảnh dạng `"B01-3": () => {…hook…}` bị `react-hooks/rules-of-hooks` báo nhầm nếu chạy eslint riêng; vẫn chạy đúng vì được dựng như component.
 - **Xem nhiều ảnh:** `npx remotion ffmpeg` chỉ có bộ lọc `scale` (không `tile`, `pad`, `xstack`), máy không có PIL. Thu nhỏ bằng `sips -Z 140` rồi đọc từng ảnh; render khung kiểm bằng `npx remotion bundle` một lần rồi `npx remotion still <bundle> … --scale=0.3`.
 - **Kiểm hình trước khi người dùng xem:** render khung ở giữa mỗi chuyển động (vật bay, chữ hiện) chứ không chỉ đầu nhịp; người dùng soát được lỗi đè chữ, nhịp trống và giật khi sang nhịp.
+
+## Kinh nghiệm dựng bằng CapCut (thử 12/2026, video thử đã bỏ)
+
+Chỉ dùng khi người dùng chọn CapCut thay Remotion cho một video. Bản đầy đủ ở nhánh `backup/0003-can-bang-hoa-hoc` trên máy Windows.
+
+- **Hình:** code hình để ở `capcut-source/` của video. Mỗi cụm render một MP4 vào `out/capcut/`, sau đó ghép trên timeline CapCut. Cách này giữ chữ và số đúng kịch bản mà vẫn sửa được từng clip. Xem khung mẫu trước khi render hết. Trước khi nhập, dùng `ffprobe` kiểm mọi clip cùng kích thước, cùng fps và đủ số khung.
+- **Render trên Windows:** render nhiều worker làm đầy thư mục tạm ở ổ C. Trỏ thư mục tạm của tiến trình render sang ổ E.
+- **CapCut Web qua MCP:** tải clip lên, lắp timeline rồi lưu, sau đó đọc lại bản lưu để đối chiếu số clip, thứ tự và mốc cắt. Đồng bộ sang Spaces của Desktop chưa được xác nhận.
+- **CapCut Desktop 9.9:** thư mục dự án lấy từ `draft_root_path` (trên máy Windows là `E:/Capcut/CapCut Drafts`). Bản sao cần giữ khớp 4 file `draft_content.json`, `draft_meta_info.json`, `timeline_layout.json`, `Timelines/project.json`; timeline trong `Timelines/<id>/` phải khớp với timeline ở cấp thư mục dự án. Chép media vào trong thư mục dự án. Đường dẫn dạng `##_draftpath_placeholder_…_##` phải giải ra đường dẫn thật trước khi chép. Bản gốc có `.locked` thì tạo bản sao mang tên riêng. Kiểm `root_meta_info.json` có đúng tên, đường dẫn và thời lượng. Bước này chỉ xác nhận cấu trúc dự án, vẫn phải mở xem phát lại trong Desktop.
+- **Giọng:** CapCut MCP không có TTS. Người dùng tự tạo giọng trong CapCut Desktop rồi tải MP3 về, ghi tên giọng thật vào `SOURCES.md`. Lời đưa vào TTS gộp thành đoạn văn, bỏ mã cụm Bxx.
+- **Khớp hình với một file giọng liền:** chạy nhận dạng tiếng Việt cục bộ để tìm câu mở đầu mỗi cụm, dùng `silencedetect` của ffmpeg tìm khoảng nghỉ gần đó, đặt điểm cắt trong khoảng nghỉ và làm tròn về khung hình. Track lời giữ nguyên, chỉ đổi tốc độ hoặc độ dài hình. Khi đổi tốc độ phải sửa cả tốc độ trên clip lẫn mục tốc độ mà clip tham chiếu.
+- **Bài học:** viết kịch bản theo độ dài giọng thật ngay từ đầu. Bản thử phải ép hình 2:55 về 1:39,6 (nhanh khoảng 1,76 lần), làm cảnh công thức không đủ thời gian đọc.
 
 ## Giữ tài liệu cho chủ repo
 

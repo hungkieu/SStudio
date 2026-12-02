@@ -14,9 +14,9 @@
 
 ## Dùng trong video
 
-- Ảnh: nạp cả thư mục bằng `require.context("../../shared/assets/img", false, /\.png$/)` rồi lấy theo tên, như `Prop` trong `videos/0001-gia-tri-so-do/scenes.tsx`. Prop có hệ số phóng chung `GROW` và hình vẽ tạm khi thiếu ảnh.
-- Nhạc: `import nhac from "../../shared/assets/audio/<file>.mp3"`, lặp bằng nhiều `Sequence` chồng nhau (mẫu `Music` trong `videos/0001-gia-tri-so-do/Video.tsx`).
-- Nhân vật giấy: `shared/shots/intro/paperPerson.tsx`. Bản đồ Việt Nam: `shared/shots/map/assets/viet-nam.json`, ghép Hoàng Sa, Trường Sa như `VN_MAP` trong `videos/0001-gia-tri-so-do/Video.tsx`.
+- Ảnh: nạp cả thư mục bằng `require.context("../../../shared/assets/img", false, /\.png$/)` rồi lấy theo tên, như `Prop` trong `videos/kinh-te-88/0001-gia-tri-so-do/scenes.tsx`. Prop có hệ số phóng chung `GROW` và hình vẽ tạm khi thiếu ảnh.
+- Nhạc: `import nhac from "../../../shared/assets/audio/<file>.mp3"`, lặp bằng nhiều `Sequence` chồng nhau (mẫu `Music` trong `videos/kinh-te-88/0001-gia-tri-so-do/Video.tsx`).
+- Nhân vật giấy: `shared/shots/intro/paperPerson.tsx`. Bản đồ Việt Nam: `shared/shots/map/assets/viet-nam.json`, ghép Hoàng Sa, Trường Sa như `VN_MAP` trong `videos/kinh-te-88/0001-gia-tri-so-do/Video.tsx`.
 - Ghi asset đã dùng vào `assets/SOURCES.md` của video, bật nhãn nội dung AI khi đăng nếu dùng ảnh ChatGPT. Thêm id video vào trường `used`.
 
 ## Thêm asset

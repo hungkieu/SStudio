@@ -10,7 +10,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 ## Quy trình
 
 1. Luôn là spec > plan > task. Video mới hoặc thay đổi lớn: cập nhật spec trước, rồi plan, rồi task. Không làm đẹp khi nhịp (bản dựng thô) chưa được duyệt.
-2. Mỗi video một thư mục `videos/NNNN-<slug>/` (đánh số tăng dần):
+2. Video chia theo kênh: `videos/<kênh>/CHANNEL.md` ghi tên kênh, chủ đề, giọng, phong cách và các mạng xã hội kênh đăng (mặc định cho mọi video của kênh). Hiện có `kinh-te-88` (YouTube) và `10-gio-di-ngu` (Facebook, sắp mở). Mỗi video một thư mục `videos/<kênh>/NNNN-<slug>/` (đánh số tăng dần trong kênh):
 
    | File / thư mục | Nội dung |
    |---|---|
@@ -44,10 +44,22 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 | TikTok | 1080×1920 | 9:16 | Theo spec; ưu tiên 15–60s |
 | YouTube Shorts | 1080×1920 | 9:16 | ≤ 3 phút |
 | YouTube video | 1920×1080 (hoặc 3840×2160) | 16:9 | Theo spec |
+| Facebook Reels | 1080×1920 | 9:16 | Theo spec |
+| Facebook video (feed) | 1920×1080 hoặc 1080×1350 | 16:9 hoặc 4:5 | Theo spec |
 
 - Codec: H.264 (High), `yuv420p`, 30 hoặc 60 fps cố định, `-movflags +faststart`. Âm thanh AAC 48 kHz stereo.
 - Độ lớn âm thanh: khoảng −14 LUFS integrated, true peak ≤ −1 dBTP. Giọng đọc phải nghe rõ trên nhạc nền.
-- Tên file: `out/<slug>-<tiktok|shorts|youtube>.mp4`. Thumbnail YouTube: `out/<slug>-thumb.jpg`, 1280×720.
+- Tên file: `out/<slug>-<tiktok|shorts|youtube|facebook>.mp4`. Thumbnail YouTube: `out/<slug>-thumb.jpg`, 1280×720.
+- Vùng an toàn ở mục "Bố cục video dọc" áp dụng cho cả Facebook Reels.
+
+## Dựng bố cục (thumbnail, cảnh, shot)
+
+- Dựng đủ khung div trước (hàng, cột, kích thước, padding), rồi mới đặt nội dung. Khung hình cố định nên kích thước và khoảng cách để thành số cố định.
+- Dùng flex, **luôn có `gap`** giữa các phần tử. Không dùng `position: absolute` + tọa độ tính tay cho từng phần tử (dễ đặt trùng, chữ dính nhau).
+- `absolute` chỉ cho lớp nền hoặc trang trí phủ cả khung. Chuyển động dùng `transform` (translate, scale, rotate) trên phần tử đã nằm trong khung flex.
+- Chữ nhiều dòng: mỗi dòng một div, khoảng cách do `gap` quyết định. `lineHeight` ≥ 1.15 để dấu tiếng Việt (Ổ, Ỏ) không chạm dòng trên.
+- Hai hàng cần thẳng cột (dấu trên, hình dưới): cả hai hàng chia cùng số cột `flex: 1`.
+- Người dùng gửi phác thảo hộp: dịch thẳng thành cây div flex theo đúng tỉ lệ các hộp. Ví dụ: thumbnail trong `videos/kinh-te-88/0001-gia-tri-so-do/Video.tsx`.
 
 ## Bố cục video dọc (9:16)
 
@@ -78,7 +90,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 - "Đã viết code/kịch bản" ≠ "đã render" ≠ "đã kiểm". Không trộn lẫn để nghe như đã xong.
 - Không khẳng định một file, một cảnh, một hiệu ứng tồn tại nếu chưa xác nhận trong repo hoặc output.
 - Báo sai trước đó: sửa ngay, nói thẳng "mình đã báo sai".
-- Không tự đăng video lên TikTok/YouTube. Đăng bài luôn do người dùng làm hoặc xác nhận rõ cho từng video.
+- Không tự đăng video lên TikTok/YouTube/Facebook. Đăng bài luôn do người dùng làm hoặc xác nhận rõ cho từng video.
 
 ## Tiết kiệm token
 
