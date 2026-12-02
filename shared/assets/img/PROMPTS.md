@@ -1,16 +1,18 @@
-# Ảnh cắt giấy cho video 0001 (tạo bằng ChatGPT)
+# Ảnh cắt giấy dùng chung (tạo bằng ChatGPT, bộ đầu cho video 0001)
 
-Cách làm: mỗi ảnh một lượt chat (hoặc nhiều ảnh trong cùng một cuộc chat để giữ phong cách). Dán **Phong cách chung** rồi dán dòng **Vật** của ảnh đó. Tải về dạng PNG, đặt đúng tên file vào thư mục này (`videos/0001-gia-tri-so-do/assets/img/`). Studio tự nạp lại, cảnh dùng ảnh thay mảnh giấy tạm. Ảnh nào chưa có thì video vẫn chạy với mảnh giấy ghi tên.
+Cách làm: mỗi ảnh một lượt chat (hoặc nhiều ảnh trong cùng một cuộc chat để giữ phong cách). Dán **Phong cách chung** rồi dán dòng **Vật** của ảnh đó. Tải về dạng PNG, đặt đúng tên file vào thư mục này (`shared/assets/img/`), rồi thêm mục vào `../catalog.json`. Studio tự nạp lại, cảnh dùng ảnh thay mảnh giấy tạm. Ảnh nào chưa có thì video vẫn chạy với mảnh giấy ghi tên.
+
+Lưu ý: lượt đầu ChatGPT có lúc vẽ người cầm vật. Thêm "object only, no people, no hands" nếu ảnh ra người, và soát cả bộ trước khi dùng.
 
 - Nền trong suốt cho mọi vật. Riêng `ngo-lang.png` là nền cảnh 16:9 kín khung.
 - Không chữ, không số, không logo trên ảnh. Chữ và số liệu do video tự đặt.
-- Ảnh do AI tạo: đã ghi trong `assets/SOURCES.md` để bật nhãn khi đăng.
+- Ảnh do AI tạo: ghi trong `assets/SOURCES.md` của video dùng ảnh để bật nhãn khi đăng.
 - Ảnh hỏng hoặc lệch phong cách: tạo lại, ghi đè cùng tên.
 
 ## Phong cách chung (dán đầu mỗi prompt)
 
 ```text
-Handmade paper cut-out collage illustration. Layered craft paper with visible fibre texture, slightly rough cut edges with a thin off-white paper border, soft drop shadow under each layer, flat shapes, no gradients, no black ink outlines. Muted palette only: brick red #A83436, slate blue #2C5EB1, pale blue #92A5C1, warm paper beige #E9E0CF, ivory #F4EFE3, charcoal #26282D, light field green #A5D7A9, leaf green #4E8A5C, mustard #C29A22. Absolutely no text, letters, numbers, logos, flags or state emblems. Single subject, centered, three-quarter front view, generous empty margin, transparent background, PNG.
+Handmade paper cut-out collage illustration. Layered craft paper with visible fibre texture, slightly rough cut edges with a thin off-white paper border, soft drop shadow under each layer, flat shapes, no gradients, no black ink outlines. Muted palette only: brick red #A83436, slate blue #2C5EB1, pale blue #92A5C1, warm paper beige #E9E0CF, ivory #F4EFE3, charcoal #26282D, light field green #A5D7A9, leaf green #4E8A5C, mustard #C29A22. Absolutely no text, letters, numbers, logos, flags or state emblems. Single object only, no people, no hands. Single subject, centered, three-quarter front view, generous empty margin, transparent background, PNG.
 ```
 
 ## Ưu tiên 1: dùng nhiều nhất

@@ -1,0 +1,752 @@
+[
+ {
+  "id": "so-do",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Sổ đỏ",
+  "one": "Cuốn sổ bìa đỏ đóng, ô ngà giữa bìa, không quốc huy",
+  "file": "shared/assets/img/so-do.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "so-do-mo",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Sổ đỏ mở",
+  "one": "Sổ mở: trang trái bản đồ thửa xanh, trang phải vạch xám",
+  "file": "shared/assets/img/so-do-mo.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "to-tra-gia",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Tờ trả giá",
+  "one": "Mẩu giấy ngà rách mép, ghim vàng, để trống ghi số",
+  "file": "shared/assets/img/to-tra-gia.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "hop-dong",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Hợp đồng",
+  "one": "Hai tờ giấy ghim, vạch xám thay chữ, hai chữ ký đỏ",
+  "file": "shared/assets/img/hop-dong.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "bien-ban",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Biên bản",
+  "one": "Tờ giấy vạch xám, hai dấu vân tay đỏ cuối trang",
+  "file": "shared/assets/img/bien-ban.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "tin-rao",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Tin rao",
+  "one": "Mẩu báo rao vặt rách mép, hình ngôi nhà, vạch xám",
+  "file": "shared/assets/img/tin-rao.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "xap-giay",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Xấp giấy cũ",
+  "one": "Chồng giấy tờ ngả vàng buộc dây",
+  "file": "shared/assets/img/xap-giay.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "to-danh-sach",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Tờ danh sách",
+  "one": "Tờ giấy năm ô vuông trống để tick",
+  "file": "shared/assets/img/to-danh-sach.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "so-ghi-chep",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Bảng kẹp ghi chép",
+  "one": "Bảng kẹp phiếu khảo sát, vài ô đã tick",
+  "file": "shared/assets/img/so-ghi-chep.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "phieu-khao-sat",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Phiếu khảo sát",
+  "one": "Bảng kẹp phiếu hộ gia đình, ô tick xanh",
+  "file": "shared/assets/img/phieu-khao-sat.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "ve-xe",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Vé xe",
+  "one": "Cuống vé ngà mép răng cưa, để trống",
+  "file": "shared/assets/img/ve-xe.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "lich",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Lịch bóc",
+  "one": "Lịch bóc gáy đỏ, trang trống không số",
+  "file": "shared/assets/img/lich.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "so-tay-luat",
+  "kind": "img",
+  "cat": "Giấy tờ",
+  "name": "Sách luật",
+  "one": "Sách dày bìa xanh, cán cân vàng, dải đánh dấu đỏ",
+  "file": "shared/assets/img/so-tay-luat.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "nha-lang",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Nhà làng",
+  "one": "Nhà một tầng mái ngói xám, cửa xanh, hiên nhỏ",
+  "file": "shared/assets/img/nha-lang.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "nha-bac",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Nhà cổ",
+  "one": "Nhà cũ mái ngói đỏ, cửa gỗ hai cánh, chậu cây",
+  "file": "shared/assets/img/nha-bac.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "gieng",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Giếng làng",
+  "one": "Giếng gạch đỏ, xà gỗ, gầu treo",
+  "file": "shared/assets/img/gieng.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "thi-tran",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Phố thị trấn",
+  "one": "Dãy nhà phố hai ba tầng, mặt tiền ngà xanh",
+  "file": "shared/assets/img/thi-tran.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "nha-may",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Nhà máy",
+  "one": "Nhà xưởng mái răng cưa, một ống khói",
+  "file": "shared/assets/img/nha-may.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "cau-giay",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Cầu",
+  "one": "Cầu dài có lan can, nhìn ngang, khổ 3:1",
+  "file": "shared/assets/img/cau-giay.png",
+  "size": "2172×724",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "bang-gia",
+  "kind": "img",
+  "cat": "Nhà, làng",
+  "name": "Biển bán nhà",
+  "one": "Biển gỗ cắm cọc trống chữ, mái nhà nhỏ phía trên",
+  "file": "shared/assets/img/bang-gia.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "cay-ca-phe",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Cây cà phê",
+  "one": "Bụi cà phê trưởng thành, chùm quả đỏ",
+  "file": "shared/assets/img/cay-ca-phe.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "bau-ca-phe",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Bầu cà phê",
+  "one": "Cây giống cà phê trong túi bầu đen",
+  "file": "shared/assets/img/bau-ca-phe.png",
+  "size": "1086×1448",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "may-bom",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Máy bơm",
+  "one": "Máy bơm nước xanh, ống cuộn đang phun",
+  "file": "shared/assets/img/may-bom.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "manh-dat",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Mảnh đất",
+  "one": "Thửa ruộng nhìn từ trên, luống xanh, khổ 5:2",
+  "file": "shared/assets/img/manh-dat.png",
+  "size": "1983×793",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "manh-rau",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Vườn rau",
+  "one": "Luống rau cải trên đất, rào gỗ thấp",
+  "file": "shared/assets/img/manh-rau.png",
+  "size": "1619×971",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "vuon-kho",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Vườn khô",
+  "one": "Đất nứt nẻ, cây non héo rũ",
+  "file": "shared/assets/img/vuon-kho.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "co-dai",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Đất bỏ hoang",
+  "one": "Đám cỏ dại cao trên đất trống",
+  "file": "shared/assets/img/co-dai.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "cay-ngan-ngay",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Cây ngắn ngày",
+  "one": "Hàng ngô non và bắp cải",
+  "file": "shared/assets/img/cay-ngan-ngay.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "canh-dong",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Đồi vườn",
+  "one": "Đồi trồng cà phê, cây ăn quả, nhà nhỏ, khổ 5:3",
+  "file": "shared/assets/img/canh-dong.png",
+  "size": "1619×971",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "ro-day",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Rổ đầy",
+  "one": "Rổ tre đầy quả cà phê đỏ",
+  "file": "shared/assets/img/ro-day.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "ro-trong",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Rổ trống",
+  "one": "Rổ tre đan trống",
+  "file": "shared/assets/img/ro-trong.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "xe-nong-san",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Xe nông sản",
+  "one": "Xe ba gác chở rổ nông sản, hướng phải",
+  "file": "shared/assets/img/xe-nong-san.png",
+  "size": "1774×887",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "tai-nguyen",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Tài nguyên",
+  "one": "Gỗ khúc, đá và vũng nước",
+  "file": "shared/assets/img/tai-nguyen.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "nen-kinh-te",
+  "kind": "img",
+  "cat": "Nông nghiệp",
+  "name": "Toàn cảnh thị trấn",
+  "one": "Nhà, nhà máy, ruộng và đường, khổ 5:2",
+  "file": "shared/assets/img/nen-kinh-te.png",
+  "size": "1983×793",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "tien-xu",
+  "kind": "img",
+  "cat": "Tiền, ngân hàng",
+  "name": "Đồng xu",
+  "one": "Chồng ba đồng xu vàng trơn",
+  "file": "shared/assets/img/tien-xu.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "tui-tien",
+  "kind": "img",
+  "cat": "Tiền, ngân hàng",
+  "name": "Túi tiền",
+  "one": "Túi vải buộc dây vàng, không ký hiệu",
+  "file": "shared/assets/img/tui-tien.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "quay-ngan-hang",
+  "kind": "img",
+  "cat": "Tiền, ngân hàng",
+  "name": "Quầy ngân hàng",
+  "one": "Quầy giao dịch có kính, chuông nhỏ, không logo",
+  "file": "shared/assets/img/quay-ngan-hang.png",
+  "size": "1448×1086",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "con-dau",
+  "kind": "img",
+  "cat": "Tiền, ngân hàng",
+  "name": "Con dấu",
+  "one": "Con dấu gỗ và hộp mực đỏ",
+  "file": "shared/assets/img/con-dau.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "dien-thoai",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Điện thoại",
+  "one": "Điện thoại đen màn hình trống, khổ 9:16",
+  "file": "shared/assets/img/dien-thoai.png",
+  "size": "941×1672",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "kinh-lup",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Kính lúp",
+  "one": "Kính lúp cán đen, mặt kính xanh nhạt",
+  "file": "shared/assets/img/kinh-lup.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "khoa",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Ổ khoá",
+  "one": "Ổ khoá vàng đóng",
+  "file": "shared/assets/img/khoa.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "vali",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Vali",
+  "one": "Vali kéo màu xanh, quai vàng",
+  "file": "shared/assets/img/vali.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "dong-ho",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Đồng hồ báo thức",
+  "one": "Đồng hồ vàng hai chuông, mặt chỉ có vạch",
+  "file": "shared/assets/img/dong-ho.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "bua",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Búa thẩm phán",
+  "one": "Búa gỗ đặt trên đế tròn",
+  "file": "shared/assets/img/bua.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "but-muc",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Bút máy",
+  "one": "Bút máy vẽ một nét mực đỏ",
+  "file": "shared/assets/img/but-muc.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "huy-chuong",
+  "kind": "img",
+  "cat": "Đồ vật",
+  "name": "Huy chương",
+  "one": "Huy chương vàng dải xanh, mặt trơn",
+  "file": "shared/assets/img/huy-chuong.png",
+  "size": "1254×1254",
+  "alpha": true,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "ngo-lang",
+  "kind": "img",
+  "cat": "Nền cảnh",
+  "name": "Ngõ làng",
+  "one": "Nền 16:9 kín khung: cổng làng, tường, tre, đường đất",
+  "file": "shared/assets/img/ngo-lang.png",
+  "size": "1672×941",
+  "alpha": false,
+  "source": "ChatGPT (OpenAI), chủ kênh tạo 01/12/2026 theo shared/assets/img/PROMPTS.md",
+  "license": "Ảnh AI do chủ kênh tạo: bật nhãn nội dung AI khi đăng",
+  "used": [
+   "0001"
+  ]
+ },
+ {
+  "id": "nhac-nen-moving-on-wayne-jones",
+  "kind": "audio",
+  "cat": "Nhạc nền",
+  "name": "Moving On · Wayne Jones",
+  "one": "Nhạc nền chậm 83 BPM, không lời, hợp video giải thích dài",
+  "file": "shared/assets/audio/nhac-nen-moving-on-wayne-jones.mp3",
+  "size": "152,9 s · −18,4 LUFS",
+  "source": "YouTube Audio Library (chủ kênh tải 19/11/2026, chép từ repo studio cũ)",
+  "license": "Chưa ghi: kiểm loại trong YouTube Audio Library, nếu CC BY thì ghi công trong mô tả",
+  "used": [
+   "0001"
+  ],
+  "notes": "Lặp đoạn 12–137 s (bỏ 1 s lặng đầu, đoạn nhỏ dần cuối), chồng 2 s mờ vào/ra; âm lượng 0,11 dưới giọng ≈ thấp hơn 22 dB. Mẫu code: Music trong videos/0001-gia-tri-so-do/Video.tsx. File không vào git."
+ },
+ {
+  "id": "paper-person",
+  "kind": "code",
+  "cat": "Vẽ bằng code",
+  "name": "Nhân vật giấy",
+  "one": "Người cắt giấy idle, nón lá tuỳ chọn, các tư thế chỉ, vẫy, cầm, đi",
+  "file": "shared/shots/intro/paperPerson.tsx",
+  "size": "SVG, cao tuỳ chỉnh",
+  "source": "Tự vẽ bằng code",
+  "license": "Tự tạo",
+  "used": [
+   "0001"
+  ],
+  "notes": "<PaperPerson color pose hat flip seed blend height />. seed lệch pha idle; blend 0..1 trộn từ idle sang tư thế đích (dùng useTween để giơ tay mượt). Đi ngang: Walk trong scenes.tsx của 0001."
+ },
+ {
+  "id": "ban-do-viet-nam",
+  "kind": "code",
+  "cat": "Vẽ bằng code",
+  "name": "Bản đồ Việt Nam",
+  "one": "Đường viền đất liền Việt Nam kèm Hoàng Sa, Trường Sa",
+  "file": "shared/shots/map/assets/viet-nam.json",
+  "size": "480×525, 30 px mỗi độ, bbox 101,5–117,5°E · 6,5–24°N",
+  "source": "Natural Earth Admin 0 5.1.2 (mã VNM) qua scripts/tao-map-hatch.mjs khung viet-nam",
+  "license": "Phạm vi công cộng",
+  "used": [
+   "0001"
+  ],
+  "notes": "Natural Earth không gộp Hoàng Sa, Trường Sa vào VNM: phải tự chấm đảo theo toạ độ (mẫu VN_MAP trong videos/0001-gia-tri-so-do/Video.tsx). Luôn hiện hai quần đảo khi vẽ bản đồ Việt Nam."
+ }
+]

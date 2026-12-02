@@ -21,7 +21,7 @@ import b05 from "./assets/vo/B05.m4a";
 import b06 from "./assets/vo/B06.m4a";
 import b07 from "./assets/vo/B07.m4a";
 import b08 from "./assets/vo/B08.m4a";
-import nhac from "../../shared/audio/nhac-nen-moving-on-wayne-jones.mp3";
+import nhac from "../../shared/assets/audio/nhac-nen-moving-on-wayne-jones.mp3";
 
 const alpha = (c: string, p: number) => `color-mix(in srgb, ${c} ${p}%, transparent)`;
 
@@ -109,7 +109,7 @@ const Thumb = () => (
 
 // ── Video YouTube 1920×1080 ──────────────────────────────
 // Mỗi cụm một Series.Sequence: audio của cụm + các nhịp trong beats.ts. Thời điểm từ vo.json, không ghi cứng giây.
-// Nhịp shot dùng shot có sẵn, còn lại là cảnh collage trong scenes.tsx (vật từ ảnh assets/img, nhân vật giấy idle).
+// Nhịp shot dùng shot có sẵn, còn lại là cảnh collage trong scenes.tsx (vật từ ảnh shared/assets/img, nhân vật giấy idle).
 const FPS = 30;
 const GAP = 1; // giây lặng cuối mỗi cụm, chỗ cho chuyển cảnh
 const AUDIO: Record<string, string> = { B01: b01, B02: b02, B03: b03, B04: b04, B05: b05, B06: b06, B07: b07, B08: b08 };
@@ -229,7 +229,7 @@ const BlockShell = ({ frames, children }: { readonly frames: number; readonly ch
 };
 
 // Nhạc nền: lặp đoạn 12–137 s của "Moving On" (bỏ 1 s lặng đầu và đoạn tự nhỏ dần cuối bài), mỗi lần lặp chồng 2 s, mờ vào/ra để không nghe chỗ nối.
-// Âm lượng 0,11 ≈ thấp hơn giọng 22 dB (đo ở studio cũ, shared/audio/SOURCES.md).
+// Âm lượng 0,11 ≈ thấp hơn giọng 22 dB (đo ở studio cũ, shared/assets/SOURCES.md).
 const MUSIC = { from: 12 * FPS, len: 125 * FPS, step: 123 * FPS, fade: 2 * FPS, volume: 0.11 };
 const Music = () => (
   <>

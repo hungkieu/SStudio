@@ -1,5 +1,5 @@
 // Bộ cảnh Collage 2D của video 0001: vật cắt giấy, nhân vật giấy idle, các mẫu cảnh và bảng gán cảnh cho từng nhịp (SCENES).
-// Ảnh vật/nền tạo bằng ChatGPT theo assets/img/PROMPTS.md, lưu assets/img/<tên>.png (nền trong suốt). Có file thì Prop dùng ảnh,
+// Ảnh vật/nền dùng chung ở shared/assets/img (tạo bằng ChatGPT theo PROMPTS.md ở đó, danh mục shared/assets/catalog.json), <tên>.png (nền trong suốt). Có file thì Prop dùng ảnh,
 // chưa có thì vẽ tạm mảnh giấy ghi tên. Bố cục: khung flex + gap, chuyển động bằng transform (AGENTS.md).
 import { createContext, useContext, type CSSProperties, type ReactNode } from "react";
 import { AbsoluteFill, Img, useCurrentFrame, useVideoConfig } from "remotion";
@@ -8,9 +8,9 @@ import { mau, so } from "../../shared/shots/chung";
 import { collage, paperSurface } from "../../shared/shots/intro/collage";
 import { PaperPerson, type Pose } from "../../shared/shots/intro/paperPerson";
 
-// ── Ảnh từ assets/img (webpack tự quét thư mục; thêm file thì Studio nạp lại) ──
+// ── Ảnh từ shared/assets/img (webpack tự quét thư mục; thêm file thì Studio nạp lại) ──
 type Ctx = { keys(): string[]; (k: string): string | { default: string } };
-const ctx = (require as unknown as { context: (d: string, sub: boolean, re: RegExp) => Ctx }).context("./assets/img", false, /\.png$/);
+const ctx = (require as unknown as { context: (d: string, sub: boolean, re: RegExp) => Ctx }).context("../../shared/assets/img", false, /\.png$/);
 export const IMG: Record<string, string> = Object.fromEntries(
   ctx.keys().map((k) => {
     const m = ctx(k);

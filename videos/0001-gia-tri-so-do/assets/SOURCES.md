@@ -8,11 +8,11 @@
 
 ## Hình (AI-generated)
 
-- `img/*.png`: vật và nền cắt giấy do chủ kênh tạo bằng ChatGPT (OpenAI) theo prompt trong `img/PROMPTS.md`. Khi đăng: bật nhãn nội dung do AI tạo (hình tổng hợp).
+- `shared/assets/img/*.png` (danh mục `shared/assets/catalog.json`): vật và nền cắt giấy do chủ kênh tạo bằng ChatGPT (OpenAI) theo prompt trong `shared/assets/img/PROMPTS.md`. Khi đăng: bật nhãn nội dung do AI tạo (hình tổng hợp).
 - Nhân vật giấy (`shared/shots/intro/paperPerson.tsx`), hai thửa, biểu đồ và chữ: vẽ bằng code trong repo.
 - Biểu đồ hai nhóm tỉnh vẽ lại từ số công bố (S04 bảng 4A), không chép hình gốc. Nhà nghiên cứu là hình giấy chung chung kèm tên, không dùng ảnh người thật.
 
 ## Nhạc, tiếng động
 
-- Nhạc nền: "Moving On" của Wayne Jones, YouTube Audio Library (`shared/audio/nhac-nen-moving-on-wayne-jones.mp3`, xem `shared/audio/SOURCES.md`). Lặp đoạn 12–137 s, âm lượng 0,11. **Trước khi đăng: kiểm loại giấy phép trong YouTube Audio Library; nếu CC BY thì ghi công trong mô tả video.**
+- Nhạc nền: "Moving On" của Wayne Jones, YouTube Audio Library (`shared/assets/audio/nhac-nen-moving-on-wayne-jones.mp3`, xem `shared/assets/SOURCES.md`). Lặp đoạn 12–137 s, âm lượng 0,11. **Trước khi đăng: kiểm loại giấy phép trong YouTube Audio Library; nếu CC BY thì ghi công trong mô tả video.**
 - Không có tiếng động.

@@ -62,12 +62,17 @@
   .docbtn[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .docbtn svg { width: 16px; height: 16px; flex: none; }
   #b3dBtn { margin-top: auto; }
-  #b3dBtn + .docbtn { margin-top: -12px; }
+  #b3dBtn + .docbtn, #assetBtn + .docbtn { margin-top: -12px; }
 
   /* Asset 3D: thẻ ảnh 16:9 kèm bảng thông tin */
   #assets { padding: 28px 24px 40px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); align-content: start; min-width: 0; }
   #assets .lead { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 14px; }
   #assets .card video, #assets .card img { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; object-fit: cover; }
+  #assets .card .pic { width: 100%; aspect-ratio: 16 / 9; display: block; object-fit: contain; background: #e9e0cf; padding: 10px; box-sizing: border-box; }
+  #assets .card audio { width: calc(100% - 28px); margin: 14px 14px 0; display: block; }
+  #assets .chips { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; }
+  #assets .chips button { border: 1px solid var(--line); background: none; color: var(--ink); font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 999px; cursor: pointer; }
+  #assets .chips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .meta { margin: 0; padding: 10px 14px 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 13px; }
   .meta dt { color: var(--muted); }
   .meta dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
@@ -97,7 +102,7 @@
     nav { flex-direction: row; overflow-x: auto; gap: 6px; }
     nav button { width: auto; flex: none; gap: 8px; border: 1px solid var(--line); border-radius: 999px; }
     main { padding: 16px; }
-    .docbtn, #b3dBtn, #b3dBtn + .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
+    .docbtn, #b3dBtn, #b3dBtn + .docbtn, #assetBtn + .docbtn { margin-top: 0; align-self: flex-start; border-radius: 999px; }
     #assets { padding: 16px; grid-template-columns: 1fr; }
     #doc { padding: 20px 16px 48px; }
   }
@@ -110,6 +115,7 @@
   <a class="navlink" href="/scripts/">Kịch bản →</a>
   <a class="navlink" href="/downsub/">Tải phụ đề →</a>
   <button id="b3dBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg>Asset 3D</button>
+  <button id="assetBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Hình, âm thanh</button>
   <button id="docBtn" class="docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Tài liệu</button>
 </aside>
 <main id="grid"></main>
@@ -129,7 +135,7 @@
     <tr><td>3. Lời</td><td>Sửa lời thoại trong <code>script.md</code> cho khớp lời hứa của title, thumbnail. Số, năm viết bằng chữ như sẽ đọc</td><td></td></tr>
     <tr><td>4. Audio</td><td>Giọng chính thức, mỗi cụm <code>assets/vo/Bxx.m4a</code>, thời gian từng câu <code>assets/vo.json</code>. Sửa cụm nào đọc lại cụm đó</td><td>Nghe duyệt</td></tr>
     <tr><td>5. Phân nhịp hình, dựng khung, chuyển cảnh, camera</td><td>Bảng nhịp 5–15 giây trong <code>TASKS.md</code> (câu từ–tới, shot id hoặc hình mới). <code>Video.tsx</code> bám thời gian <code>vo.json</code>, hình chưa có để khung tạm. Camera chỉ bay trong một cụm</td><td>Xem trong Studio</td></tr>
-    <tr><td>6. Hoàn thiện hình + khớp âm thanh</td><td>Hình thật từng cụm (shot mới dùng chung thì làm ở <code>shared/shots/</code>, mục 5), điểm nhấn đúng câu đang đọc, nhạc nền và tiếng động có giấy phép</td><td></td></tr>
+    <tr><td>6. Hoàn thiện hình + khớp âm thanh</td><td>Hình thật từng cụm, dùng lại ảnh cắt giấy, nhạc nền ở màn <b>Hình, âm thanh</b> trước (shot mới dùng chung thì làm ở <code>shared/shots/</code>, mục 5), điểm nhấn đúng câu đang đọc, nhạc nền và tiếng động có giấy phép</td><td></td></tr>
     <tr><td>7. Kiểm tra và xuất</td><td>Render trên máy Windows, kiểm <code>ffprobe</code> và loudness, xuất thumbnail và phụ đề <code>.srt</code></td><td>Agent báo kết quả, bạn tự đăng</td></tr>
   </table></div>
 
@@ -212,6 +218,7 @@
   </ul>
 
   <h2>8. Asset 3D từ Blender</h2>
+  <p>Màn <b>Hình, âm thanh</b> (<code>/shots/#asset</code>) liệt kê ảnh cắt giấy, nhạc nền và vật vẽ bằng code (nhân vật giấy, bản đồ) dùng chung cho mọi video. Danh sách đọc từ <code>shared/assets/catalog.json</code> qua <code>/api/assets</code>, file ở <code>shared/assets/</code>. Cách thêm asset, prompt ChatGPT và kinh nghiệm dựng ở <code>shared/assets/README.md</code>.</p>
   <p>Màn <b>Asset 3D</b> (nút trên sidebar, <code>/shots/#3d</code>) liệt kê mô hình, nhân vật và chuyển động làm trong Blender. Danh sách đọc từ <code>shared/3d/catalog.json</code> qua <code>/api/3d</code>, cách thêm asset ở <code>shared/3d/README.md</code>, quy trình gắn chuyển động Mixamo ở <code>docs/BLENDER.md</code>.</p>
   <ul>
     <li>File <code>.blend</code> nặng (tới 117 MB), nằm trên máy Windows và không vào git (<code>.gitignore</code> bỏ qua <code>*.blend</code>, <code>*.fbx</code>).</li>
@@ -364,18 +371,70 @@ const load3d = () =>
     })
     .catch(() => (assets.innerHTML = `<p class="lead">Không đọc được /api/3d. Mở trang qua preview "docs".</p>`));
 
-// Ba màn: thư viện (mặc định), asset 3D (#3d) và tài liệu (#doc).
+// Hình, âm thanh dùng chung: đọc shared/assets/catalog.json qua /api/assets, file ảnh/nhạc qua /assets/<file>.
+const assetBtn = document.getElementById("assetBtn");
+const src = (a) => "/assets/" + a.file.replace(/^shared\/assets\//, "");
+const guideAsset = (a) => `Dùng asset "${a.id}" (${a.name}) của studio-v2.
+- Hình: ${a.one}
+- File: ${a.file} (${a.size})${a.kind === "img" ? (a.alpha ? ", PNG nền trong suốt" : ", nền kín khung") : ""}
+- Nguồn: ${a.source}
+- Giấy phép: ${a.license}${a.notes ? `\n- Ghi chú: ${a.notes}` : ""}
+- Cách dùng: ${a.kind === "img" ? "import ảnh hoặc require.context(\"../../shared/assets/img\") như Prop trong videos/0001-gia-tri-so-do/scenes.tsx; ảnh có filter đổ bóng thì chữ đè lên phải có position: relative" : a.kind === "audio" ? "import file mp3 vào Html5Audio; file không vào git, chép sang Windows bằng bash scripts/win.sh push" : "import trực tiếp file code"}.
+- Ghi vào assets/SOURCES.md của video. Danh mục: shared/assets/catalog.json, cách dùng và kinh nghiệm: shared/assets/README.md.`;
+const cardAsset = (a) => {
+  const el = document.createElement("article");
+  el.className = "card";
+  const pic = a.kind === "img" ? `<img class="pic" src="${src(a)}" alt="" loading="lazy">` : a.kind === "audio" ? `<audio controls preload="none" src="${src(a)}"></audio>` : `<img src="media/asset/${a.id}.jpg" alt="" loading="lazy">`;
+  el.innerHTML = `
+    ${pic}
+    <p><b>${esc(a.name)}</b>${esc(a.one)}</p>
+    <dl class="meta">
+      <dt>File</dt><dd><code>${esc(a.file)}</code> · ${esc(a.size)}</dd>
+      <dt>Nguồn</dt><dd>${esc(a.source)}</dd>
+      <dt>Giấy phép</dt><dd class="${/Chưa ghi|chưa ghi/.test(a.license) ? "warn" : ""}">${esc(a.license)}</dd>
+      ${a.notes ? `<dt>Ghi chú</dt><dd>${esc(a.notes)}</dd>` : ""}
+      <dt>Đã dùng</dt><dd>${esc(a.used.join(", "))}</dd>
+    </dl>
+    <div class="foot">
+      <span class="id">${esc(a.id)}</span>
+      <button class="copy" type="button" title="Chép cách dùng asset này cho agent">${ICON.copy}<span>Copy</span></button>
+    </div>`;
+  copyBtn(el.querySelector(".copy"), a, guideAsset);
+  return el;
+};
+let assetCat = "Tất cả";
+const loadAssets = () =>
+  fetch("/api/assets")
+    .then((r) => r.json())
+    .then((list) => {
+      if (location.hash !== "#asset") return;
+      const lead = Object.assign(document.createElement("p"), { className: "lead", textContent: `${list.length} asset dùng chung: ảnh cắt giấy, nhạc nền, vật vẽ bằng code. Thêm asset và kinh nghiệm dùng: shared/assets/README.md.` });
+      const chips = Object.assign(document.createElement("div"), { className: "chips" });
+      ["Tất cả", ...new Set(list.map((a) => a.cat))].forEach((c) => {
+        const b = Object.assign(document.createElement("button"), { type: "button", textContent: `${c} ${c === "Tất cả" ? list.length : list.filter((a) => a.cat === c).length}` });
+        b.setAttribute("aria-pressed", c === assetCat);
+        b.onclick = () => { assetCat = c; loadAssets(); };
+        chips.append(b);
+      });
+      assets.replaceChildren(lead, chips, ...list.filter((a) => assetCat === "Tất cả" || a.cat === assetCat).map(cardAsset));
+    })
+    .catch(() => (assets.innerHTML = `<p class="lead">Không đọc được /api/assets. Mở trang qua preview "docs".</p>`));
+
+// Bốn màn: thư viện (mặc định), asset 3D (#3d), hình và âm thanh (#asset), tài liệu (#doc).
 const render = () => {
   const isDoc = location.hash === "#doc";
   const is3d = location.hash === "#3d";
-  grid.hidden = isDoc || is3d;
+  const isAsset = location.hash === "#asset";
+  grid.hidden = isDoc || is3d || isAsset;
   doc.hidden = !isDoc;
-  assets.hidden = !is3d;
+  assets.hidden = !is3d && !isAsset;
+  assetBtn.setAttribute("aria-pressed", isAsset);
+  if (isAsset) loadAssets();
   docBtn.setAttribute("aria-pressed", isDoc);
   b3dBtn.setAttribute("aria-pressed", is3d);
   if (is3d) load3d();
   grid.replaceChildren(...SHOTS.filter((s) => active === ALL || s.cat === active).map(card));
-  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", !isDoc && !is3d && b.dataset.cat === active));
+  filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", !isDoc && !is3d && !isAsset && b.dataset.cat === active));
   if (isDoc && SHOTS.length) {
     document.getElementById("docPrompt").textContent = guide(SHOTS[0]);
     document.getElementById("docCatalog").innerHTML =
@@ -385,6 +444,7 @@ const render = () => {
 };
 docBtn.onclick = () => { location.hash = "doc"; };
 b3dBtn.onclick = () => { location.hash = "3d"; };
+assetBtn.onclick = () => { location.hash = "asset"; };
 addEventListener("hashchange", render);
 
 let SHOTS = [];

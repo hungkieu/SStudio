@@ -2,6 +2,8 @@
 //   /api/videos               danh sách videos/NNNN-*/: tiêu đề + trường trong SPEC.md, file .md có sẵn, trạng thái
 //   /videos/<NNNN-slug>/<f>.md  nội dung một file .md
 //   /api/3d                   shared/3d/catalog.json (danh mục asset Blender, trang /shots/#3d)
+//   /api/assets               shared/assets/catalog.json (ảnh, nhạc, vật vẽ bằng code dùng chung, trang /shots/#asset)
+//   /assets/<file>            file trong shared/assets/ (ảnh PNG, nhạc), chỉ đọc
 //   /api/subs?url=&langs=     tải phụ đề YouTube bằng yt-dlp (trang /downsub/), trả về nội dung .vtt
 // Chỉ nghe 127.0.0.1. Đọc mỗi lần gọi nên kịch bản mới hiện ngay, không cần bước dựng.
 import { createServer } from "node:http";
@@ -15,8 +17,9 @@ import { fileURLToPath } from "node:url";
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const DOCS = join(ROOT, "docs");
 const VIDEOS = join(ROOT, "videos");
+const ASSETS = join(ROOT, "shared/assets");
 const PORT = Number(process.env.PORT || 8091);
-const TYPES = { ".html": "text/html", ".json": "application/json", ".md": "text/plain", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".css": "text/css", ".js": "text/javascript" };
+const TYPES = { ".html": "text/html", ".json": "application/json", ".md": "text/plain", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".mp3": "audio/mpeg", ".css": "text/css", ".js": "text/javascript" };
 
 // Mac: ~/.local/bin/yt-dlp; Windows/khác: yt-dlp trong PATH hoặc biến YTDLP.
 const YTDLP = process.env.YTDLP || [join(homedir(), ".local/bin/yt-dlp")].find(existsSync) || "yt-dlp";
@@ -84,6 +87,7 @@ createServer(async (req, res) => {
       return send(res, 200, JSON.stringify(await Promise.all(ids.map(video))), "application/json");
     }
     if (path === "/api/3d") return send(res, 200, await readFile(join(ROOT, "shared/3d/catalog.json")), "application/json");
+    if (path === "/api/assets") return send(res, 200, await readFile(join(ASSETS, "catalog.json")), "application/json");
     if (path === "/api/subs") {
       const q = new URL(req.url, "http://x").searchParams;
       return subs(q.get("url") || "", q.get("langs")).then(
@@ -96,7 +100,7 @@ createServer(async (req, res) => {
       return p ? send(res, 200, await readFile(p)) : send(res, 404, "Chỉ đọc được file .md trong videos/");
     }
     if (/^\/[^/.]+$/.test(path)) return res.writeHead(301, { location: path + "/" }).end(); // /shots → /shots/
-    const p = inside(DOCS, path.endsWith("/") ? path + "index.html" : path);
+    const p = path.startsWith("/assets/") ? inside(ASSETS, path.slice(8)) : inside(DOCS, path.endsWith("/") ? path + "index.html" : path);
     if (!p) return send(res, 404, "Không có");
     send(res, 200, await readFile(p), TYPES[extname(p)] || "application/octet-stream");
   } catch {
