@@ -3,6 +3,8 @@
 import { Composition, Folder } from "remotion";
 import { SHOT, shots } from "../shared/shots";
 import { Video0001 } from "../videos/kinh-te-88/0001-gia-tri-so-do/Video";
+import { VideoThanhPhanNguyenTu } from "../videos/10-gio-di-ngu/0001-thanh-phan-nguyen-tu/Video";
+import { VideoNguyenToHoaHoc } from "../videos/10-gio-di-ngu/0002-nguyen-to-hoa-hoc/Video";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -16,6 +18,8 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <Folder name="videos">
         <Video0001 />
+        <VideoThanhPhanNguyenTu />
+        <VideoNguyenToHoaHoc />
       </Folder>
     </>
   );

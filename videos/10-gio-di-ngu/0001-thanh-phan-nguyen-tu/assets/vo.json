@@ -1,0 +1,352 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Hướng dẫn Hoá học lớp mười: thành phần của nguyên tử.",
+  "start": 0.15,
+  "dur": 2.607
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Nếu phóng một nguyên tử lên to bằng sân bóng đá, hạt nhân của nó chỉ cỡ một viên bi đặt giữa sân.",
+  "start": 2.977,
+  "dur": 4.929
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Vậy mà gần như toàn bộ khối lượng của nguyên tử lại nằm trong viên bi ấy.",
+  "start": 8.147,
+  "dur": 3.238
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Nguyên tử gồm hai phần.",
+  "start": 11.562,
+  "dur": 1.147
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Ở giữa là hạt nhân, rất nhỏ và mang điện dương.",
+  "start": 12.926,
+  "dur": 2.7
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Bao quanh là lớp vỏ gồm các e léc trôn mang điện âm, chuyển động rất nhanh.",
+  "start": 15.84,
+  "dur": 3.631
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Năm một nghìn tám trăm chín mươi bảy, Tôm xơn phát hiện e léc trôn qua thí nghiệm tia âm cực.",
+  "start": 19.802,
+  "dur": 4.332
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Năm một nghìn chín trăm mười một, Rơ dơ pho giải thích kết quả bắn chùm hạt an pha vào một lá vàng mỏng và kết luận nguyên tử có một hạt nhân nhỏ ở giữa.",
+  "start": 24.394,
+  "dur": 7.266
+ },
+ {
+  "block": "B03",
+  "i": 6,
+  "text": "Hạt nhân lại gồm pờ rô tôn và nơ tron.",
+  "start": 31.967,
+  "dur": 2.093
+ },
+ {
+  "block": "B03",
+  "i": 7,
+  "text": "Nơ tron được tìm ra muộn nhất, năm một nghìn chín trăm ba mươi hai, bởi Chát uých.",
+  "start": 34.358,
+  "dur": 4.08
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Vậy là có ba loại hạt.",
+  "start": 38.704,
+  "dur": 1.124
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Pờ rô tôn, kí hiệu pê, mang một đơn vị điện tích dương.",
+  "start": 40.118,
+  "dur": 3.055
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Nơ tron, kí hiệu en, không mang điện.",
+  "start": 43.4,
+  "dur": 2.208
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "E léc trôn, kí hiệu e, mang một đơn vị điện tích âm.",
+  "start": 45.907,
+  "dur": 2.886
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Một đơn vị điện tích này bằng một phẩy sáu nhân mười mũ trừ mười chín culông.",
+  "start": 49.017,
+  "dur": 3.398
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Nguyên tử trung hoà về điện, nên số pờ rô tôn trong hạt nhân luôn bằng số e léc trôn ở lớp vỏ.",
+  "start": 52.728,
+  "dur": 4.783
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Bây giờ đến kích thước.",
+  "start": 57.699,
+  "dur": 0.927
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Nếu coi nguyên tử như một quả cầu, đường kính của nó chỉ khoảng mười mũ trừ mười mét.",
+  "start": 58.888,
+  "dur": 4.054
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Nhỏ đến mức người ta dùng đơn vị riêng: nanomét, bằng mười mũ trừ chín mét, và ăng xtơ rông, bằng mười mũ trừ mười mét.",
+  "start": 63.217,
+  "dur": 6.727
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Tức là nguyên tử rộng cỡ một ăng xtơ rông.",
+  "start": 70.271,
+  "dur": 2.12
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Hạt nhân còn nhỏ hơn nhiều, đường kính khoảng mười mũ trừ mười bốn mét, nhỏ hơn nguyên tử chừng mười nghìn lần.",
+  "start": 72.64,
+  "dur": 5.326
+ },
+ {
+  "block": "B05",
+  "i": 6,
+  "text": "Đó là phép so sánh lúc đầu: hạt nhân một xăng ti mét thì nguyên tử rộng khoảng một trăm mét, bằng chiều dài một sân bóng.",
+  "start": 78.198,
+  "dur": 5.992
+ },
+ {
+  "block": "B05",
+  "i": 7,
+  "text": "Phần còn lại gần như trống rỗng.",
+  "start": 84.393,
+  "dur": 1.452
+ },
+ {
+  "block": "B05",
+  "i": 8,
+  "text": "Vì thế trong thí nghiệm của Rơ dơ pho, hầu hết hạt an pha bay thẳng qua lá vàng.",
+  "start": 86.031,
+  "dur": 4.195
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Khối lượng nguyên tử cũng rất nhỏ.",
+  "start": 90.507,
+  "dur": 1.435
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Một pờ rô tôn chỉ nặng khoảng một phẩy sáu bảy nhân mười mũ trừ hai mươi bảy ki lô gam.",
+  "start": 92.123,
+  "dur": 4.153
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Viết bằng ki lô gam thì bất tiện, nên hoá học dùng đơn vị khối lượng nguyên tử, kí hiệu a mu.",
+  "start": 96.601,
+  "dur": 4.91
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Một a mu bằng một phẩy sáu sáu nhân mười mũ trừ hai mươi bảy ki lô gam.",
+  "start": 101.806,
+  "dur": 3.57
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Theo đơn vị này, pờ rô tôn và nơ tron đều nặng xấp xỉ một a mu.",
+  "start": 105.703,
+  "dur": 3.59
+ },
+ {
+  "block": "B06",
+  "i": 6,
+  "text": "Còn e léc trôn chỉ khoảng không phẩy không không không năm năm a mu, nhẹ hơn pờ rô tôn gần một nghìn tám trăm bốn mươi lần.",
+  "start": 109.58,
+  "dur": 5.831
+ },
+ {
+  "block": "B06",
+  "i": 7,
+  "text": "Vì thế khi tính khối lượng nguyên tử, ta thường bỏ qua e léc trôn: khối lượng nguyên tử gần bằng khối lượng hạt nhân.",
+  "start": 115.646,
+  "dur": 5.651
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Hạt nhân chứa pờ rô tôn nên mang điện dương.",
+  "start": 121.54,
+  "dur": 2.055
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Nếu hạt nhân có dét pờ rô tôn, điện tích hạt nhân là dét cộng.",
+  "start": 123.827,
+  "dur": 3.337
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Con số dét gọi là số đơn vị điện tích hạt nhân, và trong nguyên tử, dét bằng số pờ rô tôn, bằng số e léc trôn.",
+  "start": 127.403,
+  "dur": 6.343
+ },
+ {
+  "block": "B07",
+  "i": 4,
+  "text": "Ví dụ nguyên tử natri có mười một pờ rô tôn.",
+  "start": 133.988,
+  "dur": 2.427
+ },
+ {
+  "block": "B07",
+  "i": 5,
+  "text": "Điện tích hạt nhân là mười một cộng, số đơn vị điện tích hạt nhân là mười một, và lớp vỏ có mười một e léc trôn.",
+  "start": 136.636,
+  "dur": 5.64
+ },
+ {
+  "block": "B07",
+  "i": 6,
+  "text": "Đề hỏi điện tích hạt nhân thì nhớ ghi kèm dấu cộng.",
+  "start": 142.504,
+  "dur": 2.272
+ },
+ {
+  "block": "B07",
+  "i": 7,
+  "text": "Hỏi số đơn vị điện tích hạt nhân thì chỉ ghi số.",
+  "start": 145.035,
+  "dur": 2.343
+ },
+ {
+  "block": "B08",
+  "i": 1,
+  "text": "Còn số khối, kí hiệu a, là tổng số pờ rô tôn và số nơ tron trong hạt nhân: a bằng dét cộng en.",
+  "start": 147.572,
+  "dur": 5.771
+ },
+ {
+  "block": "B08",
+  "i": 2,
+  "text": "Natri có số khối hai mươi ba, nên số nơ tron là hai mươi ba trừ mười một, bằng mười hai.",
+  "start": 153.651,
+  "dur": 4.883
+ },
+ {
+  "block": "B08",
+  "i": 3,
+  "text": "Người ta ghi gọn hai số này cạnh kí hiệu nguyên tố: số khối ở trên, dét ở dưới, bên trái chữ en a.",
+  "start": 158.803,
+  "dur": 5.647
+ },
+ {
+  "block": "B08",
+  "i": 4,
+  "text": "Lưu ý, số khối là số đếm hạt nên không có đơn vị.",
+  "start": 164.672,
+  "dur": 2.911
+ },
+ {
+  "block": "B08",
+  "i": 5,
+  "text": "Nó gần bằng khối lượng nguyên tử tính theo a mu, vì mỗi pờ rô tôn và nơ tron nặng xấp xỉ một a mu, nhưng đây là hai đại lượng khác nhau.",
+  "start": 167.811,
+  "dur": 7.246
+ },
+ {
+  "block": "B09",
+  "i": 1,
+  "text": "Tóm lại.",
+  "start": 175.279,
+  "dur": 0.397
+ },
+ {
+  "block": "B09",
+  "i": 2,
+  "text": "Nguyên tử gồm hạt nhân chứa pờ rô tôn và nơ tron, lớp vỏ chứa e léc trôn.",
+  "start": 175.973,
+  "dur": 4.162
+ },
+ {
+  "block": "B09",
+  "i": 3,
+  "text": "Nguyên tử cỡ mười mũ trừ mười mét, hạt nhân nhỏ hơn mười nghìn lần nhưng giữ gần hết khối lượng.",
+  "start": 180.356,
+  "dur": 4.524
+ },
+ {
+  "block": "B09",
+  "i": 4,
+  "text": "Dét bằng số pờ rô tôn, bằng số e léc trôn, và a bằng dét cộng en.",
+  "start": 185.12,
+  "dur": 4.119
+ },
+ {
+  "block": "B09",
+  "i": 5,
+  "text": "Thử ngay một câu: nguyên tử có mười bảy pờ rô tôn và mười tám nơ tron.",
+  "start": 189.553,
+  "dur": 3.835
+ },
+ {
+  "block": "B09",
+  "i": 6,
+  "text": "Số khối bao nhiêu, điện tích hạt nhân là bao nhiêu, và có mấy e léc trôn?",
+  "start": 193.722,
+  "dur": 3.917
+ },
+ {
+  "block": "B09",
+  "i": 7,
+  "text": "Viết đáp án vào phần bình luận, và theo dõi kênh để học tiếp các bài Hoá lớp mười.",
+  "start": 197.954,
+  "dur": 3.895
+ }
+]

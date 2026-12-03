@@ -715,7 +715,9 @@
   "source": "YouTube Audio Library (chủ kênh tải 19/11/2026, chép từ repo studio cũ)",
   "license": "Chưa ghi: kiểm loại trong YouTube Audio Library, nếu CC BY thì ghi công trong mô tả",
   "used": [
-   "0001"
+   "0001",
+   "10-gio-di-ngu/0001-thanh-phan-nguyen-tu",
+   "10-gio-di-ngu/0002-nguyen-to-hoa-hoc"
   ],
   "notes": "Lặp đoạn 12–137 s (bỏ 1 s lặng đầu, đoạn nhỏ dần cuối), chồng 2 s mờ vào/ra; âm lượng 0,11 dưới giọng ≈ thấp hơn 22 dB. Mẫu code: Music trong videos/kinh-te-88/0001-gia-tri-so-do/Video.tsx. File không vào git."
  },

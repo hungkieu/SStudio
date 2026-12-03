@@ -1,0 +1,408 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Hướng dẫn Hoá học lớp mười: nguyên tố hoá học.",
+  "start": 0.147,
+  "dur": 2.368
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Câu đố tập trước có đáp án là nguyên tử cờ lo có số khối ba mươi lăm.",
+  "start": 2.771,
+  "dur": 3.427
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Nhưng mở bảng tuần hoàn ra, nguyên tử khối của cờ lo lại ghi ba mươi lăm phẩy năm.",
+  "start": 6.424,
+  "dur": 4.287
+ },
+ {
+  "block": "B01",
+  "i": 4,
+  "text": "Vậy mà không có nguyên tử cờ lo nào nặng ba mươi lăm phẩy năm, vì không nguyên tử nào chứa được nửa hạt pờ rô tôn hay nửa hạt nơ tron.",
+  "start": 10.96,
+  "dur": 6.608
+ },
+ {
+  "block": "B01",
+  "i": 5,
+  "text": "Thế thì con số lẻ này ở đâu ra?",
+  "start": 17.887,
+  "dur": 1.584
+ },
+ {
+  "block": "B02",
+  "i": 1,
+  "text": "Bắt đầu từ khái niệm nguyên tố.",
+  "start": 19.735,
+  "dur": 1.457
+ },
+ {
+  "block": "B02",
+  "i": 2,
+  "text": "Nguyên tố hoá học là tập hợp những nguyên tử có cùng số đơn vị điện tích hạt nhân, tức là cùng số pờ rô tôn dét.",
+  "start": 21.353,
+  "dur": 5.445
+ },
+ {
+  "block": "B02",
+  "i": 3,
+  "text": "Mọi nguyên tử có mười bảy pờ rô tôn đều là cờ lo, dù trong hạt nhân có bao nhiêu nơ tron.",
+  "start": 27.083,
+  "dur": 4.771
+ },
+ {
+  "block": "B02",
+  "i": 4,
+  "text": "Thêm một pờ rô tôn, nó thành a gon.",
+  "start": 32.159,
+  "dur": 2.161
+ },
+ {
+  "block": "B02",
+  "i": 5,
+  "text": "Bớt một pờ rô tôn, nó thành lưu huỳnh.",
+  "start": 34.609,
+  "dur": 2.187
+ },
+ {
+  "block": "B02",
+  "i": 6,
+  "text": "Vậy số pờ rô tôn quyết định nguyên tử thuộc nguyên tố nào.",
+  "start": 37.131,
+  "dur": 2.586
+ },
+ {
+  "block": "B02",
+  "i": 7,
+  "text": "Đến nay người ta đã biết một trăm mười tám nguyên tố.",
+  "start": 40.008,
+  "dur": 2.323
+ },
+ {
+  "block": "B02",
+  "i": 8,
+  "text": "Mỗi nguyên tố có một kí hiệu hoá học gồm một hoặc hai chữ cái, chữ đầu viết hoa, như hát của hi đờ rô, ô của ô xi, xê lờ của cờ lo.",
+  "start": 42.51,
+  "dur": 8.069
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Để ghi đầy đủ một nguyên tử, người ta dùng kí hiệu nguyên tử.",
+  "start": 50.765,
+  "dur": 3.131
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Ở giữa là kí hiệu nguyên tố ích.",
+  "start": 54.086,
+  "dur": 1.433
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Bên trái, số dưới là dét, số trên là số khối a.",
+  "start": 55.788,
+  "dur": 3.233
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Đọc kí hiệu này theo ba bước.",
+  "start": 59.249,
+  "dur": 1.341
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Một: chữ cho biết nguyên tố.",
+  "start": 60.858,
+  "dur": 1.62
+ },
+ {
+  "block": "B03",
+  "i": 6,
+  "text": "Hai: số dưới cho số pờ rô tôn, cũng là số e léc trôn.",
+  "start": 62.681,
+  "dur": 3.664
+ },
+ {
+  "block": "B03",
+  "i": 7,
+  "text": "Ba: lấy số trên trừ số dưới, ra số nơ tron.",
+  "start": 66.555,
+  "dur": 3.173
+ },
+ {
+  "block": "B03",
+  "i": 8,
+  "text": "Thử với ô xi: số khối mười sáu, dét bằng tám.",
+  "start": 70.036,
+  "dur": 3.171
+ },
+ {
+  "block": "B03",
+  "i": 9,
+  "text": "Vậy có tám pờ rô tôn, tám e léc trôn, và mười sáu trừ tám bằng tám nơ tron.",
+  "start": 73.381,
+  "dur": 4.581
+ },
+ {
+  "block": "B03",
+  "i": 10,
+  "text": "Chỉ một kí hiệu nhỏ mà cho đủ cả ba loại hạt.",
+  "start": 78.274,
+  "dur": 2.22
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Giờ đến phần chính: đồng vị.",
+  "start": 80.759,
+  "dur": 1.542
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Hi đờ rô có ba loại nguyên tử.",
+  "start": 82.584,
+  "dur": 1.581
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Cả ba đều có một pờ rô tôn và một e léc trôn.",
+  "start": 84.369,
+  "dur": 2.462
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "Loại thứ nhất không có nơ tron, số khối một.",
+  "start": 87.065,
+  "dur": 2.457
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Loại thứ hai có một nơ tron, số khối hai, gọi là đơ tê ri.",
+  "start": 89.771,
+  "dur": 3.43
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Loại thứ ba có hai nơ tron, số khối ba, gọi là tri ti.",
+  "start": 93.479,
+  "dur": 3.334
+ },
+ {
+  "block": "B04",
+  "i": 7,
+  "text": "Những nguyên tử như vậy gọi là đồng vị: cùng số pờ rô tôn, khác số nơ tron, nên khác số khối.",
+  "start": 97.08,
+  "dur": 5.195
+ },
+ {
+  "block": "B04",
+  "i": 8,
+  "text": "Chữ đồng vị nghĩa là cùng vị trí: chúng chung một ô trong bảng tuần hoàn.",
+  "start": 102.528,
+  "dur": 3.445
+ },
+ {
+  "block": "B04",
+  "i": 9,
+  "text": "Vì có cùng số e léc trôn, các đồng vị của một nguyên tố có tính chất hoá học gần như giống nhau.",
+  "start": 106.296,
+  "dur": 4.564
+ },
+ {
+  "block": "B04",
+  "i": 10,
+  "text": "Phần lớn nguyên tố có nhiều đồng vị.",
+  "start": 111.16,
+  "dur": 1.588
+ },
+ {
+  "block": "B04",
+  "i": 11,
+  "text": "Các bon chẳng hạn có các bon mười hai, các bon mười ba, và một lượng rất nhỏ các bon mười bốn, loại phóng xạ dùng để xác định tuổi cổ vật.",
+  "start": 112.969,
+  "dur": 6.766
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Vậy đọc tên một đồng vị thế nào?",
+  "start": 119.994,
+  "dur": 1.457
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Rất gọn: tên nguyên tố cộng số khối.",
+  "start": 121.732,
+  "dur": 2.07
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Kí hiệu này đọc là cờ lo ba mươi lăm, còn có thể viết xê lờ gạch ba mươi lăm, hoặc chỉ ghi số khối bên trái.",
+  "start": 124.05,
+  "dur": 5.791
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Số dét thường được bỏ, vì chữ xê lờ đã cho biết dét bằng mười bảy.",
+  "start": 130.151,
+  "dur": 3.399
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Đi ngược lại cũng được.",
+  "start": 133.825,
+  "dur": 0.937
+ },
+ {
+  "block": "B05",
+  "i": 6,
+  "text": "Nghe các bon mười bốn: tra bảng, các bon có dét bằng sáu, nên có sáu pờ rô tôn, sáu e léc trôn; số khối mười bốn, nên có mười bốn trừ sáu bằng tám nơ tron.",
+  "start": 134.996,
+  "dur": 9.525
+ },
+ {
+  "block": "B05",
+  "i": 7,
+  "text": "Các bon mười hai thì chỉ có sáu nơ tron.",
+  "start": 144.82,
+  "dur": 1.983
+ },
+ {
+  "block": "B05",
+  "i": 8,
+  "text": "Hai đồng vị hơn kém nhau đúng hai nơ tron.",
+  "start": 147.129,
+  "dur": 2.008
+ },
+ {
+  "block": "B05",
+  "i": 9,
+  "text": "Một bẫy hay gặp: các bon mười bốn và ni tơ mười bốn cùng số khối, nhưng không phải đồng vị, vì khác số pờ rô tôn.",
+  "start": 149.447,
+  "dur": 6.264
+ },
+ {
+  "block": "B05",
+  "i": 10,
+  "text": "Đồng vị phải cùng nguyên tố.",
+  "start": 155.933,
+  "dur": 1.282
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Cuối cùng là nguyên tử khối: khối lượng tương đối của một nguyên tử, cho biết nó nặng gấp bao nhiêu lần một a mu.",
+  "start": 157.395,
+  "dur": 5.569
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Vì pờ rô tôn và nơ tron đều nặng xấp xỉ một a mu, còn e léc trôn nhẹ không đáng kể, nên nguyên tử khối gần bằng số khối.",
+  "start": 163.252,
+  "dur": 6.62
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Clo ba mươi lăm có nguyên tử khối khoảng ba mươi lăm, cờ lo ba mươi bảy khoảng ba mươi bảy.",
+  "start": 170.14,
+  "dur": 4.681
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Clo trong tự nhiên là hỗn hợp hai đồng vị này: cứ một trăm nguyên tử thì khoảng bảy mươi lăm nguyên tử cờ lo ba mươi lăm và hai mươi lăm nguyên tử cờ lo ba mươi bảy.",
+  "start": 175.104,
+  "dur": 8.001
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Lấy trung bình theo tỉ lệ: ba mươi lăm nhân bảy mươi lăm, cộng ba mươi bảy nhân hai mươi lăm, chia cho một trăm, được ba mươi lăm phẩy năm.",
+  "start": 183.383,
+  "dur": 7.266
+ },
+ {
+  "block": "B06",
+  "i": 6,
+  "text": "Đó là nguyên tử khối trung bình, con số ghi trong bảng tuần hoàn.",
+  "start": 190.885,
+  "dur": 3.136
+ },
+ {
+  "block": "B06",
+  "i": 7,
+  "text": "Không nguyên tử cờ lo nào nặng ba mươi lăm phẩy năm, đó là trung bình của cả đám đông.",
+  "start": 194.393,
+  "dur": 4.175
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Tóm lại.",
+  "start": 198.805,
+  "dur": 0.397
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Nguyên tố là tập hợp nguyên tử cùng số pờ rô tôn.",
+  "start": 199.507,
+  "dur": 2.486
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Kí hiệu nguyên tử ghi số khối ở trên, dét ở dưới.",
+  "start": 202.217,
+  "dur": 2.773
+ },
+ {
+  "block": "B07",
+  "i": 4,
+  "text": "Đồng vị cùng số pờ rô tôn, khác số nơ tron, và đọc bằng tên nguyên tố cộng số khối.",
+  "start": 205.25,
+  "dur": 4.593
+ },
+ {
+  "block": "B07",
+  "i": 5,
+  "text": "Nguyên tử khối trung bình là trung bình theo tỉ lệ các đồng vị.",
+  "start": 210.096,
+  "dur": 2.722
+ },
+ {
+  "block": "B07",
+  "i": 6,
+  "text": "Thử ngay một câu: ô xi mười tám có bao nhiêu pờ rô tôn, bao nhiêu nơ tron, bao nhiêu e léc trôn?",
+  "start": 213.05,
+  "dur": 5.724
+ },
+ {
+  "block": "B07",
+  "i": 7,
+  "text": "Viết đáp án vào phần bình luận, và theo dõi kênh để học tiếp các bài Hoá lớp mười.",
+  "start": 219.074,
+  "dur": 3.895
+ }
+]
