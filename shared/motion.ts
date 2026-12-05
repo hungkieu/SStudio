@@ -5,6 +5,7 @@
 // Motion nâng cao:
 //   Camera chỉ bay TRONG MỘT CẢNH, giữa các thành phần của cảnh đó (chuỗi nguyên nhân, các bước, các mốc): đặt thẻ trên một mặt phẳng,
 //   camera dừng ở từng thẻ, không thay thẻ tại chỗ. Không bay camera giữa các cảnh.
+//   Không cho cả khung trôi liên tục (dải ngang cuộn suốt video, đã thử 12/2026): người xem chóng mặt. Hình phải có lúc đứng yên.
 //   Vật lao nhanh (> ~30px/khung: thẻ văng, số đập): bọc motion blur, chỉ bật lúc đang chạy. Không bọc cả video: render chậm gấp `samples` lần.
 //   Đường giá, mũi tên, nét nối: vẽ dần, nhãn số chạy theo đầu nét.
 //   Không bọc Audio/Sfx trong blur/camera: tiếng bị nhân lên theo số samples.

@@ -5,6 +5,7 @@ import { SHOT, shots } from "../shared/shots";
 import { Video0001 } from "../videos/kinh-te-88/0001-gia-tri-so-do/Video";
 import { VideoThanhPhanNguyenTu } from "../videos/10-gio-di-ngu/0001-thanh-phan-nguyen-tu/Video";
 import { VideoNguyenToHoaHoc } from "../videos/10-gio-di-ngu/0002-nguyen-to-hoa-hoc/Video";
+import { VideoVingroupViecLam } from "../videos/kinh-te-88/0005-vingroup-tao-viec-lam/Video";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -16,10 +17,22 @@ export const RemotionRoot: React.FC = () => {
           <Composition key={s.id} id={s.id} component={s.component} defaultProps={{ _props: s.props }} {...SHOT} />
         ))}
       </Folder>
-      <Folder name="videos">
-        <Video0001 />
-        <VideoThanhPhanNguyenTu />
-        <VideoNguyenToHoaHoc />
+      {/* Mỗi kênh một thư mục, mỗi video một thư mục con đặt đúng tên thư mục video (NNNN-slug). */}
+      <Folder name="kinh-te-88">
+        <Folder name="0001-gia-tri-so-do">
+          <Video0001 />
+        </Folder>
+        <Folder name="0005-vingroup-tao-viec-lam">
+          <VideoVingroupViecLam />
+        </Folder>
+      </Folder>
+      <Folder name="10-gio-di-ngu">
+        <Folder name="0001-thanh-phan-nguyen-tu">
+          <VideoThanhPhanNguyenTu />
+        </Folder>
+        <Folder name="0002-nguyen-to-hoa-hoc">
+          <VideoNguyenToHoaHoc />
+        </Folder>
       </Folder>
     </>
   );

@@ -99,7 +99,7 @@ Trang đọc dòng `# ` (tiêu đề) và mọi dòng `- Tên: giá trị`. Th�
 
 Trang có nút "Copy lệnh dựng hình". Lệnh đó trỏ về mục này: làm tiếp từ bước 2 của mục "Quy trình làm một video".
 
-- `Video.tsx` trong thư mục video. Đăng ký composition trong `src/Root.tsx`, trong `<Folder name="videos">`, id `<slug>-<tiktok|shorts|youtube|facebook>` (khớp tên file xuất trong `AGENTS.md`).
+- `Video.tsx` trong thư mục video. Đăng ký composition trong `src/Root.tsx`, trong thư mục kênh rồi thư mục video (`<Folder name="<kênh>"><Folder name="NNNN-<slug>">`), id `<slug>-<tiktok|shorts|youtube|facebook>` (khớp tên file xuất trong `AGENTS.md`).
 - Dùng lại trước: shot ở `shared/shots/`, easing ở `shared/motion.ts`.
 - File riêng của video vào `assets/`, nguồn và giấy phép ghi `assets/SOURCES.md`.
 - Thông số, bố cục 9:16, kiểm trước khi báo xong: theo `AGENTS.md`.

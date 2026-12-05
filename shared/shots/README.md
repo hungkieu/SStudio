@@ -53,6 +53,10 @@ const CanhTienDo = () => {
 
 Thay dữ liệu qua prop `data` theo danh mục. Khi thay ảnh, dùng URL từ `import` và chỉnh `photoPosition` theo CSS nếu cần đổi điểm lấy khung. Với `MapPin`, truyền ảnh bản đồ vuông cùng vị trí ghim theo tỷ lệ `0–1` tính từ góc trái trên.
 
+### Nhóm Neon (nền trắng)
+
+Bộ phong cách nền trắng, một màu nhấn hồng đỏ neon, thẻ vuông + icon hai màu + nét đứt + chip nhấn. Luật, bảng màu và phân tích phong cách ở `neon/STYLE.md`; token và thành phần (`NeonStage`, `NeonCard`, `NeonIcon`, `Chip`, `Callout`, `DashPath`, camera `useCamera` + `Camera`) ở `neon/neon.tsx`. Shot mới cùng phong cách dựng từ các thành phần này, không tự đặt màu. Shot nhóm này tự thu vào vùng an toàn khi đặt thẳng trong video 9:16 hoặc 16:9 như nhóm Collage 2D.
+
 ## Tạo shot mới
 
 1. **Kiểm `catalog.json` trước.** Có shot gần giống thì thêm prop cho shot đó, đừng tạo shot mới.

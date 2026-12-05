@@ -22,11 +22,18 @@ import { PaperSieve } from "./intro/PaperSieve";
 import { PullPin } from "./intro/PullPin";
 import { TimelineFold } from "./intro/TimelineFold";
 import { MapHatch, MapHatchChina } from "./map/MapHatch";
+import { NeonCamFocus } from "./neon/NeonCamFocus";
+import { NeonCamTrack } from "./neon/NeonCamTrack";
+import { NeonCamZoom } from "./neon/NeonCamZoom";
+import { NeonHeadlines } from "./neon/NeonHeadlines";
+import { NeonHub } from "./neon/NeonHub";
+import { NeonSpread } from "./neon/NeonSpread";
 
 export { BarChart, CabinetReveal, CandleChart, DonutChart, LineChart, MapHatch, MapHatchChina };
 export { CityPopUp, CityTrain, ClueAssembly, MapPin, NewspaperTear, PaperScale, TimelineFold };
 export { CityFold, CityLights, CityRain };
 export { FinePrint, HouseShadow, PaperBreakdown, PaperSieve, PullPin };
+export { NeonCamFocus, NeonCamTrack, NeonCamZoom, NeonHeadlines, NeonHub, NeonSpread };
 export type { Candle } from "./chart/CandleChart";
 export type { MapHatchData } from "./map/MapHatch";
 
@@ -54,6 +61,12 @@ export const components: Record<string, React.ComponentType> = {
   "intro-city-rain": CityRain,
   "intro-city-lights": CityLights,
   "intro-city-fold": CityFold,
+  "neon-spread": NeonSpread,
+  "neon-hub": NeonHub,
+  "neon-headlines": NeonHeadlines,
+  "neon-cam-track": NeonCamTrack,
+  "neon-cam-focus": NeonCamFocus,
+  "neon-cam-zoom": NeonCamZoom,
 };
 
 export const shots = catalog.map((s) => {

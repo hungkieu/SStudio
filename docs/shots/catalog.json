@@ -218,5 +218,65 @@
     "use": "Kết chuỗi thành phố trong phong thư. Ba lớp nhà giữ thẳng và trượt xuống sau mép thư, rồi nắp khép và tem đỏ rơi xuống góc.",
     "props": "Không cần prop. Hình cắt giấy tự tạo, không chữ và không âm thanh.",
     "end": "Giữ phong thư đã khép trên nền kem với con tem đỏ gạch."
+  },
+  {
+    "id": "neon-spread",
+    "cat": "Neon",
+    "name": "Hai đường tách đôi",
+    "one": "Hai đường chạy cùng rồi tách, vùng chênh sáng neon.",
+    "component": "NeonSpread",
+    "use": "Hai chỉ số từng đi cùng nhau rồi lệch (vàng vs cung tiền, giá vs lương). Phong cách Neon trắng (neon/STYLE.md).",
+    "props": "data: {title, labelA (đường mực), labelB (đường neon), a: number[], b: number[] (cùng độ dài, cùng thang), split? (chỉ số điểm tách, mặc định 72%), note? (chữ callout, mặc định 'Chênh x%'), source, seed}. Bỏ trống a/b = dữ liệu giả.",
+    "end": "Ngoặc đo độ chênh ở điểm cuối + callout note, đường neon sáng"
+  },
+  {
+    "id": "neon-hub",
+    "cat": "Neon",
+    "name": "Trung tâm và vệ tinh",
+    "one": "Thẻ tâm, nét đứt tới thẻ quanh, chấm chạy về tâm.",
+    "component": "NeonHub",
+    "use": "Một khái niệm nối nhiều bên (thanh khoản ↔ nhà đầu tư, ngân hàng ↔ khách hàng). Phong cách Neon trắng.",
+    "props": "data: {title, center: {icon, label?} (mặc định flow/'Thanh khoản'), nodes: {icon, label?}[] 1–8 (mặc định 5 person)}. icon: person people bank globe alert dollar flow shield news chart house cross check.",
+    "end": "Thẻ tâm viền + glow neon, các nét nối giữ yên"
+  },
+  {
+    "id": "neon-headlines",
+    "cat": "Neon",
+    "name": "Tiêu đề báo dồn về một ý",
+    "one": "Chip quét từ khoá tin, nét đứt dồn về tổng kết.",
+    "component": "NeonHeadlines",
+    "use": "Nhiều sự kiện riêng lẻ cùng chỉ một kết luận (các cuộc khủng hoảng, các vụ việc). Tên nguồn chỉ là chữ, không logo. Phong cách Neon trắng.",
+    "props": "data: {title, headlines: [{source, before?, key, after?}×3] (key = từ khoá được chip quét), points: [{icon, label}×3]}.",
+    "end": "Thẻ tổng kết 3 ý bật glow neon, 3 từ khoá đã nhấn"
+  },
+  {
+    "id": "neon-cam-track",
+    "cat": "Neon",
+    "name": "Camera lia qua chuỗi thẻ",
+    "one": "Camera bám nét nối, dừng từng thẻ, lùi ra.",
+    "component": "NeonCamTrack",
+    "use": "Chuỗi nguyên nhân, các bước, các mốc (3–4 thẻ): lời đọc tới bước nào camera dừng ở bước đó. Camera lia trong cảnh, phong cách Neon trắng.",
+    "props": "data: {title, steps: {icon, label}[] 3–4 (đi theo chữ U: trái trên → phải trên → phải dưới → trái dưới)}. icon như neon-hub.",
+    "end": "Camera lùi ra thấy cả chuỗi, thẻ cuối viền + glow neon"
+  },
+  {
+    "id": "neon-cam-focus",
+    "cat": "Neon",
+    "name": "Camera đẩy chiều sâu",
+    "one": "Lớp sau nhoè lùi, lớp thẻ trước vào nét.",
+    "component": "NeonCamFocus",
+    "use": "Từ bức tranh chung (bảng số liệu) chuyển sang một quan hệ cụ thể mà không cắt cảnh: hai nguồn tác động lên một đích, đích phản ứng (X / ✓). Phong cách Neon trắng.",
+    "props": "data: {title, backdrop (tên biểu đồ lớp sau), sources: [{icon,label}×2], target: {icon,label}, badge: 'cross'|'check' (mặc định cross), seed}.",
+    "end": "Lớp sau nhoè nhạt, thẻ đích glow, huy hiệu X/✓ trên mép thẻ"
+  },
+  {
+    "id": "neon-cam-zoom",
+    "cat": "Neon",
+    "name": "Camera phóng vào đoạn biểu đồ",
+    "one": "Khoanh một đoạn đường giá, camera lao vào.",
+    "component": "NeonCamZoom",
+    "use": "Chuỗi dài nhiều năm nhưng ý chính nằm ở một đoạn (đợt giảm gần nhất, cú tăng vọt). Phong cách Neon trắng.",
+    "props": "data: {title, values: number[] (bỏ trống = dữ liệu giả), window?: [đầu, cuối] chỉ số đoạn phóng (mặc định 22% cuối), note? (mặc định 'Giảm/Tăng x%' của đoạn), source, seed}.",
+    "end": "Đoạn phóng to sáng neon, callout tại điểm thấp nhất của đoạn"
   }
 ]
