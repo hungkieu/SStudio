@@ -1,8 +1,17 @@
 // Phần dùng chung của bộ phong cách Neon trắng: token màu, sân khấu, thẻ, icon, chip, callout, nét đứt vẽ dần.
 // Luật phong cách: shared/shots/neon/STYLE.md
 import type { CSSProperties, ReactNode } from "react";
-import { interpolateColors, useCurrentFrame, useVideoConfig } from "remotion";
+import { cancelRender, continueRender, delayRender, interpolateColors, useCurrentFrame, useVideoConfig } from "remotion";
+import "@fontsource-variable/inter";
 import { ease, useTween } from "../../motion";
+
+// Inter đóng gói theo repo (OFL-1.1) để Mac và Windows ra chữ như nhau; máy Windows không có Inter/SF Pro
+// nên trước đây dấu tiếng Việt bị lấy từ font khác. Chuỗi mẫu phủ đủ 3 subset: latin, latin-ext, vietnamese.
+const fontWait = delayRender("Nạp font Inter");
+document.fonts
+  .load('700 40px "Inter Variable"', "Aa1 Đđ ườệẫ")
+  .then(() => continueRender(fontWait))
+  .catch((e) => cancelRender(e));
 
 export const neon = {
   bg: "#FFFFFF",
@@ -17,7 +26,7 @@ export const neon = {
   cool: "#0A9CFF",
   money: "#12B76A",
   gold: "#F5B301",
-  font: "Inter, 'SF Pro Display', system-ui, sans-serif",
+  font: "'Inter Variable', sans-serif",
 };
 
 const rgb = (hex: string) =>
