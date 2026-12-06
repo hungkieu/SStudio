@@ -717,9 +717,38 @@
   "used": [
    "0001",
    "10-gio-di-ngu/0001-thanh-phan-nguyen-tu",
-   "10-gio-di-ngu/0002-nguyen-to-hoa-hoc"
+   "10-gio-di-ngu/0002-nguyen-to-hoa-hoc",
+   "0006"
   ],
   "notes": "Lặp đoạn 12–137 s (bỏ 1 s lặng đầu, đoạn nhỏ dần cuối), chồng 2 s mờ vào/ra; âm lượng 0,11 dưới giọng ≈ thấp hơn 22 dB. Mẫu code: Music trong videos/kinh-te-88/0001-gia-tri-so-do/Video.tsx. File không vào git."
+ },
+ {
+  "id": "sfx-whoosh",
+  "kind": "audio",
+  "cat": "Tiếng động",
+  "name": "Tiếng vút (whoosh)",
+  "one": "Vút ngắn khi sang chương, chuyển cảnh lớn",
+  "file": "shared/assets/audio/sfx-whoosh.wav",
+  "source": "Tự sinh bằng toán ở repo studio cũ (`scripts/sfx.mjs`: nhiễu lọc, sin tắt dần), chép 5/12/2026",
+  "license": "Tự tạo, không bản quyền",
+  "used": [
+   "0006"
+  ],
+  "notes": "Âm lượng 0,35–0,5 dưới giọng. File không vào git."
+ },
+ {
+  "id": "sfx-impact",
+  "kind": "audio",
+  "cat": "Tiếng động",
+  "name": "Tiếng đập nhỏ (impact)",
+  "one": "Đập trầm ngắn khi con số chính hiện",
+  "file": "shared/assets/audio/sfx-impact.wav",
+  "source": "Tự sinh bằng toán ở repo studio cũ (`scripts/sfx.mjs`: nhiễu lọc, sin tắt dần), chép 5/12/2026",
+  "license": "Tự tạo, không bản quyền",
+  "used": [
+   "0006"
+  ],
+  "notes": "Âm lượng 0,35–0,5 dưới giọng. File không vào git."
  },
  {
   "id": "paper-person",
@@ -735,6 +764,21 @@
    "0001"
   ],
   "notes": "<PaperPerson color pose hat flip seed blend height />. seed lệch pha idle; blend 0..1 trộn từ idle sang tư thế đích (dùng useTween để giơ tay mượt). Đi ngang: Walk trong scenes.tsx của 0001."
+ },
+ {
+  "id": "chart-truc-camera",
+  "kind": "code",
+  "cat": "Vẽ bằng code",
+  "name": "Chart nến có trục và camera",
+  "one": "Nến OHLC, trục giá phải, trục ngày dưới, camera là khung nhìn trên dữ liệu, nến mọc dần; bảng màu nền trắng",
+  "file": "shared/chart.tsx",
+  "size": "SVG, kích thước tuỳ chỉnh",
+  "source": "Mang từ studio cũ (chartkit ViewChart, video 0031), thêm bảng màu 5/12/2026",
+  "license": "Tự tạo",
+  "used": [
+   "0006"
+  ],
+  "notes": "<ViewChart data view n times colors under draw />; viewAt(t, [[giây, View]]) cho camera. Lớp vẽ đè (vòng khoanh, vạch, dải, đường vẽ dần) ở scenes.tsx của 0006. Nhạc nền dùng chung: shared/music.tsx."
  },
  {
   "id": "ban-do-viet-nam",

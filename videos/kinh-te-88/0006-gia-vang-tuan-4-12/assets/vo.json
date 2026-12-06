@@ -1,0 +1,485 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Tuần này, vàng thế giới tăng gần bốn phần trăm.",
+  "start": 0,
+  "dur": 3.037
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Giá thấp nhất khoảng ba ngàn năm trăm bảy mươi đô một ao xơ vào sáng thứ Tư, và đóng cửa thứ Sáu ở mức cao nhất tuần, gần ba ngàn bảy trăm chín mươi lăm đô.",
+  "start": 3.487,
+  "dur": 10.316
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Trong nước, vàng miếng Ét Gi Xi chưa theo kịp.",
+  "start": 14.253,
+  "dur": 2.727
+ },
+ {
+  "block": "B01",
+  "i": 4,
+  "text": "Chiều thứ Sáu, Ét Gi Xi bán ra một trăm ba mươi lăm triệu năm trăm ngàn đồng một lượng, gần bằng tuần trước.",
+  "start": 17.43,
+  "dur": 7.111
+ },
+ {
+  "block": "B01",
+  "i": 5,
+  "text": "Tuần trước mình nói sẽ chờ hai tín hiệu.",
+  "start": 24.991,
+  "dur": 2.674
+ },
+ {
+  "block": "B01",
+  "i": 6,
+  "text": "Một là đáy sau cao hơn đáy trước.",
+  "start": 28.115,
+  "dur": 2.055
+ },
+ {
+  "block": "B01",
+  "i": 7,
+  "text": "Hai là giá vượt đỉnh nhịp hồi ba ngàn sáu trăm chín mươi.",
+  "start": 30.621,
+  "dur": 3.602
+ },
+ {
+  "block": "B01",
+  "i": 8,
+  "text": "Tuần này, cả hai đều đã xuất hiện.",
+  "start": 34.673,
+  "dur": 2.322
+ },
+ {
+  "block": "B01",
+  "i": 9,
+  "text": "Vậy vàng đã quay đầu tăng chưa?",
+  "start": 37.445,
+  "dur": 1.885
+ },
+ {
+  "block": "B02",
+  "i": 1,
+  "text": "Đầu tuần, vàng giảm nhẹ.",
+  "start": 0,
+  "dur": 1.696
+ },
+ {
+  "block": "B02",
+  "i": 2,
+  "text": "Đô la vừa tăng hai phẩy bốn phần trăm trong tháng mười một.",
+  "start": 2.146,
+  "dur": 3.385
+ },
+ {
+  "block": "B02",
+  "i": 3,
+  "text": "Chỉ số sản xuất của Mỹ lại ra tốt hơn dự báo, phần việc làm cao nhất bốn năm.",
+  "start": 5.981,
+  "dur": 5.277
+ },
+ {
+  "block": "B02",
+  "i": 4,
+  "text": "Kinh tế còn khỏe thì Phét càng có lý do tăng lãi suất, nên giá lùi về quanh ba ngàn năm trăm bảy mươi.",
+  "start": 11.708,
+  "dur": 6.311
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Cú bật đầu tiên đến hôm thứ Năm.",
+  "start": 0,
+  "dur": 2.055
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Thị trường tiền mã hóa bị bán mạnh, sau khi các hãng công nghệ lớn của Mỹ kêu gọi nâng cấp mã hóa để chống máy tính lượng tử.",
+  "start": 2.505,
+  "dur": 8.519
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Bít Coi xuống thấp nhất hai năm.",
+  "start": 11.475,
+  "dur": 1.874
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Một phần tiền tìm về vàng.",
+  "start": 13.799,
+  "dur": 1.746
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Giá tăng gần ba phần trăm, lên quanh ba ngàn bảy trăm tám mươi, cao nhất kể từ ngày mười tám tháng mười một.",
+  "start": 15.995,
+  "dur": 6.941
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Sáng thứ Sáu giờ Việt Nam, vàng lại rơi hơn hai phần trăm, về ba ngàn sáu trăm ba mươi.",
+  "start": 0,
+  "dur": 5.511
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Tin Ô-pần Ai trượt mục tiêu doanh thu kéo cổ phiếu công nghệ xuống, nhiều người bán cả vàng để bù lỗ.",
+  "start": 5.961,
+  "dur": 6.727
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Rồi tám giờ ba mươi tối, Mỹ công bố việc làm tháng mười một.",
+  "start": 13.139,
+  "dur": 4.029
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "Kinh tế Mỹ mất sáu ngàn việc làm, trong khi dự báo là tăng chín mươi ngàn.",
+  "start": 17.617,
+  "dur": 4.647
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Số của tháng mười cũng bị sửa giảm.",
+  "start": 22.715,
+  "dur": 2.319
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Vàng bật hơn một trăm sáu mươi đô từ đáy trong ngày, và đóng cửa sát đỉnh.",
+  "start": 25.483,
+  "dur": 4.967
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Vì sao tin xấu của Mỹ lại tốt cho vàng?",
+  "start": 0,
+  "dur": 2.45
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Năm nay, Phét đang tăng lãi suất vì lạm phát còn cao.",
+  "start": 2.9,
+  "dur": 3.207
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Trước báo cáo, thị trường đặt cược Phét tăng thêm ba lần trong năm sau.",
+  "start": 6.557,
+  "dur": 4.423
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Sau báo cáo, còn hai lần.",
+  "start": 11.431,
+  "dur": 1.437
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Lãi suất kỳ vọng thấp hơn, thì giữ vàng, thứ không trả lãi, bớt thiệt hơn.",
+  "start": 13.317,
+  "dur": 4.85
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Nhưng gió ngược vẫn còn.",
+  "start": 0,
+  "dur": 1.33
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Phét gần như chắc chắn tăng thêm không phẩy hai lăm điểm phần trăm vào tuần sau.",
+  "start": 1.78,
+  "dur": 4.989
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Lợi suất trái phiếu Mỹ mười năm đang gần năm phần trăm.",
+  "start": 7.219,
+  "dur": 3.346
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Đô la sắp có chuỗi tuần tăng dài nhất trong gần hai năm.",
+  "start": 11.015,
+  "dur": 3.431
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Vì vậy, mình coi đây vẫn là nhịp hồi, chưa phải xu hướng tăng.",
+  "start": 14.896,
+  "dur": 4.018
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Giờ mình xem biểu đồ.",
+  "start": 0,
+  "dur": 1.394
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Ở khung bốn giờ, các đáy đang cao dần: ba ngàn bốn trăm hai mươi bảy, rồi ba ngàn năm trăm bảy mươi, rồi ba ngàn sáu trăm ba mươi.",
+  "start": 1.844,
+  "dur": 8.274
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Các đỉnh cũng cao dần: ba ngàn sáu trăm chín mươi, ba ngàn bảy trăm tám mươi, rồi ba ngàn bảy trăm chín mươi bảy.",
+  "start": 10.568,
+  "dur": 7.143
+ },
+ {
+  "block": "B07",
+  "i": 4,
+  "text": "Giá nằm trên đường trung bình hai mươi phiên.",
+  "start": 18.161,
+  "dur": 2.674
+ },
+ {
+  "block": "B07",
+  "i": 5,
+  "text": "Ngắn hạn, đây là cấu trúc tăng.",
+  "start": 21.285,
+  "dur": 2.023
+ },
+ {
+  "block": "B08",
+  "i": 1,
+  "text": "Sang khung ngày, thứ Sáu là lần đầu giá đóng cửa trên đường trung bình hai mươi ngày, kể từ ngày mười tháng mười một.",
+  "start": 0,
+  "dur": 7.57
+ },
+ {
+  "block": "B08",
+  "i": 2,
+  "text": "Cây nến này có râu dưới hơn một trăm sáu mươi đô.",
+  "start": 8.02,
+  "dur": 3.133
+ },
+ {
+  "block": "B08",
+  "i": 3,
+  "text": "Giá bị bán xuống ba ngàn sáu trăm ba mươi, nhưng người mua gom hết.",
+  "start": 11.603,
+  "dur": 4.093
+ },
+ {
+  "block": "B08",
+  "i": 4,
+  "text": "Với mình, đây là tín hiệu tốt.",
+  "start": 16.145,
+  "dur": 1.991
+ },
+ {
+  "block": "B09",
+  "i": 1,
+  "text": "Nhưng lùi ra xa hơn, từ cuối tháng tám, các đỉnh vẫn thấp dần: khoảng bốn ngàn sáu trăm chín mươi, bốn ngàn năm trăm, bốn ngàn bốn trăm, rồi bốn ngàn một trăm năm mươi.",
+  "start": 0,
+  "dur": 10.849
+ },
+ {
+  "block": "B09",
+  "i": 2,
+  "text": "Nhịp hồi từ ba ngàn bốn trăm hai mươi bảy mới lấy lại đúng một nửa đoạn giảm từ bốn ngàn một trăm năm mươi.",
+  "start": 11.299,
+  "dur": 7.026
+ },
+ {
+  "block": "B09",
+  "i": 3,
+  "text": "Phía trên là vùng ba ngàn tám trăm bảy mươi đến ba ngàn tám trăm tám mươi.",
+  "start": 18.775,
+  "dur": 4.477
+ },
+ {
+  "block": "B09",
+  "i": 4,
+  "text": "Đây là mức thoái lui sáu mươi mốt phẩy tám phần trăm.",
+  "start": 23.702,
+  "dur": 3.431
+ },
+ {
+  "block": "B09",
+  "i": 5,
+  "text": "Đây cũng là mép dưới vùng giao dịch dày mà mình chỉ ra tuần trước, và là nơi giá gãy hôm mười tám tháng mười một.",
+  "start": 27.583,
+  "dur": 7.399
+ },
+ {
+  "block": "B10",
+  "i": 1,
+  "text": "Bên dưới, mình theo dõi ba mức.",
+  "start": 0,
+  "dur": 1.938
+ },
+ {
+  "block": "B10",
+  "i": 2,
+  "text": "Ba ngàn bảy trăm năm mươi, nơi có đường trung bình hai mươi ngày.",
+  "start": 2.388,
+  "dur": 4.018
+ },
+ {
+  "block": "B10",
+  "i": 3,
+  "text": "Ba ngàn sáu trăm chín mươi đến ba ngàn bảy trăm, đỉnh cũ giờ thành hỗ trợ.",
+  "start": 6.856,
+  "dur": 4.818
+ },
+ {
+  "block": "B10",
+  "i": 4,
+  "text": "Và ba ngàn sáu trăm ba mươi, đáy thứ Sáu.",
+  "start": 12.124,
+  "dur": 2.567
+ },
+ {
+  "block": "B10",
+  "i": 5,
+  "text": "Thủng ba ngàn sáu trăm ba mươi, thì chuỗi đáy cao dần bị phá.",
+  "start": 15.141,
+  "dur": 3.879
+ },
+ {
+  "block": "B11",
+  "i": 1,
+  "text": "Tuần sau có hai tin lớn, đều rơi vào thứ Năm giờ Việt Nam.",
+  "start": 0,
+  "dur": 3.623
+ },
+ {
+  "block": "B11",
+  "i": 2,
+  "text": "Hai giờ sáng, Phét công bố lãi suất.",
+  "start": 4.073,
+  "dur": 2.226
+ },
+ {
+  "block": "B11",
+  "i": 3,
+  "text": "Mức tăng không phẩy hai lăm đã nằm trong giá.",
+  "start": 6.749,
+  "dur": 2.61
+ },
+ {
+  "block": "B11",
+  "i": 4,
+  "text": "Điều cần nghe là Phét dự tính tăng bao nhiêu lần trong năm sau.",
+  "start": 9.809,
+  "dur": 3.687
+ },
+ {
+  "block": "B11",
+  "i": 5,
+  "text": "Tám giờ ba mươi tối, Mỹ công bố lạm phát tiêu dùng tháng mười một, dự báo gần như đi ngang so với tháng trước.",
+  "start": 13.947,
+  "dur": 7.154
+ },
+ {
+  "block": "B12",
+  "i": 1,
+  "text": "Nếu Phét cho thấy ít lần tăng hơn, và lạm phát ra mềm, vàng có cơ hội vượt ba ngàn tám trăm tám mươi.",
+  "start": 0,
+  "dur": 6.482
+ },
+ {
+  "block": "B12",
+  "i": 2,
+  "text": "Mục tiêu tiếp theo là vùng ba ngàn chín trăm mười đến ba ngàn chín trăm ba mươi.",
+  "start": 6.932,
+  "dur": 5.042
+ },
+ {
+  "block": "B12",
+  "i": 3,
+  "text": "Nếu Phét cứng rắn, hoặc lạm phát nóng, giá dễ quay về thử vùng ba ngàn sáu trăm chín mươi đến ba ngàn bảy trăm năm mươi.",
+  "start": 12.424,
+  "dur": 7.858
+ },
+ {
+  "block": "B12",
+  "i": 4,
+  "text": "Còn đứng trên ba ngàn sáu trăm ba mươi, thì nhịp hồi vẫn còn nguyên.",
+  "start": 20.732,
+  "dur": 4.274
+ },
+ {
+  "block": "B13",
+  "i": 1,
+  "text": "Mình nghiêng về việc giá đi ngang, hoặc nhích lên thử vùng ba ngàn tám trăm ba mươi đến ba ngàn tám trăm tám mươi trước khi Phét họp.",
+  "start": 0,
+  "dur": 8.199
+ },
+ {
+  "block": "B13",
+  "i": 2,
+  "text": "Chỉ khi có nến ngày đóng cửa trên ba ngàn tám trăm tám mươi, mình mới tin vàng đã đổi xu hướng.",
+  "start": 8.649,
+  "dur": 6.215
+ },
+ {
+  "block": "B13",
+  "i": 3,
+  "text": "Còn trước đó, mình vẫn coi đây là nhịp hồi trong xu hướng giảm.",
+  "start": 15.315,
+  "dur": 4.071
+ },
+ {
+  "block": "B14",
+  "i": 1,
+  "text": "Trên đây là phân tích của mình, không phải lời khuyên đầu tư.",
+  "start": 0,
+  "dur": 3.549
+ },
+ {
+  "block": "B14",
+  "i": 2,
+  "text": "Bạn nghĩ tuần sau vàng có vượt được ba ngàn tám trăm tám mươi không?",
+  "start": 3.999,
+  "dur": 4.306
+ },
+ {
+  "block": "B14",
+  "i": 3,
+  "text": "Bình luận cho mình biết nhé.",
+  "start": 8.755,
+  "dur": 1.394
+ },
+ {
+  "block": "B14",
+  "i": 4,
+  "text": "Nếu thấy hữu ích, ủng hộ kênh bằng một lượt thích và đăng ký.",
+  "start": 10.599,
+  "dur": 4.189
+ }
+]
