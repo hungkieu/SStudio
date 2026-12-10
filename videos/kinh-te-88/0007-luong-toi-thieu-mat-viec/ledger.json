@@ -1,0 +1,746 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Lương tối thiểu vùng từ 1/1/2026 theo Nghị định 293: vùng I 5,31 triệu đồng/tháng (+350.000), vùng IV 3,70 triệu, bình quân +7,2%.",
+      "mechanism": "",
+      "evidence": "Bảng mức trong tax alert EY và tin cổng TTĐT Hà Tĩnh.",
+      "figures": [
+        "5.310.000 đồng/tháng vùng I",
+        "+350.000 đồng",
+        "3.700.000 đồng/tháng vùng IV",
+        "+7,2% bình quân"
+      ],
+      "assumptions_and_limits": [
+        "Chưa đọc văn bản nghị định gốc"
+      ],
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B02"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "năm triệu ba trăm mười nghìn một tháng",
+            "block_id": "B02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "claim": "Nghị định 399/2026/NĐ-CP (hiệu lực 1/1/2027, thay Nghị định 293): vùng I 5,31 → 5,70 triệu (+390.000), bình quân các vùng khoảng +7,8% như phương án Hội đồng Tiền lương quốc gia trình ngày 16/7/2026.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "5.700.000 đồng vùng I",
+        "+390.000 đồng",
+        "~+7,8% bình quân",
+        "Vùng II 5.080.000, III 4.450.000, IV 4.040.000"
+      ],
+      "assumptions_and_limits": [
+        "Bình quân 7,8% lấy từ phương án của Hội đồng; mức 4 vùng trong nghị định trùng phương án",
+        "Lời dùng \"năm nay/năm sau\": nếu đăng sau 1/1/2027 phải sửa"
+      ],
+      "sources": [
+        "S03",
+        "S04",
+        "S20"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B01",
+        "B02"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "theo nghị định mới, mỗi người được thêm ba trăm chín mươi nghìn một tháng",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "theo Nghị định ba trăm chín mươi chín, mức này lên năm triệu bảy trăm nghìn",
+            "block_id": "B02"
+          }
+        },
+        {
+          "before": {
+            "text": "Bình quân các vùng tăng khoảng bảy phẩy tám phần trăm",
+            "block_id": "B02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "claim": "Lương tối thiểu vùng chỉ ràng buộc người làm theo hợp đồng lao động.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S01"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B02",
+        "B15"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mức sàn này chỉ áp dụng cho người có hợp đồng lao động",
+            "block_id": "B02"
+          }
+        },
+        {
+          "before": {
+            "text": "Lương tối thiểu chỉ áp dụng cho người có hợp đồng lao động",
+            "block_id": "B15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "claim": "Mô hình cung cầu dự đoán mức sàn trên giá thị trường làm chủ thuê ít người; dự đoán dựa trên giả định chủ không tự quyết lương.",
+      "mechanism": "Giá sàn trên điểm cân bằng: cung lao động tăng, cầu giảm, phần chênh là người muốn làm không ai thuê.",
+      "evidence": "",
+      "figures": [
+        "Ví dụ giả định: người thứ năm mang về ~5,5 triệu/tháng"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Người muốn đi làm thì nhiều, chỗ làm thì ít đi",
+            "block_id": "B03"
+          }
+        },
+        {
+          "before": {
+            "text": "chủ không tự quyết được mức lương",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "claim": "New Jersey tăng lương tối thiểu từ 4,25 lên 5,05 USD/giờ ngày 1/4/1992, đông Pennsylvania giữ nguyên làm nhóm so sánh; khảo sát điện thoại 410 cửa hàng, hai đợt cách khoảng tám tháng.",
+      "mechanism": "Thay đổi ở Pennsylvania ước lượng điều sẽ xảy ra ở New Jersey nếu không tăng lương.",
+      "evidence": "",
+      "figures": [
+        "$4,25 → $5,05",
+        "+18,8%",
+        "410 cửa hàng",
+        "4 chuỗi"
+      ],
+      "assumptions_and_limits": [
+        "Hai bên chịu cùng biến động khác"
+      ],
+      "sources": [
+        "S05",
+        "S06",
+        "S08"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B04",
+        "B07"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "từ bốn đô hai mươi lăm lên năm đô năm xu một giờ",
+            "block_id": "B07"
+          }
+        },
+        {
+          "before": {
+            "text": "bốn trăm mười cửa hàng",
+            "block_id": "B07"
+          }
+        },
+        {
+          "before": {
+            "text": "New Jersey sẽ ra sao nếu không tăng lương",
+            "block_id": "B07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "claim": "Việc làm quy đổi đủ giờ mỗi cửa hàng: PA 23,33 → 21,17; NJ 20,44 → 21,03; chênh lệch khoảng 2,7 người, tương đương +13% so với PA. Cửa hàng không bị ảnh hưởng ở NJ đi giống PA.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "23,33 → 21,17",
+        "20,44 → 21,03",
+        "≈2,76",
+        "+13%"
+      ],
+      "assumptions_and_limits": [
+        "Bảng 3 lấy qua nguồn tái lập, chưa đọc bảng gốc",
+        "Một nghiên cứu, một ngành, một vùng"
+      ],
+      "sources": [
+        "S06",
+        "S07"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "khoảng hai mươi ba người",
+            "block_id": "B08"
+          }
+        },
+        {
+          "before": {
+            "text": "khoảng hai mươi lên hai mươi mốt",
+            "block_id": "B08"
+          }
+        },
+        {
+          "before": {
+            "text": "khoảng mười ba phần trăm",
+            "block_id": "B08"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "claim": "Neumark và Wascher dùng sổ lương 230 cửa hàng thấy việc làm NJ giảm 4,6% so với PA; Card và Krueger (2000) dùng dữ liệu bảo hiểm thất nghiệp của BLS thấy ít hoặc không ảnh hưởng. Một nghiên cứu chưa đủ kết luận cho cả nền kinh tế.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "230 cửa hàng",
+        "−4,6%"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S08",
+        "S09"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B09"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "giảm gần năm phần trăm việc làm",
+            "block_id": "B09"
+          }
+        },
+        {
+          "before": {
+            "text": "gần như không có tác động",
+            "block_id": "B09"
+          }
+        },
+        {
+          "before": {
+            "text": "chưa đủ để kết luận",
+            "block_id": "B09"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "claim": "Khi chủ có quyền đặt lương (độc quyền mua lao động), mức sàn vừa phải có thể không giảm, thậm chí tăng việc làm; vượt ngưỡng thì quay về dự đoán sách giáo khoa.",
+      "mechanism": "Thuê thêm một người buộc nâng lương mọi người cũ; mức sàn xóa phần chi phí đó.",
+      "evidence": "",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Chỉ đúng trong một khoảng mức sàn",
+        "Lời đọc bỏ tên Joan Robinson"
+      ],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B10"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "người cũ cũng đòi lên",
+            "block_id": "B10"
+          }
+        },
+        {
+          "before": {
+            "text": "Nếu mức sàn không quá cao, xưởng lại muốn thuê thêm",
+            "block_id": "B10"
+          }
+        },
+        {
+          "before": {
+            "text": "Quá ngưỡng, ta lại quay về đúng sách giáo khoa",
+            "block_id": "B10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "claim": "138 lần tăng lương tối thiểu cấp bang ở Mỹ (1979–2016): việc làm mất dưới mức mới gần bằng việc làm thêm ngay trên mức mới; 5 năm sau tổng việc làm lương thấp gần như không đổi.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "138 lần",
+        "1979–2016",
+        "5 năm"
+      ],
+      "assumptions_and_limits": [
+        "Các đợt tăng ở Mỹ phần lớn vừa phải"
+      ],
+      "sources": [
+        "S10"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "một trăm ba mươi tám lần",
+            "block_id": "B11"
+          }
+        },
+        {
+          "before": {
+            "text": "tổng việc làm lương thấp gần như không đổi",
+            "block_id": "B11"
+          }
+        },
+        {
+          "before": {
+            "text": "phần lớn là vừa phải",
+            "block_id": "B11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "claim": "Nobel Kinh tế 2021: nửa cho Card, nửa cho Angrist và Imbens. Ủy ban Nobel: nghiên cứu sau đó nhìn chung thấy tác động tiêu cực nhỏ lên việc làm.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B04",
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "thường chỉ làm giảm việc làm một chút",
+            "block_id": "B04"
+          }
+        },
+        {
+          "before": {
+            "text": "cùng Joshua Angrist và Guido Imbens",
+            "block_id": "B11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "claim": "Hungary 2001: lương tối thiểu từ ~35% lên ~55% lương trung vị (tăng ~60%); ~75% chi phí do người mua trả, ~25% chủ; doanh nghiệp toàn lao động lương tối thiểu −10% việc làm sau 4 năm; mất việc dồn ở sản xuất xuất khẩu.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "35% → 55%",
+        "~60%",
+        "75/25",
+        "−10% sau 4 năm"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S14"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05",
+        "B12",
+        "B16"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "ba phần tư chi phí đã chuyển sang khách hàng qua giá",
+            "block_id": "B12"
+          }
+        },
+        {
+          "before": {
+            "text": "khoảng một phần mười",
+            "block_id": "B12"
+          }
+        },
+        {
+          "before": {
+            "text": "Mất việc dồn vào xưởng làm hàng xuất khẩu",
+            "block_id": "B12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "claim": "Samoa thuộc Mỹ: một trong hai nhà máy đóng hộp cá ngừ đóng cửa năm 2009; công nhân theo giờ ngành giảm 58% (2007–2013); GAO ghi chủ nhà máy quy phần lớn cho lương tối thiểu, bên cạnh cạnh tranh.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "−58%",
+        "2007–2013"
+      ],
+      "assumptions_and_limits": [
+        "Nguyên nhân gồm cả cạnh tranh quốc tế"
+      ],
+      "sources": [
+        "S15"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B12"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mất hơn một nửa công nhân trong sáu năm",
+            "block_id": "B12"
+          }
+        },
+        {
+          "before": {
+            "text": "dù còn có sức ép cạnh tranh",
+            "block_id": "B12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "claim": "Seattle 13 USD/giờ (2016): giờ làm việc lương thấp giảm ~6–9%; người đang làm không mất việc nhiều hơn nhưng bị cắt giờ; thu nhập trước thuế trung bình +~10 USD/tuần; kết quả bị phản biện.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "$13/giờ",
+        "−6% đến −9% giờ",
+        "+$10/tuần"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S11",
+        "S12"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B13"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "giảm khoảng sáu đến chín phần trăm",
+            "block_id": "B13"
+          }
+        },
+        {
+          "before": {
+            "text": "nhận thêm khoảng mười đô",
+            "block_id": "B13"
+          }
+        },
+        {
+          "before": {
+            "text": "bị phản biện",
+            "block_id": "B13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "claim": "ILO, Việt Nam 2012–2020: lương tối thiểu +1% làm lương tháng người lương thấp +0,83%; không thấy tác động đáng kể lên tổng việc làm; giờ làm giảm rõ.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "+0,83% trên +1%",
+        "2012–2020"
+      ],
+      "assumptions_and_limits": [
+        "Lời đọc bỏ hệ số 0,83% cho gọn, chỉ nói lương người lương thấp tăng theo"
+      ],
+      "sources": [
+        "S17"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05",
+        "B13"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Tổng việc làm không thay đổi đáng kể. Nhưng giờ làm giảm",
+            "block_id": "B13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "claim": "Đức 2015: lương tối thiểu chạm ~15% người làm công; tổng việc làm không giảm; người lương thấp chuyển sang doanh nghiệp lớn hơn, trả cao hơn; chuyển chỗ giải thích tới 17% mức tăng lương; có doanh nghiệp nhỏ đóng cửa và đi làm xa hơn.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "~15%",
+        "tới 17%"
+      ],
+      "assumptions_and_limits": [
+        "Lời đọc bỏ số 15% và 17% cho gọn"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B14"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "tổng việc làm không giảm",
+            "block_id": "B14"
+          }
+        },
+        {
+          "before": {
+            "text": "chuyển sang công ty lớn hơn, trả cao hơn",
+            "block_id": "B14"
+          }
+        },
+        {
+          "before": {
+            "text": "đi làm xa hơn",
+            "block_id": "B14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "claim": "Việt Nam (Nose, IMF): sau một đợt tăng bất ngờ, doanh nghiệp nhỏ trong nước bị ràng buộc giảm ~14% việc làm, biên lợi nhuận −1 điểm % trong 3 năm, chuyển dần sang phi chính thức; doanh nghiệp FDI gần như không bị ảnh hưởng.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "−14%",
+        "−1 điểm %",
+        "3 năm"
+      ],
+      "assumptions_and_limits": [
+        "Chỉ đọc abstract; năm cải cách chưa xác nhận",
+        "Lý do FDI không bị ảnh hưởng trong lời là suy luận, đã nói 'có thể vì'"
+      ],
+      "sources": [
+        "S16"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B15"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "giảm khoảng mười bốn phần trăm số người làm trong ba năm",
+            "block_id": "B15"
+          }
+        },
+        {
+          "before": {
+            "text": "Doanh nghiệp vốn nước ngoài gần như không bị ảnh hưởng",
+            "block_id": "B15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "claim": "Quý III/2026, 60,6% người có việc làm ở Việt Nam làm việc phi chính thức, tính cả hộ nông, lâm, thủy sản.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "60,6%",
+        "quý III/2026"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S19"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B06",
+        "B15"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "hơn sáu mươi phần trăm người đi làm là phi chính thức",
+            "block_id": "B15"
+          }
+        },
+        {
+          "before": {
+            "text": "tính cả làm nông trong hộ gia đình",
+            "block_id": "B15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "claim": "Theo ILO (dữ liệu 2023), lương tối thiểu Việt Nam ~60% lương trung vị; không suy ra Việt Nam sẽ giống Hungary; ngưỡng an toàn chưa thống nhất.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "~60%"
+      ],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S18",
+        "S17"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B16"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "tỉ lệ này khoảng sáu mươi phần trăm",
+            "block_id": "B16"
+          }
+        },
+        {
+          "before": {
+            "text": "Không có nghĩa là Việt Nam sẽ giống Hungary",
+            "block_id": "B16"
+          }
+        },
+        {
+          "before": {
+            "text": "giới kinh tế vẫn chưa thống nhất",
+            "block_id": "B16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "claim": "Kết luận: với đợt tăng vừa phải, phần lớn không mất việc hàng loạt; người trả giá là lao động ở doanh nghiệp cạnh tranh gắt, doanh nghiệp nhỏ không tăng giá được, hoặc không hợp đồng.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [],
+      "assumptions_and_limits": [],
+      "sources": [
+        "S05",
+        "S10",
+        "S14",
+        "S16"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B06",
+        "B17"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "phần lớn không làm người lương thấp mất việc",
+            "block_id": "B06"
+          }
+        },
+        {
+          "before": {
+            "text": "phần lớn thì không",
+            "block_id": "B17"
+          }
+        },
+        {
+          "before": {
+            "text": "phần lớn không phải tất cả",
+            "block_id": "B17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K20",
+      "claim": "Ví dụ quán cơm là giả định: 5 người × 390.000 = 1.950.000 đồng/tháng (lời nói \"gần hai triệu\"), chưa tính bảo hiểm; 150 đĩa × 26 ngày = 3.900 đĩa (\"gần bốn nghìn\"), mỗi đĩa +500 đồng là đủ.",
+      "mechanism": "",
+      "evidence": "",
+      "figures": [
+        "1.950.000 đồng/tháng",
+        "3.900 đĩa",
+        "500 đồng/đĩa"
+      ],
+      "assumptions_and_limits": [
+        "Giả định"
+      ],
+      "sources": [
+        "S03"
+      ],
+      "priority": "SUPPORTING",
+      "locations": [
+        "B01",
+        "B05"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "gần hai triệu mỗi tháng",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "Mỗi đĩa thêm năm trăm đồng",
+            "block_id": "B05"
+          }
+        }
+      ]
+    }
+  ]
+}

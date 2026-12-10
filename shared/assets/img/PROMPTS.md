@@ -76,3 +76,22 @@ Handmade paper cut-out collage illustration. Layered craft paper with visible fi
 | `tai-nguyen.png` | 1:1 | A pile of natural resources: a few logs, rocks and a small pool of water. |
 | `nen-kinh-te.png` | 5:2 | A small town economy panorama: houses, a factory, fields and a road, wide format. |
 | `xe-nong-san.png` | 2:1 | A small three-wheel farm truck loaded with baskets of produce, side view facing right. |
+
+## Bộ video 0007 (lương tối thiểu): quán cơm, cửa hàng, xưởng
+
+Dùng cho `videos/kinh-te-88/0007-luong-toi-thieu-mat-viec`, dùng lại được cho video về lao động, giá cả, doanh nghiệp nhỏ. Dán **Phong cách chung** ở trên rồi dán dòng **Vật**. Không chữ, không logo, không biển hiệu đọc được.
+
+| File | Khổ | Vật (dán sau phong cách chung) |
+|---|---|---|
+| `quan-com.png` | 4:3 | A small Vietnamese street rice eatery front: a glass food display cabinet with metal trays, a low aluminium table with red plastic stools, a striped awning, plain blank signboard, no people. |
+| `dia-com.png` | 1:1 | A plate of Vietnamese broken rice with a fried egg, a slice of grilled pork and cucumber slices, top three-quarter view. |
+| `ket-tien.png` | 1:1 | A simple metal cash box with its drawer half open and a few plain paper banknotes inside, no symbols. |
+| `cua-hang-an-nhanh.png` | 4:3 | A generic small American roadside fast food restaurant, one storey, flat roof, big front windows, an empty blank sign on a pole, no logo, no text. |
+| `song-hai-bo.png` | 16:9, nền kín | Top-down view of a wide calm slate blue river running vertically through the middle, flat light green banks on both sides with a few small trees and thin beige roads, both banks left open for placing buildings, no buildings, no text. Full-bleed background, no transparency. |
+| `xuong-may.png` | 4:3 | A small garment workshop seen from the front: a row of three sewing machines on wooden tables with rolls of fabric, a roller door, no people. |
+| `thung-hang.png` | 1:1 | A stack of three plain cardboard shipping boxes on a wooden pallet, no labels. |
+| `hop-ca.png` | 1:1 | A plain unlabelled tin can of tuna with the lid peeled half open. |
+| `dao-nhiet-doi.png` | 5:2 | A small tropical island seen from the side: green hills, palm trees and a small harbour with a pier, wide format. |
+| `phong-bi-luong.png` | 4:3 | A plain ivory pay envelope with a few plain paper banknotes peeking out of the top, no symbols. |
+| `cua-hang-dong-cua.png` | 1:1 | A small shop front with its metal roller shutter pulled half down, ivory walls, blank signboard. |
+| `can-thang-bang.png` | 1:1 | A simple mustard balance scale with two empty round pans, perfectly level. |
