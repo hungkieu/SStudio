@@ -89,6 +89,7 @@
   <a class="navlink" href="/shots/">Thư viện shot →</a>
   <a class="navlink" href="/downsub/">Tải phụ đề →</a>
   <a class="navlink" href="/giong/">Giọng đọc →</a>
+  <a class="navlink" href="/thu-am/">Thu âm →</a>
   <button id="docBtn" class="btn docbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Hướng dẫn</button>
 </aside>
 <main id="grid"></main>
@@ -115,7 +116,7 @@
     <li><b>Kịch bản, ý tưởng:</b> <code>SPEC.md</code>, <code>script.md</code>, <code>TASKS.md</code>. <b>Dừng: duyệt kịch bản.</b></li>
     <li><b>Thumbnail + Title:</b> agent làm 3 title, 2–3 thumbnail 1280×720 cho bạn chọn một lần. Title chốt vào dòng <code>#</code> của <code>SPEC.md</code>. <b>Dừng: chọn.</b></li>
     <li><b>Lời:</b> sửa lời thoại cho khớp lời hứa của title và thumbnail, viết số và năm bằng chữ như sẽ đọc.</li>
-    <li><b>Audio:</b> đọc giọng chính thức, mỗi cụm một file <code>assets/vo/Bxx.m4a</code>, thời gian từng câu ở <code>assets/vo.json</code>. Góp ý cụm nào thì đọc lại cụm đó. <b>Dừng: bạn nghe duyệt.</b></li>
+    <li><b>Audio:</b> mặc định bạn tự thu ở trang <a href="/thu-am/">Thu âm</a> (mở bằng Chrome/Safari). Đọc liền một lượt theo màn nhắc chữ: <kbd>↓</kbd> sang câu, <kbd>↑</kbd> đọc lại câu vấp. Trang tự cắt câu và ghép mỗi cụm thành <code>assets/vo/Bxx.m4a</code>, thời gian từng câu ở <code>assets/vo.json</code>. Máy Windows bật thì PhoWhisper nghe lại, ghi thêm mốc từng chữ (dùng cho phụ đề, canh hình) và gạch vàng chữ đọc khác kịch bản. Sửa lời, ý hình ngay trên trang (phím <kbd>E</kbd>), ghi thẳng <code>script.md</code>. Góp ý cụm nào thì thu lại cụm đó. <b>Dừng: bạn nghe duyệt.</b></li>
     <li><b>Phân nhịp hình, dựng khung, chuyển cảnh, camera:</b> bảng nhịp 5–15 giây trong <code>TASKS.md</code>, khung <code>Video.tsx</code> bám thời gian của audio, hình chưa làm để khung tạm. <b>Dừng: bạn xem trong Studio.</b></li>
     <li><b>Hoàn thiện hình + khớp âm thanh:</b> hình thật theo từng cụm (dùng lại ảnh cắt giấy, nhạc nền trong <code>shared/assets/</code>, xem ở <a href="/shots/#asset">/shots/#asset</a>), điểm nhấn đúng câu đang đọc, nhạc nền và tiếng động có giấy phép.</li>
     <li><b>Kiểm tra và xuất:</b> render trên máy Windows, kiểm kích thước, fps, loudness, xuất thumbnail và phụ đề <code>.srt</code>. <b>Dừng: agent báo kết quả kiểm.</b> Bạn tự đăng.</li>
@@ -286,7 +287,7 @@ const showVideo = async (id, file) => {
       <a class="navlink" style="margin:0" href="#">← Tất cả kịch bản</a>
       <div class="row"><span class="id">${esc(v.id)}</span>${pill(v.status)}<span>${[v.fields["Nền tảng"], v.fields["Thời lượng"]].filter(Boolean).map(esc).join(" · ")}</span></div>
       <h1>${esc(v.title)}</h1>
-      <div><button class="btn" id="buildCopy" type="button" title="Chép lệnh giao agent dựng hình cho kịch bản này">${ICON_COPY}<span>Copy lệnh dựng hình</span></button></div>
+      <div><button class="btn" id="buildCopy" type="button" title="Chép lệnh giao agent dựng hình cho kịch bản này">${ICON_COPY}<span>Copy lệnh dựng hình</span></button> ${v.docs.includes("script.md") ? `<a class="btn" style="text-decoration:none" href="/thu-am/#v=${encodeURIComponent(v.id)}">Thu âm giọng đọc</a>` : ""}</div>
       <div class="tabs">${docs.map((f) => `<button type="button" data-f="${esc(f)}" aria-pressed="${f === file}">${esc(tabName(f))}</button>`).join("")}</div>
     </header><div class="md" id="mdBody">Đang tải…</div>`;
   $("buildCopy").onclick = (e) => flash(e.currentTarget, buildPrompt(v));

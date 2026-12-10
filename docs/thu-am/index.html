@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thu âm</title>
+<!-- Tự thu giọng đọc theo script.md. Một lượt thu đọc liền nhiều câu, nhiều cụm: bấm ↓ khi sang câu kế, đọc vấp thì ↑ đọc lại.
+     Lời tách từ dòng "- **Lời:**" của từng marker block:Bxx (cách tách câu như scripts/vo-align.py).
+     Server (scripts/docs-server.mjs, mục Thu âm): cắt lượt thu theo mốc thành out/vo-rec/Bxx-ii.wav, cụm đủ câu tự ghép ra assets/vo/Bxx.m4a + assets/vo.json,
+     nhận dạng giọng (scripts/asr.py, máy Windows) nếu tới được để lấy mốc từng chữ và đánh dấu chữ đọc khác kịch bản. Sửa cụm thì ghi thẳng script.md. -->
+<style>
+  :root { --bg: #f6f6f4; --side: #efefeb; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --hover: #e4e4de; --rec: #dc2626; --ok: #16a34a; --warn: #d97706; --now: #fde68a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0d12; --side: #101319; --card: #13161d; --ink: #e8e9ec; --muted: #8b909a; --line: #232733; --hover: #1a1e27; --rec: #f87171; --ok: #22c55e; --warn: #f59e0b; --now: #713f12; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; display: grid; grid-template-columns: 260px 1fr; height: 100vh; }
+  aside { background: var(--side); border-right: 1px solid var(--line); padding: 20px 14px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+  aside h1 { margin: 0; font-size: 20px; }
+  .navlink { color: var(--muted); font-size: 13px; text-decoration: none; }
+  .navlink:hover { color: var(--ink); }
+  select, .btn { font: 14px/1.2 inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; width: 100%; }
+  .btn { cursor: pointer; width: auto; display: inline-flex; align-items: center; gap: 6px; }
+  .btn:hover { background: var(--hover); }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .btn.rec { background: var(--rec); border-color: var(--rec); color: #fff; }
+  .btn.sm { font-size: 12px; padding: 3px 7px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+  #blocks { display: flex; flex-direction: column; gap: 2px; }
+  #blocks button { display: flex; justify-content: space-between; gap: 8px; border: 0; background: none; color: var(--ink); font: 14px/1.3 inherit; text-align: left; padding: 7px 8px; border-radius: 8px; cursor: pointer; }
+  #blocks button:hover { background: var(--hover); }
+  #blocks button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  #blocks small { color: var(--muted); white-space: nowrap; }
+  #blocks button.full small { color: var(--ok); }
+  main { display: flex; flex-direction: column; gap: 14px; padding: 20px 28px; overflow: hidden; }
+  .prompter { flex: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 32px; display: flex; flex-direction: column; gap: 12px; }
+  .prompter.recording { border-color: var(--rec); box-shadow: 0 0 0 3px color-mix(in srgb, var(--rec) 25%, transparent); }
+  .ctx { color: var(--muted); font-size: 17px; line-height: 1.4; min-height: 24px; }
+  #cur { font-size: 34px; line-height: 1.35; font-weight: 500; letter-spacing: -0.2px; min-height: 92px; }
+  .bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  #where { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); }
+  #status { font-size: 14px; color: var(--muted); flex: 1; min-width: 160px; }
+  #status.rec { color: var(--rec); font-weight: 600; }
+  #status.err { color: var(--rec); }
+  .meter { width: 140px; height: 8px; background: var(--hover); border-radius: 4px; overflow: hidden; }
+  #lvl { height: 100%; width: 0; background: var(--ok); transition: width .05s; }
+  .keys { font-size: 12px; color: var(--muted); line-height: 1.9; }
+  kbd { font: 11px ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 1px 5px; background: var(--card); }
+  .work { flex: 1; min-height: 0; display: flex; gap: 16px; }
+  #list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; padding-bottom: 24px; }
+  .s { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: baseline; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+  .s:hover { background: var(--hover); }
+  .s.on { background: var(--card); outline: 1px solid var(--line); }
+  .s .n { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); }
+  .s .m { font-size: 12px; color: var(--muted); white-space: nowrap; display: flex; gap: 6px; align-items: center; }
+  .s .m.ok { color: var(--ok); }
+  .s .m.warn { color: var(--warn); }
+  .s mark { background: none; color: var(--warn); text-decoration: underline wavy; text-underline-offset: 3px; }
+  .s .w.now { background: var(--now); border-radius: 3px; }
+  #editor { flex: 1; display: none; flex-direction: column; gap: 8px; }
+  #editor.open { display: flex; }
+  #editor textarea { flex: 1; width: 100%; resize: none; font: 13.5px/1.6 ui-monospace, Menlo, monospace; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+  #editor .bar span { font-size: 12px; color: var(--muted); flex: 1; }
+  #built { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Thu âm</h1>
+  <a class="navlink" href="/scripts/">← Kịch bản</a>
+  <label>Video<select id="video"></select></label>
+  <label>Micro<select id="micSel"><option value="">Mặc định</option></select></label>
+  <div id="blocks"></div>
+  <button class="btn" id="build" type="button" title="Ghép lại mọi cụm đã thu đủ câu (sau khi thu, cụm đủ câu tự ghép)">Ghép lại các cụm đủ câu</button>
+  <div id="built"></div>
+</aside>
+<main>
+  <div class="prompter" id="prompter">
+    <div class="ctx" id="prev"></div>
+    <div id="cur">Chọn video bên trái.</div>
+    <div class="ctx" id="next"></div>
+    <div class="bar">
+      <span id="where"></span>
+      <span id="status"></span>
+      <div class="meter" title="Mức micro (đỏ = vỡ tiếng, đọc nhỏ lại hoặc lùi xa)"><div id="lvl"></div></div>
+      <button class="btn" id="recBtn" type="button">● Thu</button>
+      <button class="btn" id="retry" type="button" hidden>Lưu lại lượt vừa thu</button>
+      <button class="btn" id="editBtn" type="button">Sửa cụm (E)</button>
+    </div>
+    <div class="keys">Đang thu: <kbd>↓</kbd>/<kbd>Enter</kbd> sang câu kế · <kbd>↑</kbd> vấp thì đọc lại câu đang đọc (bấm ↑ liền nhiều lần để lùi câu), lấy lần đọc sau cùng · <kbd>Space</kbd> dừng và lưu · <kbd>Esc</kbd> bỏ lượt.
+      Không thu: <kbd>Space</kbd> thu từ câu đang chọn · <kbd>↑</kbd><kbd>↓</kbd> đổi câu · <kbd>P</kbd> nghe câu · <kbd>B</kbd> nghe cả cụm kèm chữ chạy · <kbd>E</kbd> sửa cụm</div>
+  </div>
+  <div class="work">
+    <div id="list"></div>
+    <div id="editor">
+      <textarea id="src" spellcheck="false"></textarea>
+      <div class="bar"><span>Thân cụm trong script.md (Lời, Hình, Chữ…). <kbd>⌘S</kbd> lưu · <kbd>Esc</kbd> đóng</span>
+        <button class="btn" id="saveBtn" type="button">Lưu vào script.md</button></div>
+    </div>
+  </div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const pad2 = (n) => String(n).padStart(2, "0");
+const api = async (url, opt) => { const r = await fetch(url, opt); if (!r.ok) throw new Error(await r.text()); return r.json(); };
+
+// blocks: [{ id, title, raw, sents }] · rec: { "B01-03": { text, dur } } · vo: { "B01-03": dòng vo.json }
+let vid = "", blocks = [], rec = {}, vo = {}, bi = 0, si = 0;
+let stream, recorder, chunks, t0, marks, timer, pending, player = new Audio();
+
+// ---- Tách lời từ script.md ----
+const parse = (src) => {
+  const parts = src.split(/<!--\s*block:(B\d+)\s*-->/), out = [];
+  for (let k = 1; k < parts.length; k += 2) {
+    const raw = parts[k + 1].trim();
+    const loi = raw.match(/^-\s*\*\*Lời:\*\*\s*(.*(?:\n[ \t]+(?![-*]\s).*)*)/m);
+    const text = loi ? loi[1].replace(/\s*\n\s*/g, " ").replace(/\*\*|`/g, "").trim() : "";
+    out.push({ id: parts[k], raw, title: (raw.match(/^##\s+(.*)/m)?.[1] || parts[k]).replace(/^B\d+\s*·\s*/, ""), sents: text ? text.split(/(?<=[.?!…])\s+/).filter(Boolean) : [] });
+  }
+  return out.filter((b) => b.sents.length || b.raw);
+};
+
+const clip = (b = bi, s = si) => `${blocks[b].id}-${pad2(s + 1)}`;
+const state = (b, s) => { const r = rec[clip(b, s)]; return !r ? "none" : r.text === blocks[b].sents[s] ? "ok" : "stale"; };
+const words = (t) => t.split(/\s+/).length;
+const bust = () => `?t=${Date.now()}`;
+
+// ---- Vẽ ----
+const sentHtml = (b, s) => {
+  const v = vo[clip(b, s)], t = blocks[b].sents[s];
+  if (!v?.words || v.text !== t) return esc(t);
+  return v.words.map((w) => `<span class="w" data-ws="${w.s}" data-we="${w.e}">${w.ok === false ? `<mark title="Nghe thành: ${esc(w.heard || "(thiếu)")}">${esc(w.w)}</mark>` : esc(w.w)}</span>`).join(" ");
+};
+const draw = () => {
+  if (!blocks.length) return;
+  const b = blocks[bi];
+  $("blocks").innerHTML = blocks.map((x, i) => {
+    const ok = x.sents.filter((_, s) => state(i, s) === "ok").length;
+    return `<button type="button" data-b="${i}" aria-pressed="${i === bi}" class="${x.sents.length && ok === x.sents.length ? "full" : ""}"><span>${esc(x.id)} · ${esc(x.title)}</span><small>${ok}/${x.sents.length}</small></button>`;
+  }).join("");
+  $("prev").textContent = b.sents[si - 1] || "";
+  $("cur").textContent = b.sents[si] || "(Cụm này chưa có dòng - **Lời:**, bấm E để viết)";
+  const nb = blocks.slice(bi + 1).find((x) => x.sents.length);
+  $("next").textContent = b.sents[si + 1] || (nb ? `→ ${nb.id}: ${nb.sents[0]}` : "Hết kịch bản.");
+  $("where").textContent = b.sents.length ? clip() : b.id;
+  $("list").innerHTML = b.sents.map((t, s) => {
+    const r = rec[clip(bi, s)], st = state(bi, s), miss = vo[clip(bi, s)]?.text === t ? (vo[clip(bi, s)].words || []).filter((w) => w.ok === false).length : 0;
+    const m = st === "ok" ? `<span class="m ${miss ? "warn" : "ok"}">${miss ? `${miss} chữ nghe khác · ` : "✓ "}${r.dur.toFixed(1)}s · ${(words(t) / r.dur).toFixed(1)} tiếng/s</span>`
+      : st === "stale" ? `<span class="m warn">lời đã đổi <button class="btn sm" data-keep="${clip(bi, s)}" type="button" title="Bản thu đã đúng lời mới, không cần thu lại">Giữ bản thu</button></span>`
+      : `<span class="m">chưa thu</span>`;
+    return `<div class="s${s === si ? " on" : ""}" data-s="${s}"><span class="n">${pad2(s + 1)}</span><span>${sentHtml(bi, s)}</span>${m}</div>`;
+  }).join("");
+  $("list").querySelector(".on")?.scrollIntoView({ block: "nearest" });
+  if (!$("editor").classList.contains("open")) $("src").value = b.raw;
+  history.replaceState(null, "", `#v=${encodeURIComponent(vid)}&c=${b.sents.length ? clip() : b.id}`);
+};
+const status = (t, cls = "") => { $("status").textContent = t; $("status").className = cls; };
+
+// Đi tới câu kế/trước, qua cả ranh giới cụm (bỏ cụm không có lời).
+const go = (d) => {
+  let b = bi, s = si + d;
+  while (b >= 0 && b < blocks.length && (s < 0 || s >= blocks[b].sents.length)) {
+    b += d;
+    if (b < 0 || b >= blocks.length) return false;
+    s = d > 0 ? 0 : blocks[b].sents.length - 1;
+  }
+  bi = b; si = s;
+  draw();
+  return true;
+};
+
+// ---- Micro ----
+const openMic = async () => {
+  if (stream) return;
+  // Tắt khử ồn/tự chỉnh âm lượng của trình duyệt: giọng thu tự nhiên, không bị nén lên xuống.
+  stream = await navigator.mediaDevices.getUserMedia({ audio: { deviceId: $("micSel").value || undefined, echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1, sampleRate: 48000 } });
+  const devs = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "audioinput");
+  const cur = stream.getAudioTracks()[0].getSettings().deviceId;
+  if (devs.length) $("micSel").innerHTML = devs.map((d) => `<option value="${esc(d.deviceId)}"${d.deviceId === cur ? " selected" : ""}>${esc(d.label || "Micro")}</option>`).join("");
+  const ctx = new AudioContext(), an = ctx.createAnalyser(), buf = new Float32Array(2048);
+  an.fftSize = 2048;
+  ctx.createMediaStreamSource(stream).connect(an);
+  const tick = () => {
+    an.getFloatTimeDomainData(buf);
+    let pk = 0;
+    for (const v of buf) pk = Math.max(pk, Math.abs(v));
+    $("lvl").style.width = `${Math.min(100, pk * 100)}%`;
+    $("lvl").style.background = pk > 0.95 ? "var(--rec)" : "var(--ok)";
+    requestAnimationFrame(tick);
+  };
+  tick();
+};
+$("micSel").onchange = () => { stream?.getTracks().forEach((t) => t.stop()); stream = null; openMic().catch((e) => status(e.message, "err")); };
+
+// ---- Thu ----
+const mark = () => marks.push({ c: clip(), text: blocks[bi].sents[si], t: (performance.now() - t0) / 1000 });
+const startRec = async () => {
+  if (!blocks[bi].sents.length && !go(1)) return;
+  await openMic();
+  player.pause();
+  recorder = new MediaRecorder(stream, { audioBitsPerSecond: 256000 });
+  chunks = [];
+  recorder.ondataavailable = (e) => chunks.push(e.data);
+  recorder.start(1000);
+  t0 = performance.now();
+  marks = [];
+  mark();
+  $("prompter").classList.add("recording");
+  $("recBtn").classList.add("rec");
+  $("recBtn").textContent = "■ Dừng";
+  timer = setInterval(() => {
+    const s = (performance.now() - t0) / 1000;
+    status(`● Đang thu ${clip()} · ${Math.floor(s / 60)}:${pad2(Math.floor(s % 60))} · ${new Set(marks.map((m) => m.c)).size} câu`, "rec");
+  }, 200);
+};
+const stopRec = (keep) => new Promise((ok) => {
+  clearInterval(timer);
+  $("prompter").classList.remove("recording");
+  $("recBtn").classList.remove("rec");
+  $("recBtn").textContent = "● Thu";
+  const r = recorder;
+  recorder = null;
+  r.onstop = () => ok(keep ? new Blob(chunks, { type: r.mimeType }) : null);
+  r.stop();
+});
+
+// Gửi lượt thu: [uint32 độ dài JSON mốc][JSON mốc][audio]. Lỗi thì giữ lượt thu trong trang để bấm lưu lại.
+const upload = async ({ blob, marks: mk }) => {
+  status(`Đang cắt ${new Set(mk.map((m) => m.c)).size} câu…`);
+  const head = new TextEncoder().encode(JSON.stringify(mk)), len = new Uint8Array(4);
+  new DataView(len.buffer).setUint32(0, head.length, true);
+  try {
+    const r = await api(`/api/rec/take?id=${encodeURIComponent(vid)}`, { method: "POST", body: new Blob([len, head, blob]) });
+    pending = null;
+    $("retry").hidden = true;
+    Object.assign(rec, r.saved);
+    draw();
+    const touched = [...new Set(mk.map((m) => m.c.slice(0, 3)))];
+    await build(blocks.filter((b, i) => touched.includes(b.id) && full(i)), r.silent.length ? `Không nghe tiếng ở ${r.silent.join(", ")}. ` : "");
+  } catch (e) {
+    pending = { blob, marks: mk };
+    $("retry").hidden = false;
+    status(`Chưa lưu được: ${e.message}`, "err");
+  }
+};
+$("retry").onclick = () => pending && upload(pending);
+
+const toggle = async () => {
+  if (!recorder) return startRec().catch((e) => status(`Không mở được micro: ${e.message}`, "err"));
+  const mk = marks, blob = await stopRec(true);
+  upload({ blob, marks: mk });
+};
+
+// ---- Ghép ----
+const full = (i) => blocks[i].sents.length && blocks[i].sents.every((_, s) => state(i, s) === "ok");
+const loadVo = async () => {
+  const list = await fetch(`/videos/${vid}/assets/vo.json${bust()}`).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  vo = Object.fromEntries(list.map((v) => [`${v.block}-${pad2(v.i)}`, v]));
+};
+const build = async (list, prefix = "") => {
+  if (!list.length) { status(prefix + "Đã lưu. Chưa có cụm nào đủ câu để ghép."); return; }
+  status(prefix + `Đang ghép ${list.map((b) => b.id).join(", ")} và nhận dạng giọng…`);
+  try {
+    const done = await api(`/api/rec/build?id=${encodeURIComponent(vid)}`, { method: "POST", body: JSON.stringify(list.flatMap((b) => b.sents.map((_, s) => `${b.id}-${pad2(s + 1)}`))) });
+    await loadVo();
+    const off = done.find((d) => d.asr !== "ok");
+    const diff = done.reduce((s, d) => s + d.diff, 0);
+    status(prefix + `Đã ghép ${done.map((d) => d.block).join(", ")} vào assets/vo, cập nhật vo.json. ` + (off ? `Không có mốc chữ (${off.asr}).` : diff ? `${diff} chữ nghe khác kịch bản (gạch vàng).` : "Nhận dạng khớp kịch bản."), off ? "err" : "");
+    $("built").innerHTML = done.map((d) => `<div>${d.block}: ${d.n} câu, ${Math.floor(d.dur / 60)}:${pad2(Math.round(d.dur % 60))}</div>`).join("");
+    draw();
+  } catch (e) { status(`Ghép lỗi: ${e.message}`, "err"); }
+};
+$("build").onclick = () => build(blocks.filter((_, i) => full(i)));
+
+// ---- Nghe ----
+const play = () => rec[clip()] && ((player.onended = null), (player.src = `/videos/${vid}/out/vo-rec/${clip()}.wav${bust()}`), player.play());
+// Nghe cả cụm đã ghép, câu và chữ đang đọc sáng theo thời gian (mốc từ vo.json).
+const playBlock = () => {
+  const b = blocks[bi], rows = b.sents.map((_, s) => vo[clip(bi, s)]);
+  if (!rows.some(Boolean)) { status("Cụm này chưa ghép.", "err"); return; }
+  player.src = `/videos/${vid}/assets/vo/${b.id}.m4a${bust()}`;
+  player.play();
+  const tick = () => {
+    if (player.paused) return;
+    const t = player.currentTime, s = rows.findLastIndex((r) => r && r.start <= t);
+    if (s >= 0 && s !== si) { si = s; draw(); }
+    document.querySelectorAll(".s.on .w").forEach((w) => w.classList.toggle("now", +w.dataset.ws <= t && t < +w.dataset.we + 0.05));
+    requestAnimationFrame(tick);
+  };
+  tick();
+};
+
+// ---- Sửa cụm ----
+const openEditor = () => { $("editor").classList.add("open"); $("src").value = blocks[bi].raw; $("src").focus(); };
+const closeEditor = () => { $("editor").classList.remove("open"); $("src").blur(); };
+const saveBlock = async () => {
+  const id = blocks[bi].id;
+  try {
+    await api(`/api/script?id=${encodeURIComponent(vid)}&block=${id}`, { method: "POST", body: $("src").value });
+    blocks = parse(await fetch(`/videos/${vid}/script.md${bust()}`).then((r) => r.text()));
+    bi = Math.max(0, blocks.findIndex((b) => b.id === id));
+    si = Math.min(si, Math.max(0, blocks[bi].sents.length - 1));
+    status(`Đã lưu ${id} vào script.md.`);
+    draw();
+  } catch (e) { status(`Lưu lỗi: ${e.message}`, "err"); }
+};
+$("editBtn").onclick = (e) => { e.currentTarget.blur(); $("editor").classList.contains("open") ? closeEditor() : openEditor(); };
+$("saveBtn").onclick = saveBlock;
+$("src").addEventListener("keydown", (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "s") { e.preventDefault(); saveBlock(); }
+  else if (e.key === "Escape") closeEditor();
+});
+
+// ---- Phím ----
+addEventListener("keydown", (e) => {
+  if (/SELECT|TEXTAREA/.test(e.target.tagName) || !blocks.length || e.metaKey || e.ctrlKey) return;
+  const k = e.key;
+  if (k === " ") toggle();
+  else if (recorder && (k === "ArrowDown" || k === "Enter")) { if (go(1)) mark(); }
+  else if (recorder && k === "ArrowUp") {
+    // Đọc lại câu đang đọc; bấm tiếp ngay (chưa kịp nói) thì lùi thêm một câu, sửa mốc vừa đặt.
+    const last = marks.at(-1);
+    if ((performance.now() - t0) / 1000 - last.t < 1.2) { if (go(-1)) Object.assign(last, { c: clip(), text: blocks[bi].sents[si] }); }
+    else mark();
+  }
+  else if (recorder && k === "Escape") stopRec(false).then(() => status("Đã bỏ lượt thu."));
+  else if (recorder) return;
+  else if (k === "ArrowDown") go(1);
+  else if (k === "ArrowUp") go(-1);
+  else if (k === "p" || k === "P") play();
+  else if (k === "b" || k === "B") playBlock();
+  else if (k === "e" || k === "E") openEditor();
+  else return;
+  e.preventDefault();
+});
+$("recBtn").onclick = (e) => { e.currentTarget.blur(); toggle(); };
+$("blocks").onclick = (e) => { const b = e.target.closest("[data-b]"); if (b && !recorder) { bi = +b.dataset.b; si = 0; draw(); } };
+$("list").onclick = async (e) => {
+  const keep = e.target.closest("[data-keep]");
+  if (keep) {
+    const c = keep.dataset.keep, text = blocks[bi].sents[+c.slice(4) - 1];
+    await api(`/api/rec/label?id=${encodeURIComponent(vid)}`, { method: "POST", body: JSON.stringify({ clip: c, text }) });
+    rec[c].text = text;
+    draw();
+    if (full(bi)) build([blocks[bi]]);
+    return;
+  }
+  const s = e.target.closest("[data-s]");
+  if (s && !recorder) { si = +s.dataset.s; draw(); }
+};
+
+// ---- Nạp video ----
+const load = async (id, c) => {
+  vid = id;
+  const src = await fetch(`/videos/${id}/script.md`).then((x) => (x.ok ? x.text() : ""));
+  [rec] = await Promise.all([api(`/api/rec?id=${encodeURIComponent(id)}`), loadVo()]);
+  blocks = parse(src);
+  $("built").innerHTML = "";
+  if (!blocks.length) { $("cur").textContent = "script.md chưa có cụm nào (marker block:Bxx)."; $("list").innerHTML = $("blocks").innerHTML = ""; return; }
+  bi = Math.max(0, blocks.findIndex((b) => c?.startsWith(b.id)));
+  si = c?.length > 4 && blocks[bi].id === c.slice(0, 3) ? Math.min(+c.slice(4) - 1, Math.max(0, blocks[bi].sents.length - 1)) : 0;
+  status(`${Object.keys(rec).length} câu đã thu trước đó.`);
+  draw();
+};
+
+fetch("/api/videos").then((r) => r.json()).then((list) => {
+  list = list.filter((v) => v.docs.includes("script.md"));
+  const h = new URLSearchParams(location.hash.slice(1));
+  const id = list.some((v) => v.id === h.get("v")) ? h.get("v") : list[0]?.id;
+  $("video").innerHTML = list.map((v) => `<option value="${esc(v.id)}"${v.id === id ? " selected" : ""}>${esc(v.id.split("/")[1].slice(0, 4))} · ${esc(v.title)}</option>`).join("");
+  $("video").onchange = () => load($("video").value);
+  if (id) load(id, h.get("c"));
+});
+</script>
+</body>
+</html>
