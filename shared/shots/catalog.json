@@ -220,6 +220,66 @@
     "end": "Giữ phong thư đã khép trên nền kem với con tem đỏ gạch."
   },
   {
+    "id": "intro-paper-floor",
+    "cat": "Intro",
+    "name": "Thanh sàn giấy",
+    "one": "Thanh sàn nâng nấc, khung đỏ bao nhóm áp dụng.",
+    "component": "PaperFloor",
+    "use": "Collage 2D nền xanh để minh họa một mức sàn (lương tối thiểu, giá sàn) nâng qua các năm và chỉ áp dụng cho một nhóm; nhóm ngoài khung đứng mờ (lao động không hợp đồng).",
+    "props": "data?: {title? ('' = ẩn), steps?: string[] (2–4 nhãn mức, mặc định '4,96 triệu' → '5,70 triệu'), covered?: number (người trong khung, mặc định 5), outside?: number (người ngoài khung, mặc định 2, 0 = không có)}",
+    "end": "Thanh sàn ở nấc cuối với nhãn mức cuối, khung đỏ bao nhóm trên sàn, nhóm ngoài khung đứng mờ dưới đất."
+  },
+  {
+    "id": "intro-coin-stacks",
+    "cat": "Intro",
+    "name": "Hai chồng xu",
+    "one": "Chồng lương cao dần, vượt mốc thì đổi đỏ.",
+    "component": "CoinStacks",
+    "use": "Collage 2D nền xanh để giải thích lợi ích biên và chi phí biên: một người mang về X đồng, lương tăng từng nấc; còn thấp hơn thì người đứng yên, vượt qua thì phần vượt đỏ lên và người mờ đi.",
+    "props": "data?: {title? ('' = ẩn), earn?: number (số xu mang về, mặc định 8), wages?: number[] (1–3 nấc lương tính bằng xu, mặc định [6,7,9]), earnLabel? ('Mang về'), wageLabel? ('Lương')}",
+    "end": "Chồng lương ở nấc cuối; nếu vượt chồng mang về thì phần vượt đỏ và người giấy mờ, tụt nhẹ."
+  },
+  {
+    "id": "intro-money-pipes",
+    "cat": "Intro",
+    "name": "Túi tiền chia ống",
+    "one": "Túi tiền mọc ống, tiền chảy dày mỏng.",
+    "component": "MoneyPipes",
+    "use": "Collage 2D nền đỏ để cho thấy một khoản tiền chia vào 2–5 ngả với độ lớn khác nhau (chi phí tăng lương đi đâu, ngân sách chia cho ai). Dùng lại nhiều lần với focus để làm sáng từng ngả khi lời đọc tới.",
+    "props": "data?: {title? ('' = ẩn), items?: {label, weight: 0–1, icon?: url ảnh}[] (mặc định Giá, Lãi, Giờ làm, Cho nghỉ, Phi chính thức), focus?: number (chỉ số ống làm sáng, các ống khác mờ đi), source?: url ảnh túi tiền}",
+    "end": "Các ống đang chảy (dòng tiền chạy liên tục), ống focus sáng và nảy, ống khác mờ."
+  },
+  {
+    "id": "intro-control-ghost",
+    "cat": "Intro",
+    "name": "Hai bờ sông",
+    "one": "Bản mờ của nhóm đối chứng làm mốc so sánh.",
+    "component": "ControlGhost",
+    "use": "Collage 2D nền đỏ để giải thích thí nghiệm tự nhiên, so sánh khác biệt kép: nhóm đối chứng thay đổi, bản mờ đặt sang nhóm được tác động thay đổi theo đúng chừng đó, phần lệch giữa cột thật và bản mờ là tác động.",
+    "props": "data?: {title? ('' = ẩn), control?: {label, before, after} (mặc định Pennsylvania 23,3 → 21,2), treated?: {label, before, after} (New Jersey 20,4 → 21), diffLabel? (mặc định tự tính '+2,7')}",
+    "end": "Cột đối chứng đã tụt, bản mờ nét đứt cạnh cột thật, phần cột thật cao hơn bản mờ sáng vàng, nhãn chênh lệch trên cột."
+  },
+  {
+    "id": "intro-floor-bunching",
+    "cat": "Intro",
+    "name": "Sàn dồn việc làm",
+    "one": "Khối dưới sàn bay lên cột ngay trên sàn.",
+    "component": "FloorBunching",
+    "use": "Collage 2D nền xanh để giải thích phương pháp đếm dồn (bunching): việc làm dưới mức sàn mới biến mất và xuất hiện lại ngay trên sàn; hai bộ đếm Mất/Thêm chạy cùng lúc.",
+    "props": "data?: {title? ('' = ẩn), bins?: number[] (số khối mỗi cột từ lương thấp tới cao, mặc định [3,4,5,6,5,4,3,2]), floor?: number (chỉ số cột đầu tiên trên sàn, mặc định 3), lostLabel? ('Mất'), gainLabel? ('Thêm')}",
+    "end": "Thanh sàn đỏ đứng giữa, các cột dưới sàn trống, hai cột ngay trên sàn cao lên với khối vàng, bộ đếm Mất và Thêm bằng nhau."
+  },
+  {
+    "id": "intro-paper-cast",
+    "cat": "Intro",
+    "name": "Đám người giấy",
+    "one": "Người giấy nhiều dạng bật lên, đổi tư thế.",
+    "component": "PaperCast",
+    "use": "Collage 2D nền xanh để giới thiệu nhiều nhóm người (người lao động, chủ quán, khách) hoặc làm bảng mẫu chọn dạng và tư thế nhân vật giấy. Mặc định là bảng mẫu 7 dạng + 11 tư thế có nhãn.",
+    "props": "data?: {title? ('' = ẩn), people?: {kind?: 'nam'|'nu'|'tre-em'|'nguoi-gia'|'cong-nhan'|'dau-bep'|'nhan-vien', pose?: 'idle'|'point'|'wave'|'hold'|'walk'|'run'|'cheer'|'sad'|'shrug'|'think'|'nod', color?, hat?: boolean (nón lá), label?}[] (tối đa 18, 6 người một hàng)}",
+    "end": "Mọi người đứng thành hàng ở tư thế riêng, tư thế có vòng lặp (vẫy, chạy, reo, gật) tiếp tục chuyển động."
+  },
+  {
     "id": "neon-spread",
     "cat": "Neon",
     "name": "Hai đường tách đôi",

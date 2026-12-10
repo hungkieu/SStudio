@@ -8,6 +8,13 @@
   - [ ] Đọc Bảng 3 và mục khảo sát trong bản gốc Card & Krueger 1994 (K05, K06, cụm B07, B08). 10/12: NBER vẫn bảo trì, chưa đọc được. Lời đã làm tròn (23 → 21, 20 → 21, +13%) nên sai lệch nhỏ ở số lẻ không đổi lời
 - [ ] P2: nguồn cho độc quyền mua lao động (K08); năm cải cách trong bài của Nose (K16), không xác nhận được thì thay bằng ví dụ nước ngoài
 - [ ] Tạo 12 ảnh cắt giấy mới bằng ChatGPT (`shared/assets/img/PROMPTS.md`, mục "Bộ video 0007"), lưu vào `shared/assets/img/`, agent thêm vào catalog: quan-com, dia-com, ket-tien, cua-hang-an-nhanh, song-hai-bo, xuong-may, thung-hang, hop-ca, dao-nhiet-doi, phong-bi-luong, cua-hang-dong-cua, can-thang-bang
+- [x] Shot dựng sẵn cho video (10/12, `shared/shots`, Collage 2D, chưa có ảnh mới vẫn chạy):
+  - `intro-paper-floor` thanh sàn + khung đỏ: B02, B10 (cuối), B15
+  - `intro-coin-stacks` hai chồng xu: B03
+  - `intro-money-pipes` năm ống, `focus` làm sáng từng ống: B05, B06, B12–B15, B17
+  - `intro-control-ghost` hai bờ sông, bản mờ làm mốc: B04, B07, B08 (số mặc định là Bảng 3 qua nguồn thứ cấp, chưa đối chiếu gốc)
+  - `intro-floor-bunching` sàn dồn việc làm: B11
+  - Có sẵn dùng lại: `intro-paper-scale` cái cân (B04, B09)
 - [ ] Lời, audio (chủ kênh tự thu)
 - [ ] Phân nhịp hình, dựng
 - [ ] Xuất và kiểm (ffprobe, loudness)

@@ -21,6 +21,12 @@ import { PaperScale } from "./intro/PaperScale";
 import { PaperSieve } from "./intro/PaperSieve";
 import { PullPin } from "./intro/PullPin";
 import { TimelineFold } from "./intro/TimelineFold";
+import { CoinStacks } from "./intro/CoinStacks";
+import { ControlGhost } from "./intro/ControlGhost";
+import { FloorBunching } from "./intro/FloorBunching";
+import { MoneyPipes } from "./intro/MoneyPipes";
+import { PaperCast } from "./intro/PaperCast";
+import { PaperFloor } from "./intro/PaperFloor";
 import { MapHatch, MapHatchChina } from "./map/MapHatch";
 import { NeonCamFocus } from "./neon/NeonCamFocus";
 import { NeonCamTrack } from "./neon/NeonCamTrack";
@@ -33,6 +39,7 @@ export { BarChart, CabinetReveal, CandleChart, DonutChart, LineChart, MapHatch, 
 export { CityPopUp, CityTrain, ClueAssembly, MapPin, NewspaperTear, PaperScale, TimelineFold };
 export { CityFold, CityLights, CityRain };
 export { FinePrint, HouseShadow, PaperBreakdown, PaperSieve, PullPin };
+export { CoinStacks, ControlGhost, FloorBunching, MoneyPipes, PaperCast, PaperFloor };
 export { NeonCamFocus, NeonCamTrack, NeonCamZoom, NeonHeadlines, NeonHub, NeonSpread };
 export type { Candle } from "./chart/CandleChart";
 export type { MapHatchData } from "./map/MapHatch";
@@ -61,6 +68,12 @@ export const components: Record<string, React.ComponentType> = {
   "intro-city-rain": CityRain,
   "intro-city-lights": CityLights,
   "intro-city-fold": CityFold,
+  "intro-paper-floor": PaperFloor,
+  "intro-coin-stacks": CoinStacks,
+  "intro-money-pipes": MoneyPipes,
+  "intro-control-ghost": ControlGhost,
+  "intro-floor-bunching": FloorBunching,
+  "intro-paper-cast": PaperCast,
   "neon-spread": NeonSpread,
   "neon-hub": NeonHub,
   "neon-headlines": NeonHeadlines,

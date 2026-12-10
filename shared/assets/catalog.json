@@ -755,15 +755,17 @@
   "kind": "code",
   "cat": "Vẽ bằng code",
   "name": "Nhân vật giấy",
-  "one": "Người cắt giấy idle, nón lá tuỳ chọn, các tư thế chỉ, vẫy, cầm, đi",
+  "one": "Người cắt giấy 7 dạng, 11 tư thế, tay hai đốt",
   "file": "shared/shots/intro/paperPerson.tsx",
   "size": "SVG, cao tuỳ chỉnh",
   "source": "Tự vẽ bằng code",
   "license": "Tự tạo",
   "used": [
-   "0001"
+   "0001",
+   "0005",
+   "0007"
   ],
-  "notes": "<PaperPerson color pose hat flip seed blend height />. seed lệch pha idle; blend 0..1 trộn từ idle sang tư thế đích (dùng useTween để giơ tay mượt). Đi ngang: Walk trong scenes.tsx của 0001."
+  "notes": "<PaperPerson kind pose color hat flip seed blend height />. kind: nam, nu, tre-em, nguoi-gia (chống gậy khi đứng/đi), cong-nhan, dau-bep, nhan-vien. pose: idle, point, wave, hold, walk, run, cheer, sad, shrug, think, nod. hat = nón lá. seed lệch pha idle; blend 0..1 trộn từ idle sang tư thế đích (dùng useTween để đổi tư thế mượt). Bảng mẫu: shot intro-paper-cast. Đi ngang: Walk trong scenes.tsx của 0001."
  },
  {
   "id": "chart-truc-camera",
