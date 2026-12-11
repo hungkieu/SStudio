@@ -51,7 +51,7 @@ export const PaperFloor = ({ data = {} }: Props) => {
     <CollageStage len={hold} primary={collage.blue}>
       <CollageBoard name="Thanh sàn lương" primary={collage.blue}>
         {data.title === "" ? null : <CollageTitle>{data.title ?? "Mức sàn nâng từng nấc"}</CollageTitle>}
-        <div style={{ ...box(60, 300, 960, 700), display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 36, paddingBottom: 40, boxSizing: "border-box" }}>
+        <div style={{ ...box(60, data.title === "" ? 100 : 300, 960, 700), display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 36, paddingBottom: 40, boxSizing: "border-box" }}>
           <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: 10, padding: "36px 28px 28px" }}>
             <div
               style={{

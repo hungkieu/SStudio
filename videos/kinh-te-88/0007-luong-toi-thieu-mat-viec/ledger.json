@@ -12,7 +12,8 @@
         "+7,2% bình quân"
       ],
       "assumptions_and_limits": [
-        "Chưa đọc văn bản nghị định gốc"
+        "Chưa đọc văn bản nghị định gốc",
+        "10/12 bỏ B02 theo yêu cầu chủ kênh: lời chỉ còn mức vùng I (năm triệu ba) ở B03; vùng IV, +350.000, 7,2% không đọc"
       ],
       "sources": [
         "S01",
@@ -20,13 +21,13 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B02"
+        "B03"
       ],
       "checks": [
         {
           "before": {
-            "text": "năm triệu ba trăm mười nghìn một tháng",
-            "block_id": "B02"
+            "text": "Trả năm triệu ba, đúng lương tối thiểu năm nay",
+            "block_id": "B03"
           }
         }
       ]
@@ -44,7 +45,8 @@
       ],
       "assumptions_and_limits": [
         "Bình quân 7,8% lấy từ phương án của Hội đồng; mức 4 vùng trong nghị định trùng phương án",
-        "Lời dùng \"năm nay/năm sau\": nếu đăng sau 1/1/2027 phải sửa"
+        "Lời dùng \"năm nay/năm sau\": nếu đăng sau 1/1/2027 phải sửa",
+        "10/12 bỏ B02: số Nghị định 399 và mức bình quân 7,8% không còn trong lời; B01 nói \"theo nghị định mới\", B03 nói mức năm sau"
       ],
       "sources": [
         "S03",
@@ -54,7 +56,7 @@
       "priority": "CORE",
       "locations": [
         "B01",
-        "B02"
+        "B03"
       ],
       "checks": [
         {
@@ -65,14 +67,8 @@
         },
         {
           "before": {
-            "text": "theo Nghị định ba trăm chín mươi chín, mức này lên năm triệu bảy trăm nghìn",
-            "block_id": "B02"
-          }
-        },
-        {
-          "before": {
-            "text": "Bình quân các vùng tăng khoảng bảy phẩy tám phần trăm",
-            "block_id": "B02"
+            "text": "Trả năm triệu bảy, mức của năm sau",
+            "block_id": "B03"
           }
         }
       ]
@@ -89,16 +85,9 @@
       ],
       "priority": "CORE",
       "locations": [
-        "B02",
         "B15"
       ],
       "checks": [
-        {
-          "before": {
-            "text": "mức sàn này chỉ áp dụng cho người có hợp đồng lao động",
-            "block_id": "B02"
-          }
-        },
         {
           "before": {
             "text": "Lương tối thiểu chỉ áp dụng cho người có hợp đồng lao động",

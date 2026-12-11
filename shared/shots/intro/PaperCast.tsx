@@ -31,7 +31,7 @@ export const PaperCast = ({ data = {} }: Props) => {
     <CollageStage len={HOLD_AT} primary={collage.blue}>
       <CollageBoard name="Đám người giấy" primary={collage.blue}>
         {data.title === "" ? null : <CollageTitle>{data.title ?? "Nhân vật giấy"}</CollageTitle>}
-        <div style={{ ...box(60, 260, 960, 780), display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 20 }}>
+        <div style={{ ...box(60, 260, 960, 780), display: "flex", flexDirection: "column", justifyContent: data.title === "" ? "center" : "flex-end", gap: 20 }}>
           {rows.map((row, r) => (
             <div key={r} style={{ display: "flex", gap: 12, alignItems: "flex-end" }}>
               {row.map((p, i) => {

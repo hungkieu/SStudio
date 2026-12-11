@@ -1,16 +1,19 @@
 // Ghép audio từ một dự án MCP Studio (F5-TTS trên Windows) thành assets/vo/Bxx.m4a và assets/vo.json của video.
 //   ssh -f -N -L 127.0.0.1:8765:127.0.0.1:8765 admin@192.168.2.105     (mở đường hầm tới MCP Studio)
-//   node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...] [gap=0.45]
+//   node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...] [gap=0.45] [tempo=1]
+// tempo: tăng nhịp cả cụm khi ghép (atempo, giữ cao độ), mốc trong vo.json chia theo; dùng khi giọng F5 nghe chậm (0007: tempo=1.3).
 // Clip đặt tên "Bxx-ii" (cụm-câu). Câu trong một cụm nối nhau, cách `gap` giây lặng. vo.json: [{ block, i, text, start, dur }], start tính trong file của cụm.
 // Nhiều dự án: cụm có trong dự án sau thay cả cụm của dự án trước (MCP Studio không xoá được clip thường, viết lại cụm thì tạo dự án riêng).
+// Bỏ cả một cụm: xoá cụm khỏi script.md, lần ghép sau tự bỏ qua.
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [dir, ...rest] = process.argv.slice(2);
 const pids = rest.filter((a) => /^[0-9a-f]{32}$/.test(a));
 if (!dir || !pids.length) throw new Error("Cách dùng: node scripts/vo-mcp.mjs videos/<kênh>/NNNN-<slug> <project_id> [project_id ...] [gap]");
-const gap = Number(rest.find((a) => !pids.includes(a)) ?? 0.45);
+const tempo = Number(rest.find((a) => a.startsWith("tempo="))?.slice(6) ?? 1);
+const gap = Number(rest.find((a) => !pids.includes(a) && !a.startsWith("tempo=")) ?? 0.45);
 const API = "http://127.0.0.1:8765/api/f5/projects";
 const tmp = join(dir, "out/vo-clips");
 const voDir = join(dir, "assets/vo");
@@ -44,6 +47,9 @@ for (const pid of pids) {
   for (const c of JSON.parse(await get(`${API}/${pid}`)).clips.filter((c) => /^B\d+-\d+$/.test(c.title))) (own[c.title.slice(0, 3)] ??= []).push({ ...c, pid });
   Object.assign(byBlock, own);
 }
+// Cụm đã bỏ khỏi script.md (MCP Studio không xoá được clip thường) thì không ghép.
+const kept = new Set([...readFileSync(join(dir, "script.md"), "utf8").matchAll(/<!-- block:(B\d+) -->/g)].map((m) => m[1]));
+for (const b of Object.keys(byBlock)) if (!kept.has(b)) { console.log(`Bỏ qua ${b}: không còn trong script.md`); delete byBlock[b]; }
 const clips = Object.values(byBlock).flat().sort((a, b) => a.title.localeCompare(b.title));
 const notReady = clips.filter((c) => c.status !== "ready");
 if (notReady.length) throw new Error(`Còn ${notReady.length} clip chưa xong: ${notReady.slice(0, 5).map((c) => `${c.title} (${c.status})`).join(", ")}`);
@@ -59,14 +65,14 @@ for (const block of [...new Set(clips.map((c) => c.title.slice(0, 3)))]) {
     fmt = wavInfo(buf);
     if (list.length) { list.push("file 'gap.wav'"); t += gap; }
     list.push(`file '${c.title}.wav'`);
-    vo.push({ block, i: Number(c.title.slice(4)), text: c.text, start: +t.toFixed(3), dur: +fmt.dur.toFixed(3) });
+    vo.push({ block, i: Number(c.title.slice(4)), text: c.text, start: +(t / tempo).toFixed(3), dur: +(fmt.dur / tempo).toFixed(3) });
     t += fmt.dur;
   }
   // Khoảng lặng cùng tần số mẫu, số kênh với clip để concat không đổi định dạng giữa chừng.
   ffmpeg("-f", "lavfi", "-i", `anullsrc=r=${fmt.rate}:cl=${fmt.ch === 1 ? "mono" : "stereo"}`, "-t", String(gap), "-c:a", "pcm_s16le", join(tmp, "gap.wav"));
   writeFileSync(join(tmp, `${block}.txt`), list.join("\n") + "\n");
-  ffmpeg("-f", "concat", "-safe", "0", "-i", join(tmp, `${block}.txt`), "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-f", "mp4", join(voDir, `${block}.m4a`));
-  console.log(`${block}: ${list.filter((l) => !l.includes("gap")).length} câu, ${(t / 60).toFixed(2)} phút`);
+  ffmpeg("-f", "concat", "-safe", "0", "-i", join(tmp, `${block}.txt`), ...(tempo === 1 ? [] : ["-af", `atempo=${tempo}`]), "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-f", "mp4", join(voDir, `${block}.m4a`));
+  console.log(`${block}: ${list.filter((l) => !l.includes("gap")).length} câu, ${(t / tempo / 60).toFixed(2)} phút`);
 }
 writeFileSync(join(dir, "assets/vo.json"), JSON.stringify(vo, null, 1) + "\n");
 const total = Object.values(Object.groupBy(vo, (v) => v.block)).reduce((s, b) => s + b.at(-1).start + b.at(-1).dur, 0);

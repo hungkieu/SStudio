@@ -1,38 +1,27 @@
 # Kịch bản — Tăng lương cho người lương thấp có hại chính họ?
 
-*YouTube 16:9 · dữ liệu chốt ngày 10/12/2026 · chủ kênh tự thu giọng · mốc thời gian ước tính ở 180 đơn vị/phút, chốt khi có audio*
+*YouTube 16:9 · dữ liệu chốt ngày 10/12/2026 · giọng clone F5-TTS của chủ kênh · mốc thời gian theo audio F5 (tốc độ 1,2, ghép tăng nhịp 1,3, thêm 1 giây lặng cuối mỗi cụm)*
 
 *Hình: ít chữ, để chuyển động giải thích. Mỗi cụm chỉ hiện con số chính. Ảnh cắt giấy có sẵn ghi tên file; ảnh **mới** cần tạo bằng ChatGPT theo `shared/assets/img/PROMPTS.md` (mục "Bộ video 0007").*
 
 <!-- block:B01 -->
-## B01 · 0:00–0:32 · Quán cơm năm người
+## B01 · 0:00–0:26 · Quán cơm năm người
 
 - **Lời:** Một quán cơm có năm người làm. Ai cũng nhận đúng lương tối thiểu.
   Từ ngày một tháng một năm sau, theo nghị định mới, mỗi người được thêm ba trăm chín mươi nghìn một tháng. Cộng lại, chủ quán phải tìm thêm gần hai triệu mỗi tháng.
   Tiền đó lấy ở đâu? Tăng giá đĩa cơm? Bớt lãi? Hay cho một người nghỉ?
   Nếu là cách cuối, thì chính sách giúp người lương thấp lại làm chính họ mất việc.
-  Năm phút đầu, mình trả lời ngắn gọn. Phần sau là bằng chứng, cho ai muốn đào sâu.
+  Mấy phút đầu, mình trả lời ngắn gọn. Phần sau là bằng chứng, cho ai muốn đào sâu.
 - **Hình:** Quán cơm (**mới** `quan-com.png`), năm người giấy (`paper-person`) bước ra đứng trước quán. Mỗi người nhận một đồng xu rơi xuống (`tien-xu.png`). Năm đồng xu hút về quầy, gom thành túi tiền (`tui-tien.png`) phình to. Theo ba câu hỏi, ba đường chỉ hiện lần lượt từ túi tiền: đĩa cơm (**mới** `dia-com.png`) nảy lên, két tiền (**mới** `ket-tien.png`) đóng bớt lại, một người giấy nhạt dần và trượt khỏi hàng. Câu cuối: người đó trượt về chỗ cũ, khung hình tách thành hai cánh cửa, cửa trái mở trước.
 - **Chữ:** "+390.000 đ/người/tháng (từ 1/1/2027)" (khi đồng xu rơi), "≈ 2 triệu/tháng" (trên túi tiền).
 - **Âm thanh:** Tiếng đĩa chạm bàn mở đầu. Tiếng xu leng keng khi gom vào túi.
 
-<!-- block:B02 -->
-## B02 · 0:32–1:06 · Lương tối thiểu vùng là gì
-
-- **Lời:** Lương tối thiểu vùng là mức thấp nhất doanh nghiệp được phép trả cho người lao động, làm việc đơn giản nhất, đủ giờ trong tháng.
-  Ở vùng một, năm nay là năm triệu ba trăm mười nghìn một tháng. Từ năm sau, theo Nghị định ba trăm chín mươi chín, mức này lên năm triệu bảy trăm nghìn. Bình quân các vùng tăng khoảng bảy phẩy tám phần trăm.
-  Khi thương lượng, công đoàn muốn tăng nhiều hơn. Doanh nghiệp muốn tăng ít hơn, vì sợ doanh nghiệp nhỏ không gánh nổi.
-  Và nhớ giúp mình một điều: mức sàn này chỉ áp dụng cho người có hợp đồng lao động.
-- **Hình:** Một thanh sàn giấy nằm ngang dưới chân năm người giấy. Thanh nâng lên một nấc, người giấy nhích lên theo. Thanh nâng thêm nấc nữa (nghị định mới, 2027). Hai bàn tay giấy kéo một sợi dây, nút thắt trượt qua lại rồi dừng ở giữa. Câu cuối: một khung viền đỏ hạ xuống bao quanh năm người; bên ngoài khung, vài người giấy khác đứng mờ, thanh sàn không chạm tới họ.
-- **Chữ:** "5,31 triệu" → "5,70 triệu (2027)".
-- **Âm thanh:** Tiếng "cạch" khi thanh sàn nâng nấc.
-
 <!-- block:B03 -->
-## B03 · 1:06–1:49 · Nỗi lo của sách giáo khoa
+## B03 · 0:26–1:01 · Nỗi lo của sách giáo khoa
 
 - **Lời:** Vì sao lại sợ mất việc? Lập luận rất gọn.
   Chủ quán chỉ thuê một người khi người đó mang về nhiều tiền hơn số lương phải trả.
-  Giả sử người phục vụ thứ năm làm ca vắng, mỗi tháng chỉ mang về khoảng năm triệu rưỡi. Trả năm triệu ba thì chủ vẫn lời. Trả năm triệu bảy thì chủ lỗ. Theo lập luận này, người đó sẽ bị cho nghỉ.
+  Giả sử người phục vụ thứ năm làm ca vắng, mỗi tháng chỉ mang về khoảng năm triệu rưỡi. Trả năm triệu ba, đúng lương tối thiểu năm nay, thì chủ vẫn lời. Trả năm triệu bảy, mức của năm sau, thì chủ lỗ. Theo lập luận này, người đó sẽ bị cho nghỉ.
   Nhân lên cả nền kinh tế: lương sàn càng cao, chủ càng thuê ít. Người muốn đi làm thì nhiều, chỗ làm thì ít đi.
   Sách kinh tế năm nhất dạy đúng như vậy. Nhưng lập luận này ngầm cho rằng chủ không tự quyết được mức lương. Lát nữa mình sẽ quay lại giả định đó.
 - **Hình:** Người phục vụ thứ năm đứng giữa hai chồng xu: bên trái là tiền người đó mang về, bên phải là lương. Chồng lương cao lên một nấc: vẫn thấp hơn, người giấy gật đầu. Cao thêm một nấc: vượt qua, chồng xu đổ về phía chủ, người giấy nhạt đi. Camera lùi ra, quán cơm thu nhỏ thành một chấm giữa thành phố giấy (`nen-kinh-te.png`). Hai dòng người chuyển động: dòng người đi tìm việc dày lên, số cửa mở ra đón người thưa đi; giữa hai dòng là những người đứng chờ. Câu cuối: một dấu sao nhỏ ghim lên chủ quán, giữ ở góc màn hình đến B10.
@@ -40,7 +29,7 @@
 - **Âm thanh:** Tiếng xu đổ khi chồng lương vượt qua.
 
 <!-- block:B04 -->
-## B04 · 1:49–2:39 · Câu trả lời ngắn
+## B04 · 1:01–1:40 · Câu trả lời ngắn
 
 - **Lời:** Vậy ngoài đời có mất việc không?
   Năm một nghìn chín trăm chín mươi hai, ở Mỹ, bang New Jersey tăng lương tối thiểu gần một phần năm. Bang Pennsylvania bên kia sông thì giữ nguyên. Hai nhà kinh tế David Card và Alan Krueger đếm nhân viên ở hơn bốn trăm cửa hàng đồ ăn nhanh hai bên, trước và sau.
@@ -52,7 +41,7 @@
 - **Âm thanh:** Một nốt nhạc ngắn khi người thêm bước vào hàng bờ trái.
 
 <!-- block:B05 -->
-## B05 · 2:39–3:21 · Tiền đi đâu
+## B05 · 1:40–2:14 · Tiền đi đâu
 
 - **Lời:** Không cho người nghỉ, thì gần hai triệu đó đi đâu? Có năm đường.
   Một, tăng giá. Quán bán khoảng một trăm năm mươi đĩa một ngày, tính ra gần bốn nghìn đĩa một tháng. Mỗi đĩa thêm năm trăm đồng là đủ. Khách gần như không để ý.
@@ -66,7 +55,7 @@
 - **Âm thanh:** Tiếng "tách" nhỏ mỗi khi một ống hiện.
 
 <!-- block:B06 -->
-## B06 · 3:21–4:09 · Ai chịu thiệt — câu trả lời ngắn
+## B06 · 2:14–2:51 · Ai chịu thiệt — câu trả lời ngắn
 
 - **Lời:** Nhưng đường thứ tư và thứ năm vẫn có. Chúng rộng ra trong ba trường hợp.
   Một, khi lương sàn tăng quá cao so với lương mọi người đang thực nhận.
@@ -79,7 +68,7 @@
 - **Âm thanh:** Nhạc chuyển chương sau lời mời.
 
 <!-- block:B07 -->
-## B07 · 4:09–4:58 · Thí nghiệm hai bờ sông
+## B07 · 2:51–3:29 · Thí nghiệm hai bờ sông
 
 - **Lời:** Quay lại năm một nghìn chín trăm chín mươi hai. Vì sao thí nghiệm này hay?
   Nếu chỉ so trước và sau ở một bang, ta không biết việc làm thay đổi vì lương, hay vì kinh tế đang lên xuống.
@@ -92,7 +81,7 @@
 - **Âm thanh:** Tiếng chuông điện thoại cũ hai lần.
 
 <!-- block:B08 -->
-## B08 · 4:58–5:32 · Kết quả bất ngờ
+## B08 · 3:29–3:55 · Kết quả bất ngờ
 
 - **Lời:** Trước khi tăng lương, mỗi cửa hàng ở Pennsylvania có khoảng hai mươi ba người, tính quy ra làm đủ giờ. Tám tháng sau, còn khoảng hai mươi mốt. Mất hơn hai người.
   New Jersey lẽ ra phải giảm ít nhất chừng đó. Nhưng con số đi từ khoảng hai mươi lên hai mươi mốt. Nhích lên.
@@ -103,7 +92,7 @@
 - **Âm thanh:** Một nốt nhạc ngắn khi cột New Jersey nhô lên.
 
 <!-- block:B09 -->
-## B09 · 5:32–6:04 · Cãi nhau nhiều năm
+## B09 · 3:55–4:20 · Cãi nhau nhiều năm
 
 - **Lời:** Kết quả lạ thì phải bị kiểm. Hai nhà kinh tế khác dùng sổ lương của hai trăm ba mươi cửa hàng, và thấy ngược lại: New Jersey giảm gần năm phần trăm việc làm.
   Card và Krueger đáp bằng dữ liệu lớn hơn, lấy từ hồ sơ bảo hiểm thất nghiệp của chính phủ Mỹ. Kết quả: gần như không có tác động.
@@ -113,7 +102,7 @@
 - **Âm thanh:** Tiếng giấy rơi phịch mỗi lần một tập hồ sơ chạm đĩa cân.
 
 <!-- block:B10 -->
-## B10 · 6:04–7:01 · Khi chủ tự đặt lương
+## B10 · 4:20–5:05 · Khi chủ tự đặt lương
 
 - **Lời:** Nhớ giả định lúc nãy không: chủ không tự quyết được lương.
   Thử nghĩ tới một thị trấn chỉ có một xưởng may. Muốn làm công nhân thì gần như chỉ có chỗ đó. Lúc này xưởng tự đặt lương.
@@ -126,7 +115,7 @@
 - **Âm thanh:** Tiếng cổng xưởng mở khi người mới bước vào.
 
 <!-- block:B11 -->
-## B11 · 7:01–7:50 · Một trăm ba mươi tám lần tăng lương
+## B11 · 5:05–5:42 · Một trăm ba mươi tám lần tăng lương
 
 - **Lời:** Muốn kết luận rộng hơn, cần nhiều hơn một con sông. Năm hai nghìn không trăm mười chín, bốn nhà kinh tế xem lại một trăm ba mươi tám lần các bang ở Mỹ tăng lương tối thiểu, trong gần bốn mươi năm.
   Cách đếm rất gọn. Khi lương sàn tăng, các việc làm trả dưới mức mới phải biến mất. Câu hỏi là chúng mất hẳn, hay chỉ được nâng lương lên ngay trên mức mới?
@@ -137,7 +126,7 @@
 - **Âm thanh:** Tiếng giấy sột soạt khi khối giấy bay qua thanh sàn.
 
 <!-- block:B12 -->
-## B12 · 7:50–8:55 · Đường một: giá
+## B12 · 5:42–6:31 · Đường một: giá
 
 - **Lời:** Giờ đi qua từng đường của khoản tiền. Đường thứ nhất: giá.
   Năm hai nghìn không trăm linh một, Hungary tăng lương tối thiểu khoảng sáu mươi phần trăm. Một cú tăng rất mạnh.
@@ -150,7 +139,7 @@
 - **Âm thanh:** Tiếng sóng biển ngắn khi sang Samoa.
 
 <!-- block:B13 -->
-## B13 · 8:55–9:41 · Đường hai và ba: lãi và giờ làm
+## B13 · 6:31–7:08 · Đường hai và ba: lãi và giờ làm
 
 - **Lời:** Đường thứ hai, chủ bớt lãi, ít gây tranh cãi. Đường thứ ba đáng nói hơn: cắt giờ.
   Năm hai nghìn không trăm mười sáu, thành phố Seattle nâng lương tối thiểu lên mười ba đô một giờ. Tổng giờ làm ở việc lương thấp giảm khoảng sáu đến chín phần trăm. Nhưng người đang làm không mất việc nhiều hơn. Họ bị cắt giờ. Vì lương giờ cao hơn, trung bình mỗi tuần họ vẫn nhận thêm khoảng mười đô. Nghiên cứu này cũng bị phản biện khá nhiều.
@@ -160,7 +149,7 @@
 - **Âm thanh:** Tiếng tích tắc chậm lại.
 
 <!-- block:B14 -->
-## B14 · 9:41–10:22 · Đường bốn: mất chỗ này, có chỗ tốt hơn
+## B14 · 7:08–7:40 · Đường bốn: mất chỗ này, có chỗ tốt hơn
 
 - **Lời:** Đường thứ tư là cho nghỉ hoặc đóng cửa. Nhưng mất một chỗ làm chưa chắc là mất việc.
   Năm hai nghìn không trăm mười lăm, nước Đức lần đầu có lương tối thiểu toàn quốc. Lương người thu nhập thấp tăng, tổng việc làm không giảm. Nhưng bên dưới có một dòng chảy: một số tiệm nhỏ trả lương thấp đóng cửa, người làm ở đó chuyển sang công ty lớn hơn, trả cao hơn.
@@ -171,18 +160,18 @@
 - **Âm thanh:** Tiếng bước chân trên đường nét đứt.
 
 <!-- block:B15 -->
-## B15 · 10:22–11:22 · Đường năm: Việt Nam
+## B15 · 7:40–8:25 · Đường năm: Việt Nam
 
 - **Lời:** Đường thứ năm, và cũng là chuyện của Việt Nam.
   Một nghiên cứu của Quỹ Tiền tệ Quốc tế dùng tổng điều tra doanh nghiệp Việt Nam, xem chuyện gì xảy ra sau một đợt tăng lương tối thiểu bất ngờ. Doanh nghiệp vốn nước ngoài gần như không bị ảnh hưởng. Nhưng doanh nghiệp nhỏ trong nước, nơi lương sàn chạm đúng vào lương thật, thì giảm khoảng mười bốn phần trăm số người làm trong ba năm. Nhiều nơi thu nhỏ lại, chuyển dần sang làm ăn không chính thức.
-  Còn nhớ điều mình nhờ bạn nhớ ở đầu video? Lương tối thiểu chỉ áp dụng cho người có hợp đồng lao động. Mà ở Việt Nam, hơn sáu mươi phần trăm người đi làm là phi chính thức, tính cả làm nông trong hộ gia đình.
+  Vì sao chuyển sang đó lại thoát được lương tối thiểu? Lương tối thiểu chỉ áp dụng cho người có hợp đồng lao động. Mà ở Việt Nam, hơn sáu mươi phần trăm người đi làm là phi chính thức, tính cả làm nông trong hộ gia đình.
   Nên người chịu thiệt ở đây có thể không bị đuổi việc. Họ bị chuyển sang làm không hợp đồng, mất bảo hiểm, hoặc không bao giờ được tuyển chính thức. Và số liệu thất nghiệp không thấy họ.
-- **Hình:** Ống thứ năm sáng, chảy ra ngoài khung. Hai nhà máy giấy cạnh nhau: nhà máy lớn đứng yên, hàng người không đổi; xưởng nhỏ co lại theo chiều ngang, vài người giấy rơi ra. Khung viền đỏ từ B02 quay lại: người rơi ra đứng ngay bên ngoài khung. Camera lùi xa: mười người giấy, sáu người ngoài khung. Một tờ phiếu thống kê (`phieu-khao-sat.png`) quét đèn qua đám đông, chỉ đếm người trong khung.
+- **Hình:** Ống thứ năm sáng, chảy ra ngoài khung. Hai nhà máy giấy cạnh nhau: nhà máy lớn đứng yên, hàng người không đổi; xưởng nhỏ co lại theo chiều ngang, vài người giấy rơi ra. Một khung viền đỏ hạ xuống bao quanh những người có hợp đồng: người rơi ra đứng ngay bên ngoài khung. Camera lùi xa: mười người giấy, sáu người ngoài khung. Một tờ phiếu thống kê (`phieu-khao-sat.png`) quét đèn qua đám đông, chỉ đếm người trong khung.
 - **Chữ:** "−14%" (xưởng nhỏ), "> 60%".
 - **Âm thanh:** Nhạc hạ thấp, để khoảng lặng sau câu cuối.
 
 <!-- block:B16 -->
-## B16 · 11:22–12:05 · Bao nhiêu là quá tay
+## B16 · 8:25–8:57 · Bao nhiêu là quá tay
 
 - **Lời:** Vậy tăng bao nhiêu là quá tay? Giới kinh tế hay so lương tối thiểu với lương trung vị, tức mức ở giữa: một nửa người đi làm nhận ít hơn, một nửa nhận nhiều hơn.
   Ở Hungary, tỉ lệ này nhảy từ khoảng ba mươi lăm lên năm mươi lăm phần trăm, và hàng xuất khẩu bắt đầu cắt người. Ở Việt Nam, theo Tổ chức Lao động Quốc tế, tỉ lệ này khoảng sáu mươi phần trăm.
@@ -192,7 +181,7 @@
 - **Âm thanh:** Nhạc nền đều, không hiệu ứng.
 
 <!-- block:B17 -->
-## B17 · 12:05–12:56 · Vậy có hại chính họ không?
+## B17 · 8:57–9:37 · Vậy có hại chính họ không?
 
 - **Lời:** Quay lại quán cơm năm người. Nhiều khả năng đĩa cơm sẽ đắt thêm vài trăm đồng, chủ bớt lãi một chút, và năm người vẫn ở đó. Nhưng nếu quán nằm cạnh một nhà hàng lớn đang giữ giá rẻ, chuyện có thể khác.
   Vậy tăng lương cho người lương thấp có hại chính họ không? Với mức tăng vừa phải, phần lớn thì không. Nhưng phần lớn không phải tất cả.

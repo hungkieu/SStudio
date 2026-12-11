@@ -52,7 +52,7 @@ export const FloorBunching = ({ data = {} }: Props) => {
     <CollageStage len={hold} primary={collage.blue}>
       <CollageBoard name="Thanh sàn dồn việc làm" primary={collage.blue}>
         {data.title === "" ? null : <CollageTitle>{data.title ?? "Việc dưới sàn đi đâu?"}</CollageTitle>}
-        <div style={{ ...box(78, 300, W, 700), display: "flex", flexDirection: "column", gap: 24 }}>
+        <div style={{ ...box(78, data.title === "" ? 190 : 300, W, 700), display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ display: "flex", gap: GAP }}>
             {count(data.lostLabel ?? "Mất", "−", floor)}
             {count(data.gainLabel ?? "Thêm", "+", n - floor)}

@@ -61,7 +61,7 @@ export const CoinStacks = ({ data = {} }: Props) => {
     <CollageStage len={hold} primary={collage.blue}>
       <CollageBoard name="Hai chồng xu" primary={collage.blue}>
         {data.title === "" ? null : <CollageTitle>{data.title ?? "Thuê thêm người có lời không?"}</CollageTitle>}
-        <div style={{ ...box(60, 300, 960, 700), display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 70, paddingBottom: 40, boxSizing: "border-box" }}>
+        <div style={{ ...box(60, data.title === "" ? 100 : 300, 960, 700), display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 70, paddingBottom: 40, boxSizing: "border-box" }}>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
             <div style={{ display: "flex", flexDirection: "column-reverse", alignItems: "center", paddingTop: 14 }}>
               {Array.from({ length: earn }, (_, i) => {

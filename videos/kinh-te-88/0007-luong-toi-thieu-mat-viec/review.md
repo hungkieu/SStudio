@@ -69,3 +69,9 @@
 - Ảnh mới: 12 ảnh cắt giấy, prompt ở `shared/assets/img/PROMPTS.md` mục "Bộ video 0007".
 - `validate_revision.py` đạt với ledger viết lại mốc theo lời mới (mọi mốc CORE có mặt). Đã đối chiếu nghĩa từng mục CORE khi gọt: không đổi chiều tác động hay mức chắc chắn; chỗ làm tròn ghi ở trên.
 - P1 cũ vẫn mở: K02 (đề xuất 2027, B01, B02), K05–K06 (bảng gốc Card & Krueger, B07, B08).
+
+## Bỏ B02 theo góp ý chủ kênh (10/12)
+
+- Góp ý: B02 không cần, làm mất nhịp kể; B01 sang thẳng B03 hay hơn.
+- Ý mất theo B02 và cách xử lý: mức 5,31 → 5,70 triệu (K01, K02) chuyển vào hai câu so sánh của B03 ("đúng lương tối thiểu năm nay", "mức của năm sau"); "chỉ áp dụng cho người có hợp đồng" (K03) vẫn có ở B15, khung đỏ giới thiệu ở B15. Bỏ hẳn khỏi lời: số Nghị định 399, bình quân 7,8%, định nghĩa "công việc giản đơn, đủ giờ", chuyện công đoàn và doanh nghiệp thương lượng.
+- Giữ mã cụm cũ, không đánh lại số, để audio, ledger và shot không phải đổi tên.

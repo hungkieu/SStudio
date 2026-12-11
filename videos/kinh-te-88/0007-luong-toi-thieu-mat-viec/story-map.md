@@ -19,7 +19,7 @@
 | Cụm | Chức năng | Kiến thức mới, ID | Câu hỏi còn mở |
 |---|---|---|---|
 | B01 | Hook, hứa bản ngắn trong 5 phút | Quán cơm, +390.000 đồng/người (đề xuất 2027). R02 | Ai trả? |
-| B02 | Bối cảnh | Lương tối thiểu vùng, 4 vùng, chỉ ràng buộc hợp đồng. R01, R02 | Vì sao lo mất việc? |
+| ~~B02~~ | Đã bỏ 10/12 | Chủ kênh thấy làm mất nhịp kể, B01 nối thẳng B03. Mức 5,31/5,70 triệu nói gọn trong B03; ý "chỉ áp dụng cho người có hợp đồng" để ở B15 | |
 | B03 | Lập luận sách giáo khoa bằng ví dụ người phục vụ thứ năm | R03 | Ngoài đời có mất không? |
 | B04 | Câu trả lời ngắn | NJ–PA tóm tắt, Nobel, "tác động tiêu cực nhỏ". R05, R08 | Không mất việc thì tiền đi đâu? |
 | B05 | Năm lối, có phép tính 500 đồng/đĩa | Hungary 3/4, cắt giờ ở Seattle và Việt Nam. R10, R12, R15 | Ai trả giá? |

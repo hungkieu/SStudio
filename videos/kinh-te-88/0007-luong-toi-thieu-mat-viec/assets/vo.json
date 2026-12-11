@@ -1,0 +1,1276 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Một quán cơm có năm người làm.",
+  "start": 0,
+  "dur": 1.458
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Ai cũng nhận đúng lương tối thiểu.",
+  "start": 1.804,
+  "dur": 1.54
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Từ ngày một tháng một năm sau, theo nghị định mới, mỗi người được thêm ba trăm chín mươi nghìn một tháng.",
+  "start": 3.69,
+  "dur": 5.085
+ },
+ {
+  "block": "B01",
+  "i": 4,
+  "text": "Cộng lại, chủ quán phải tìm thêm gần hai triệu mỗi tháng.",
+  "start": 9.121,
+  "dur": 2.804
+ },
+ {
+  "block": "B01",
+  "i": 5,
+  "text": "Tiền đó lấy ở đâu?",
+  "start": 12.271,
+  "dur": 0.884
+ },
+ {
+  "block": "B01",
+  "i": 6,
+  "text": "Tăng giá đĩa cơm?",
+  "start": 13.501,
+  "dur": 0.826
+ },
+ {
+  "block": "B01",
+  "i": 7,
+  "text": "Bớt lãi?",
+  "start": 14.673,
+  "dur": 0.41
+ },
+ {
+  "block": "B01",
+  "i": 8,
+  "text": "Hay cho một người nghỉ?",
+  "start": 15.429,
+  "dur": 0.908
+ },
+ {
+  "block": "B01",
+  "i": 9,
+  "text": "Nếu là cách cuối, thì chính sách giúp người lương thấp lại làm chính họ mất việc.",
+  "start": 16.684,
+  "dur": 4.067
+ },
+ {
+  "block": "B01",
+  "i": 10,
+  "text": "Mấy phút đầu, mình trả lời ngắn gọn.",
+  "start": 21.097,
+  "dur": 1.934
+ },
+ {
+  "block": "B01",
+  "i": 11,
+  "text": "Phần sau là bằng chứng, cho ai muốn đào sâu.",
+  "start": 23.377,
+  "dur": 2.147
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Vì sao lại sợ mất việc?",
+  "start": 0,
+  "dur": 1.072
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Lập luận rất gọn.",
+  "start": 1.418,
+  "dur": 0.867
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Chủ quán chỉ thuê một người khi người đó mang về nhiều tiền hơn số lương phải trả.",
+  "start": 2.632,
+  "dur": 4.081
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Giả sử người phục vụ thứ năm làm ca vắng, mỗi tháng chỉ mang về khoảng năm triệu rưỡi.",
+  "start": 7.059,
+  "dur": 4.387
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Trả năm triệu ba, đúng lương tối thiểu năm nay, thì chủ vẫn lời.",
+  "start": 11.792,
+  "dur": 3.156
+ },
+ {
+  "block": "B03",
+  "i": 6,
+  "text": "Trả năm triệu bảy, mức của năm sau, thì chủ lỗ.",
+  "start": 15.295,
+  "dur": 2.377
+ },
+ {
+  "block": "B03",
+  "i": 7,
+  "text": "Theo lập luận này, người đó sẽ bị cho nghỉ.",
+  "start": 18.018,
+  "dur": 2.213
+ },
+ {
+  "block": "B03",
+  "i": 8,
+  "text": "Nhân lên cả nền kinh tế: lương sàn càng cao, chủ càng thuê ít.",
+  "start": 20.577,
+  "dur": 2.91
+ },
+ {
+  "block": "B03",
+  "i": 9,
+  "text": "Người muốn đi làm thì nhiều, chỗ làm thì ít đi.",
+  "start": 23.833,
+  "dur": 2.319
+ },
+ {
+  "block": "B03",
+  "i": 10,
+  "text": "Sách kinh tế năm nhất dạy đúng như vậy.",
+  "start": 26.499,
+  "dur": 1.794
+ },
+ {
+  "block": "B03",
+  "i": 11,
+  "text": "Nhưng lập luận này ngầm cho rằng chủ không tự quyết được mức lương.",
+  "start": 28.639,
+  "dur": 3.165
+ },
+ {
+  "block": "B03",
+  "i": 12,
+  "text": "Lát nữa mình sẽ quay lại giả định đó.",
+  "start": 32.15,
+  "dur": 1.762
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Vậy ngoài đời có mất việc không?",
+  "start": 0,
+  "dur": 1.286
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Năm một nghìn chín trăm chín mươi hai, ở Mỹ, bang Niu Giơ di tăng lương tối thiểu gần một phần năm.",
+  "start": 1.632,
+  "dur": 4.765
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Bang Pen xin vây ni a bên kia sông thì giữ nguyên.",
+  "start": 6.743,
+  "dur": 2.09
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "Hai nhà kinh tế Đây vít Các và A lần Cru gơ đếm nhân viên ở hơn bốn trăm cửa hàng đồ ăn nhanh hai bên, trước và sau.",
+  "start": 9.178,
+  "dur": 5.675
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Nếu sách đúng, bên tăng lương phải mất người.",
+  "start": 15.2,
+  "dur": 2.147
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Nhưng không.",
+  "start": 17.693,
+  "dur": 0.523
+ },
+ {
+  "block": "B04",
+  "i": 7,
+  "text": "Bên tăng lương không hề giảm người, còn nhỉnh hơn bên kia.",
+  "start": 18.562,
+  "dur": 2.771
+ },
+ {
+  "block": "B04",
+  "i": 8,
+  "text": "Kết quả này bị cãi suốt nhiều năm.",
+  "start": 21.679,
+  "dur": 1.688
+ },
+ {
+  "block": "B04",
+  "i": 9,
+  "text": "Nhưng nhiều nghiên cứu lớn hơn về sau cho kết quả tương tự.",
+  "start": 23.713,
+  "dur": 2.853
+ },
+ {
+  "block": "B04",
+  "i": 10,
+  "text": "Năm hai nghìn không trăm hai mươi mốt, Các nhận giải Nô ben.",
+  "start": 26.912,
+  "dur": 2.763
+ },
+ {
+  "block": "B04",
+  "i": 11,
+  "text": "Ủy ban Nô ben tóm lại: tăng lương tối thiểu thường chỉ làm giảm việc làm một chút.",
+  "start": 30.021,
+  "dur": 4.116
+ },
+ {
+  "block": "B04",
+  "i": 12,
+  "text": "Một chút, chứ không phải bằng không.",
+  "start": 34.483,
+  "dur": 1.622
+ },
+ {
+  "block": "B04",
+  "i": 13,
+  "text": "Và đó là khi tăng vừa phải.",
+  "start": 36.451,
+  "dur": 1.228
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Không cho người nghỉ, thì gần hai triệu đó đi đâu?",
+  "start": 0,
+  "dur": 2.369
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Có năm đường.",
+  "start": 2.715,
+  "dur": 0.662
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Một, tăng giá.",
+  "start": 3.723,
+  "dur": 0.58
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Quán bán khoảng một trăm năm mươi đĩa một ngày, tính ra gần bốn nghìn đĩa một tháng.",
+  "start": 4.649,
+  "dur": 4.026
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Mỗi đĩa thêm năm trăm đồng là đủ.",
+  "start": 9.022,
+  "dur": 1.655
+ },
+ {
+  "block": "B05",
+  "i": 6,
+  "text": "Khách gần như không để ý.",
+  "start": 11.023,
+  "dur": 1.195
+ },
+ {
+  "block": "B05",
+  "i": 7,
+  "text": "Hai, chủ bớt lãi.",
+  "start": 12.564,
+  "dur": 0.678
+ },
+ {
+  "block": "B05",
+  "i": 8,
+  "text": "Ba, giữ người nhưng cắt giờ.",
+  "start": 13.589,
+  "dur": 1.45
+ },
+ {
+  "block": "B05",
+  "i": 9,
+  "text": "Ca chiều vắng thì cho về sớm.",
+  "start": 15.385,
+  "dur": 1.417
+ },
+ {
+  "block": "B05",
+  "i": 10,
+  "text": "Bốn, cho người nghỉ, hoặc đóng cửa.",
+  "start": 17.148,
+  "dur": 1.688
+ },
+ {
+  "block": "B05",
+  "i": 11,
+  "text": "Năm, chuyển người sang làm không hợp đồng, nơi lương tối thiểu không với tới.",
+  "start": 19.182,
+  "dur": 3.862
+ },
+ {
+  "block": "B05",
+  "i": 12,
+  "text": "Phần lớn nghiên cứu cho thấy ba đường đầu gánh nhiều nhất.",
+  "start": 23.39,
+  "dur": 2.943
+ },
+ {
+  "block": "B05",
+  "i": 13,
+  "text": "Ở Hung ga ri, khoảng ba phần tư chi phí do khách trả qua giá.",
+  "start": 26.679,
+  "dur": 2.771
+ },
+ {
+  "block": "B05",
+  "i": 14,
+  "text": "Ở Mỹ và cả Việt Nam, chủ hay cắt giờ hơn cắt người.",
+  "start": 29.796,
+  "dur": 2.722
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Nhưng đường thứ tư và thứ năm vẫn có.",
+  "start": 0,
+  "dur": 1.811
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Chúng rộng ra trong ba trường hợp.",
+  "start": 2.157,
+  "dur": 1.524
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Một, khi lương sàn tăng quá cao so với lương mọi người đang thực nhận.",
+  "start": 4.027,
+  "dur": 3.419
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Hai, khi chủ không tăng giá được, như xưởng làm hàng xuất khẩu phải cạnh tranh với nước khác.",
+  "start": 7.792,
+  "dur": 4.461
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Ba, khi người lao động ở doanh nghiệp nhỏ, lửng lơ giữa có hợp đồng và không hợp đồng.",
+  "start": 12.599,
+  "dur": 4.445
+ },
+ {
+  "block": "B06",
+  "i": 6,
+  "text": "Ở Việt Nam, hơn sáu mươi phần trăm người đi làm là phi chính thức.",
+  "start": 17.39,
+  "dur": 3.312
+ },
+ {
+  "block": "B06",
+  "i": 7,
+  "text": "Tóm lại: tăng lương tối thiểu vừa phải, phần lớn không làm người lương thấp mất việc.",
+  "start": 21.048,
+  "dur": 4.13
+ },
+ {
+  "block": "B06",
+  "i": 8,
+  "text": "Nhưng vẫn có người chịu thiệt, và họ thường không hiện ra trong số liệu thất nghiệp.",
+  "start": 25.525,
+  "dur": 4.141
+ },
+ {
+  "block": "B06",
+  "i": 9,
+  "text": "Nếu thấy dễ hiểu, bạn bấm thích và đăng ký kênh nhé.",
+  "start": 30.012,
+  "dur": 2.713
+ },
+ {
+  "block": "B06",
+  "i": 10,
+  "text": "Còn nếu muốn biết những điều này được đo thế nào, ở lại với mình.",
+  "start": 33.071,
+  "dur": 3.419
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Quay lại năm một nghìn chín trăm chín mươi hai.",
+  "start": 0,
+  "dur": 2.114
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Vì sao thí nghiệm này hay?",
+  "start": 2.461,
+  "dur": 1.113
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Nếu chỉ so trước và sau ở một bang, ta không biết việc làm thay đổi vì lương, hay vì kinh tế đang lên xuống.",
+  "start": 3.92,
+  "dur": 5.265
+ },
+ {
+  "block": "B07",
+  "i": 4,
+  "text": "Nên cần một nơi giống hệt, chỉ khác mỗi chuyện lương.",
+  "start": 9.531,
+  "dur": 2.525
+ },
+ {
+  "block": "B07",
+  "i": 5,
+  "text": "Hai bên sông Đe la ue là nơi như vậy.",
+  "start": 12.402,
+  "dur": 1.671
+ },
+ {
+  "block": "B07",
+  "i": 6,
+  "text": "Cùng thời tiết, cùng kiểu khách, cùng những chuỗi đồ ăn nhanh.",
+  "start": 14.419,
+  "dur": 2.976
+ },
+ {
+  "block": "B07",
+  "i": 7,
+  "text": "Ngày một tháng tư năm đó, Niu Giơ di nâng lương tối thiểu từ bốn đô hai mươi lăm lên năm đô năm xu một giờ.",
+  "start": 17.742,
+  "dur": 5.347
+ },
+ {
+  "block": "B07",
+  "i": 8,
+  "text": "Pen xin vây ni a giữ nguyên.",
+  "start": 23.435,
+  "dur": 1.171
+ },
+ {
+  "block": "B07",
+  "i": 9,
+  "text": "Các và Cru gơ gọi điện tới bốn trăm mười cửa hàng, một lần trước khi tăng lương, một lần khoảng tám tháng sau.",
+  "start": 24.952,
+  "dur": 5.544
+ },
+ {
+  "block": "B07",
+  "i": 10,
+  "text": "Ý tưởng là: Pen xin vây ni a cho biết Niu Giơ di sẽ ra sao nếu không tăng lương.",
+  "start": 30.842,
+  "dur": 3.723
+ },
+ {
+  "block": "B07",
+  "i": 11,
+  "text": "Phần chênh lệch còn lại là do lương.",
+  "start": 34.911,
+  "dur": 1.737
+ },
+ {
+  "block": "B08",
+  "i": 1,
+  "text": "Trước khi tăng lương, mỗi cửa hàng ở Pen xin vây ni a có khoảng hai mươi ba người, tính quy ra làm đủ giờ.",
+  "start": 0,
+  "dur": 5.093
+ },
+ {
+  "block": "B08",
+  "i": 2,
+  "text": "Tám tháng sau, còn khoảng hai mươi mốt.",
+  "start": 5.439,
+  "dur": 1.803
+ },
+ {
+  "block": "B08",
+  "i": 3,
+  "text": "Mất hơn hai người.",
+  "start": 7.588,
+  "dur": 0.859
+ },
+ {
+  "block": "B08",
+  "i": 4,
+  "text": "Niu Giơ di lẽ ra phải giảm ít nhất chừng đó.",
+  "start": 8.793,
+  "dur": 2.147
+ },
+ {
+  "block": "B08",
+  "i": 5,
+  "text": "Nhưng con số đi từ khoảng hai mươi lên hai mươi mốt.",
+  "start": 11.286,
+  "dur": 2.41
+ },
+ {
+  "block": "B08",
+  "i": 6,
+  "text": "Nhích lên.",
+  "start": 14.042,
+  "dur": 0.441
+ },
+ {
+  "block": "B08",
+  "i": 7,
+  "text": "So hai bên, Niu Giơ di hơn gần ba người mỗi cửa hàng.",
+  "start": 14.829,
+  "dur": 2.544
+ },
+ {
+  "block": "B08",
+  "i": 8,
+  "text": "Tức là việc làm tăng khoảng mười ba phần trăm so với bên kia sông.",
+  "start": 17.718,
+  "dur": 3.206
+ },
+ {
+  "block": "B08",
+  "i": 9,
+  "text": "Lạ hơn nữa: trong Niu Giơ di, chính những cửa hàng buộc phải tăng lương lại tăng người.",
+  "start": 21.27,
+  "dur": 4.174
+ },
+ {
+  "block": "B09",
+  "i": 1,
+  "text": "Kết quả lạ thì phải bị kiểm.",
+  "start": 0,
+  "dur": 1.433
+ },
+ {
+  "block": "B09",
+  "i": 2,
+  "text": "Hai nhà kinh tế khác dùng sổ lương của hai trăm ba mươi cửa hàng, và thấy ngược lại: Niu Giơ di giảm gần năm phần trăm việc làm.",
+  "start": 1.779,
+  "dur": 6.274
+ },
+ {
+  "block": "B09",
+  "i": 3,
+  "text": "Các và Cru gơ đáp bằng dữ liệu lớn hơn, lấy từ hồ sơ bảo hiểm thất nghiệp của chính phủ Mỹ.",
+  "start": 8.4,
+  "dur": 4.666
+ },
+ {
+  "block": "B09",
+  "i": 4,
+  "text": "Kết quả: gần như không có tác động.",
+  "start": 13.412,
+  "dur": 1.737
+ },
+ {
+  "block": "B09",
+  "i": 5,
+  "text": "Ai đúng?",
+  "start": 15.495,
+  "dur": 0.367
+ },
+ {
+  "block": "B09",
+  "i": 6,
+  "text": "Bài học là một nghiên cứu, một ngành, một vùng thì chưa đủ để kết luận.",
+  "start": 16.208,
+  "dur": 3.673
+ },
+ {
+  "block": "B09",
+  "i": 7,
+  "text": "Nhưng đủ để buộc giới kinh tế hỏi lại: lý thuyết đã sai ở đâu?",
+  "start": 20.228,
+  "dur": 3.206
+ },
+ {
+  "block": "B10",
+  "i": 1,
+  "text": "Nhớ giả định lúc nãy không: chủ không tự quyết được lương.",
+  "start": 0,
+  "dur": 2.918
+ },
+ {
+  "block": "B10",
+  "i": 2,
+  "text": "Thử nghĩ tới một thị trấn chỉ có một xưởng may.",
+  "start": 3.265,
+  "dur": 2.352
+ },
+ {
+  "block": "B10",
+  "i": 3,
+  "text": "Muốn làm công nhân thì gần như chỉ có chỗ đó.",
+  "start": 5.963,
+  "dur": 2.246
+ },
+ {
+  "block": "B10",
+  "i": 4,
+  "text": "Lúc này xưởng tự đặt lương.",
+  "start": 8.555,
+  "dur": 1.409
+ },
+ {
+  "block": "B10",
+  "i": 5,
+  "text": "Muốn tuyển thêm một người, xưởng phải trả cao hơn.",
+  "start": 10.31,
+  "dur": 2.566
+ },
+ {
+  "block": "B10",
+  "i": 6,
+  "text": "Nhưng trả cao cho người mới thì người cũ cũng đòi lên.",
+  "start": 13.222,
+  "dur": 2.631
+ },
+ {
+  "block": "B10",
+  "i": 7,
+  "text": "Nên tuyển thêm một người tốn hơn nhiều so với lương của riêng người đó.",
+  "start": 16.199,
+  "dur": 3.493
+ },
+ {
+  "block": "B10",
+  "i": 8,
+  "text": "Thế là xưởng chọn thuê ít, trả thấp.",
+  "start": 20.038,
+  "dur": 1.885
+ },
+ {
+  "block": "B10",
+  "i": 9,
+  "text": "Giờ luật bắt mọi người được ít nhất một mức sàn.",
+  "start": 22.269,
+  "dur": 2.533
+ },
+ {
+  "block": "B10",
+  "i": 10,
+  "text": "Tuyển thêm người không còn kéo lương người cũ lên nữa.",
+  "start": 25.148,
+  "dur": 2.393
+ },
+ {
+  "block": "B10",
+  "i": 11,
+  "text": "Nếu mức sàn không quá cao, xưởng lại muốn thuê thêm.",
+  "start": 27.887,
+  "dur": 2.516
+ },
+ {
+  "block": "B10",
+  "i": 12,
+  "text": "Giới kinh tế gọi đây là độc quyền mua lao động.",
+  "start": 30.75,
+  "dur": 2.295
+ },
+ {
+  "block": "B10",
+  "i": 13,
+  "text": "Ngoài đời không cần chỉ có một xưởng.",
+  "start": 33.391,
+  "dur": 1.712
+ },
+ {
+  "block": "B10",
+  "i": 14,
+  "text": "Chỉ cần đổi việc là mất công, mất thời gian, là chủ đã có chút quyền đặt lương.",
+  "start": 35.449,
+  "dur": 4.125
+ },
+ {
+  "block": "B10",
+  "i": 15,
+  "text": "Nhưng nhớ chữ \"nếu không quá cao\".",
+  "start": 39.92,
+  "dur": 1.657
+ },
+ {
+  "block": "B10",
+  "i": 16,
+  "text": "Quá ngưỡng, ta lại quay về đúng sách giáo khoa.",
+  "start": 41.924,
+  "dur": 2.246
+ },
+ {
+  "block": "B11",
+  "i": 1,
+  "text": "Muốn kết luận rộng hơn, cần nhiều hơn một con sông.",
+  "start": 0,
+  "dur": 2.566
+ },
+ {
+  "block": "B11",
+  "i": 2,
+  "text": "Năm hai nghìn không trăm mười chín, bốn nhà kinh tế xem lại một trăm ba mươi tám lần các bang ở Mỹ tăng lương tối thiểu, trong gần bốn mươi năm.",
+  "start": 2.912,
+  "dur": 7.054
+ },
+ {
+  "block": "B11",
+  "i": 3,
+  "text": "Cách đếm rất gọn.",
+  "start": 10.312,
+  "dur": 0.884
+ },
+ {
+  "block": "B11",
+  "i": 4,
+  "text": "Khi lương sàn tăng, các việc làm trả dưới mức mới phải biến mất.",
+  "start": 11.542,
+  "dur": 3.156
+ },
+ {
+  "block": "B11",
+  "i": 5,
+  "text": "Câu hỏi là chúng mất hẳn, hay chỉ được nâng lương lên ngay trên mức mới?",
+  "start": 15.044,
+  "dur": 3.583
+ },
+ {
+  "block": "B11",
+  "i": 6,
+  "text": "Kết quả: số việc mất ở dưới gần bằng số việc thêm ở trên.",
+  "start": 18.973,
+  "dur": 3.066
+ },
+ {
+  "block": "B11",
+  "i": 7,
+  "text": "Năm năm sau, tổng việc làm lương thấp gần như không đổi.",
+  "start": 22.386,
+  "dur": 2.713
+ },
+ {
+  "block": "B11",
+  "i": 8,
+  "text": "Đây là hướng nghiên cứu mà Các góp phần mở ra.",
+  "start": 25.445,
+  "dur": 2.213
+ },
+ {
+  "block": "B11",
+  "i": 9,
+  "text": "Năm hai nghìn không trăm hai mươi mốt, ông nhận giải Nô ben, cùng Giô sua Ăng grít và Gui đô Im bần.",
+  "start": 28.004,
+  "dur": 4.683
+ },
+ {
+  "block": "B11",
+  "i": 10,
+  "text": "Nhưng lưu ý: các đợt tăng ở Mỹ phần lớn là vừa phải.",
+  "start": 33.033,
+  "dur": 2.705
+ },
+ {
+  "block": "B12",
+  "i": 1,
+  "text": "Giờ đi qua từng đường của khoản tiền.",
+  "start": 0,
+  "dur": 1.844
+ },
+ {
+  "block": "B12",
+  "i": 2,
+  "text": "Đường thứ nhất: giá.",
+  "start": 2.19,
+  "dur": 1.007
+ },
+ {
+  "block": "B12",
+  "i": 3,
+  "text": "Năm hai nghìn không trăm linh một, Hung ga ri tăng lương tối thiểu khoảng sáu mươi phần trăm.",
+  "start": 3.543,
+  "dur": 3.969
+ },
+ {
+  "block": "B12",
+  "i": 4,
+  "text": "Một cú tăng rất mạnh.",
+  "start": 7.857,
+  "dur": 1.056
+ },
+ {
+  "block": "B12",
+  "i": 5,
+  "text": "Bốn năm sau, các nhà nghiên cứu thấy khoảng ba phần tư chi phí đã chuyển sang khách hàng qua giá.",
+  "start": 9.259,
+  "dur": 4.543
+ },
+ {
+  "block": "B12",
+  "i": 6,
+  "text": "Chủ chỉ chịu một phần tư.",
+  "start": 14.149,
+  "dur": 1.163
+ },
+ {
+  "block": "B12",
+  "i": 7,
+  "text": "Việc làm có mất, khoảng một phần mười ở những doanh nghiệp toàn lao động lương tối thiểu.",
+  "start": 15.657,
+  "dur": 4.264
+ },
+ {
+  "block": "B12",
+  "i": 8,
+  "text": "Nhưng mất ở đâu mới đáng chú ý.",
+  "start": 20.268,
+  "dur": 1.614
+ },
+ {
+  "block": "B12",
+  "i": 9,
+  "text": "Quán ăn, cửa hàng bán cho người trong nước gần như không cắt người.",
+  "start": 22.228,
+  "dur": 3.238
+ },
+ {
+  "block": "B12",
+  "i": 10,
+  "text": "Mất việc dồn vào xưởng làm hàng xuất khẩu.",
+  "start": 25.812,
+  "dur": 2.18
+ },
+ {
+  "block": "B12",
+  "i": 11,
+  "text": "Khách nước ngoài không chịu trả thêm, họ đi mua chỗ khác.",
+  "start": 28.338,
+  "dur": 2.664
+ },
+ {
+  "block": "B12",
+  "i": 12,
+  "text": "Ở quần đảo Xa moa thuộc Mỹ, lương tối thiểu tăng đều mỗi năm từ năm hai nghìn không trăm linh bảy.",
+  "start": 31.349,
+  "dur": 4.953
+ },
+ {
+  "block": "B12",
+  "i": 13,
+  "text": "Ngành đóng hộp cá ngừ, bán ra thế giới, mất hơn một nửa công nhân trong sáu năm.",
+  "start": 36.648,
+  "dur": 3.895
+ },
+ {
+  "block": "B12",
+  "i": 14,
+  "text": "Một trong hai nhà máy đóng cửa.",
+  "start": 40.889,
+  "dur": 1.442
+ },
+ {
+  "block": "B12",
+  "i": 15,
+  "text": "Chủ nhà máy đổ phần lớn cho lương tối thiểu, dù còn có sức ép cạnh tranh.",
+  "start": 42.677,
+  "dur": 3.69
+ },
+ {
+  "block": "B12",
+  "i": 16,
+  "text": "Vậy câu hỏi đầu tiên là: chủ bán cho ai?",
+  "start": 46.713,
+  "dur": 1.95
+ },
+ {
+  "block": "B13",
+  "i": 1,
+  "text": "Đường thứ hai, chủ bớt lãi, ít gây tranh cãi.",
+  "start": 0,
+  "dur": 2.246
+ },
+ {
+  "block": "B13",
+  "i": 2,
+  "text": "Đường thứ ba đáng nói hơn: cắt giờ.",
+  "start": 2.592,
+  "dur": 1.778
+ },
+ {
+  "block": "B13",
+  "i": 3,
+  "text": "Năm hai nghìn không trăm mười sáu, thành phố Xi át tồ nâng lương tối thiểu lên mười ba đô một giờ.",
+  "start": 4.716,
+  "dur": 4.814
+ },
+ {
+  "block": "B13",
+  "i": 4,
+  "text": "Tổng giờ làm ở việc lương thấp giảm khoảng sáu đến chín phần trăm.",
+  "start": 9.876,
+  "dur": 3.419
+ },
+ {
+  "block": "B13",
+  "i": 5,
+  "text": "Nhưng người đang làm không mất việc nhiều hơn.",
+  "start": 13.641,
+  "dur": 1.876
+ },
+ {
+  "block": "B13",
+  "i": 6,
+  "text": "Họ bị cắt giờ.",
+  "start": 15.864,
+  "dur": 0.777
+ },
+ {
+  "block": "B13",
+  "i": 7,
+  "text": "Vì lương giờ cao hơn, trung bình mỗi tuần họ vẫn nhận thêm khoảng mười đô.",
+  "start": 16.987,
+  "dur": 3.583
+ },
+ {
+  "block": "B13",
+  "i": 8,
+  "text": "Nghiên cứu này cũng bị phản biện khá nhiều.",
+  "start": 20.916,
+  "dur": 2.046
+ },
+ {
+  "block": "B13",
+  "i": 9,
+  "text": "Ở Việt Nam, Tổ chức Lao động Quốc tế xem số liệu từ năm hai nghìn không trăm mười hai đến hai nghìn không trăm hai mươi.",
+  "start": 23.308,
+  "dur": 5.987
+ },
+ {
+  "block": "B13",
+  "i": 10,
+  "text": "Lương tối thiểu tăng thì lương người lương thấp tăng theo.",
+  "start": 29.642,
+  "dur": 2.615
+ },
+ {
+  "block": "B13",
+  "i": 11,
+  "text": "Tổng việc làm không thay đổi đáng kể.",
+  "start": 32.603,
+  "dur": 1.77
+ },
+ {
+  "block": "B13",
+  "i": 12,
+  "text": "Nhưng giờ làm giảm.",
+  "start": 34.718,
+  "dur": 0.851
+ },
+ {
+  "block": "B14",
+  "i": 1,
+  "text": "Đường thứ tư là cho nghỉ hoặc đóng cửa.",
+  "start": 0,
+  "dur": 2.041
+ },
+ {
+  "block": "B14",
+  "i": 2,
+  "text": "Nhưng mất một chỗ làm chưa chắc là mất việc.",
+  "start": 2.387,
+  "dur": 2.287
+ },
+ {
+  "block": "B14",
+  "i": 3,
+  "text": "Năm hai nghìn không trăm mười lăm, nước Đức lần đầu có lương tối thiểu toàn quốc.",
+  "start": 5.019,
+  "dur": 4.043
+ },
+ {
+  "block": "B14",
+  "i": 4,
+  "text": "Lương người thu nhập thấp tăng, tổng việc làm không giảm.",
+  "start": 9.408,
+  "dur": 2.722
+ },
+ {
+  "block": "B14",
+  "i": 5,
+  "text": "Nhưng bên dưới có một dòng chảy: một số tiệm nhỏ trả lương thấp đóng cửa, người làm ở đó chuyển sang công ty lớn hơn, trả cao hơn.",
+  "start": 12.476,
+  "dur": 6.635
+ },
+ {
+  "block": "B14",
+  "i": 6,
+  "text": "Cái giá là nhiều người phải đi làm xa hơn, và chủ các tiệm nhỏ mất cơ nghiệp.",
+  "start": 19.457,
+  "dur": 3.821
+ },
+ {
+  "block": "B14",
+  "i": 7,
+  "text": "Tức là lương tối thiểu có thể sàng lọc doanh nghiệp.",
+  "start": 23.625,
+  "dur": 2.582
+ },
+ {
+  "block": "B14",
+  "i": 8,
+  "text": "Tốt cho người lao động nếu quanh đó có chỗ tốt hơn để đến.",
+  "start": 26.553,
+  "dur": 3.124
+ },
+ {
+  "block": "B14",
+  "i": 9,
+  "text": "Xấu nếu không có.",
+  "start": 30.023,
+  "dur": 0.867
+ },
+ {
+  "block": "B15",
+  "i": 1,
+  "text": "Đường thứ năm, và cũng là chuyện của Việt Nam.",
+  "start": 0,
+  "dur": 2.278
+ },
+ {
+  "block": "B15",
+  "i": 2,
+  "text": "Một nghiên cứu của Quỹ Tiền tệ Quốc tế dùng tổng điều tra doanh nghiệp Việt Nam, xem chuyện gì xảy ra sau một đợt tăng lương tối thiểu bất ngờ.",
+  "start": 2.625,
+  "dur": 7.037
+ },
+ {
+  "block": "B15",
+  "i": 3,
+  "text": "Doanh nghiệp vốn nước ngoài gần như không bị ảnh hưởng.",
+  "start": 10.008,
+  "dur": 2.467
+ },
+ {
+  "block": "B15",
+  "i": 4,
+  "text": "Nhưng doanh nghiệp nhỏ trong nước, nơi lương sàn chạm đúng vào lương thật, thì giảm khoảng mười bốn phần trăm số người làm trong ba năm.",
+  "start": 12.822,
+  "dur": 6.709
+ },
+ {
+  "block": "B15",
+  "i": 5,
+  "text": "Nhiều nơi thu nhỏ lại, chuyển dần sang làm ăn không chính thức.",
+  "start": 19.877,
+  "dur": 2.943
+ },
+ {
+  "block": "B15",
+  "i": 6,
+  "text": "Vì sao chuyển sang đó lại thoát được lương tối thiểu?",
+  "start": 23.166,
+  "dur": 2.418
+ },
+ {
+  "block": "B15",
+  "i": 7,
+  "text": "Lương tối thiểu chỉ áp dụng cho người có hợp đồng lao động.",
+  "start": 25.93,
+  "dur": 3.009
+ },
+ {
+  "block": "B15",
+  "i": 8,
+  "text": "Mà ở Việt Nam, hơn sáu mươi phần trăm người đi làm là phi chính thức, tính cả làm nông trong hộ gia đình.",
+  "start": 29.285,
+  "dur": 5.142
+ },
+ {
+  "block": "B15",
+  "i": 9,
+  "text": "Nên người chịu thiệt ở đây có thể không bị đuổi việc.",
+  "start": 34.773,
+  "dur": 2.845
+ },
+ {
+  "block": "B15",
+  "i": 10,
+  "text": "Họ bị chuyển sang làm không hợp đồng, mất bảo hiểm, hoặc không bao giờ được tuyển chính thức.",
+  "start": 37.964,
+  "dur": 4.699
+ },
+ {
+  "block": "B15",
+  "i": 11,
+  "text": "Và số liệu thất nghiệp không thấy họ.",
+  "start": 43.009,
+  "dur": 1.507
+ },
+ {
+  "block": "B16",
+  "i": 1,
+  "text": "Vậy tăng bao nhiêu là quá tay?",
+  "start": 0,
+  "dur": 1.376
+ },
+ {
+  "block": "B16",
+  "i": 2,
+  "text": "Giới kinh tế hay so lương tối thiểu với lương trung vị, tức mức ở giữa: một nửa người đi làm nhận ít hơn, một nửa nhận nhiều hơn.",
+  "start": 1.722,
+  "dur": 6.676
+ },
+ {
+  "block": "B16",
+  "i": 3,
+  "text": "Ở Hung ga ri, tỉ lệ này nhảy từ khoảng ba mươi lăm lên năm mươi lăm phần trăm, và hàng xuất khẩu bắt đầu cắt người.",
+  "start": 8.745,
+  "dur": 5.823
+ },
+ {
+  "block": "B16",
+  "i": 4,
+  "text": "Ở Việt Nam, theo Tổ chức Lao động Quốc tế, tỉ lệ này khoảng sáu mươi phần trăm.",
+  "start": 14.914,
+  "dur": 4.043
+ },
+ {
+  "block": "B16",
+  "i": 5,
+  "text": "Không có nghĩa là Việt Nam sẽ giống Hung ga ri.",
+  "start": 19.303,
+  "dur": 2.155
+ },
+ {
+  "block": "B16",
+  "i": 6,
+  "text": "Hai con số đo khác nhau, và nhiều năm qua Việt Nam chưa thấy tổng việc làm giảm rõ.",
+  "start": 21.804,
+  "dur": 3.961
+ },
+ {
+  "block": "B16",
+  "i": 7,
+  "text": "Nhưng mức sàn của mình không còn thấp.",
+  "start": 26.111,
+  "dur": 1.844
+ },
+ {
+  "block": "B16",
+  "i": 8,
+  "text": "Và ngưỡng an toàn nằm ở đâu, giới kinh tế vẫn chưa thống nhất.",
+  "start": 28.301,
+  "dur": 3.132
+ },
+ {
+  "block": "B17",
+  "i": 1,
+  "text": "Quay lại quán cơm năm người.",
+  "start": 0,
+  "dur": 1.359
+ },
+ {
+  "block": "B17",
+  "i": 2,
+  "text": "Nhiều khả năng đĩa cơm sẽ đắt thêm vài trăm đồng, chủ bớt lãi một chút, và năm người vẫn ở đó.",
+  "start": 1.706,
+  "dur": 4.945
+ },
+ {
+  "block": "B17",
+  "i": 3,
+  "text": "Nhưng nếu quán nằm cạnh một nhà hàng lớn đang giữ giá rẻ, chuyện có thể khác.",
+  "start": 6.997,
+  "dur": 3.887
+ },
+ {
+  "block": "B17",
+  "i": 4,
+  "text": "Vậy tăng lương cho người lương thấp có hại chính họ không?",
+  "start": 11.23,
+  "dur": 2.828
+ },
+ {
+  "block": "B17",
+  "i": 5,
+  "text": "Với mức tăng vừa phải, phần lớn thì không.",
+  "start": 14.404,
+  "dur": 2.024
+ },
+ {
+  "block": "B17",
+  "i": 6,
+  "text": "Nhưng phần lớn không phải tất cả.",
+  "start": 16.774,
+  "dur": 1.556
+ },
+ {
+  "block": "B17",
+  "i": 7,
+  "text": "Muốn tự đánh giá, bạn hỏi ba câu.",
+  "start": 18.677,
+  "dur": 1.721
+ },
+ {
+  "block": "B17",
+  "i": 8,
+  "text": "Tăng bao nhiêu so với lương mọi người đang nhận?",
+  "start": 20.744,
+  "dur": 2.164
+ },
+ {
+  "block": "B17",
+  "i": 9,
+  "text": "Chủ mình bán cho ai, có tăng giá được không?",
+  "start": 23.253,
+  "dur": 2.065
+ },
+ {
+  "block": "B17",
+  "i": 10,
+  "text": "Và mình có hợp đồng lao động không?",
+  "start": 25.665,
+  "dur": 1.589
+ },
+ {
+  "block": "B17",
+  "i": 11,
+  "text": "Còn lương của bạn, có thay đổi sau đợt tăng vừa rồi không?",
+  "start": 27.6,
+  "dur": 2.902
+ },
+ {
+  "block": "B17",
+  "i": 12,
+  "text": "Kể cho mình nghe ở phần bình luận nhé.",
+  "start": 30.848,
+  "dur": 1.762
+ },
+ {
+  "block": "B17",
+  "i": 13,
+  "text": "Nếu thấy video có ích, bấm thích, chia sẻ, và đăng ký kênh để xem các tập tiếp theo trong loạt Nô ben Kinh tế.",
+  "start": 32.956,
+  "dur": 5.331
+ }
+]

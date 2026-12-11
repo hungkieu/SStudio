@@ -6,7 +6,8 @@ import { dur, ease, usePop, useTween } from "../../motion";
 import { box, collage, CollageBoard, CollageStage, CollageTitle, paperSurface } from "./collage";
 import { PaperPerson } from "./paperPerson";
 
-type Side = { readonly label: string; readonly before: number; readonly after: number };
+// note: mẩu giấy dưới tên bờ (ví dụ "Tăng lương"), bờ tăng màu đỏ.
+type Side = { readonly label: string; readonly before: number; readonly after: number; readonly note?: string };
 type Props = {
   readonly data?: {
     readonly title?: string;
@@ -26,8 +27,13 @@ const DIFF_AT = 3.5;
 const HOLD_AT = DIFF_AT + dur.base;
 const MAXH = 400;
 
-const Label = ({ children }: { readonly children: string }) => (
-  <div style={{ fontFamily: collage.serif, fontWeight: 700, fontSize: 38, lineHeight: 1.2, color: collage.ivory, textAlign: "center" }}>{children}</div>
+const Label = ({ children, note, red = false }: { readonly children: string; readonly note?: string; readonly red?: boolean }) => (
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 12 }}>
+    <div style={{ fontFamily: collage.serif, fontWeight: 700, fontSize: 38, lineHeight: 1.2, color: collage.ivory, textAlign: "center" }}>{children}</div>
+    {note ? (
+      <div style={{ ...paperSurface(red ? collage.red : collage.paper), color: red ? collage.ivory : collage.ink, fontFamily: collage.serif, fontWeight: 700, fontSize: 34, lineHeight: 1.2, padding: "6px 20px", filter: collage.shadow, whiteSpace: "nowrap" }}>{note}</div>
+    ) : null}
+  </div>
 );
 
 export const ControlGhost = ({ data = {} }: Props) => {
@@ -68,10 +74,10 @@ export const ControlGhost = ({ data = {} }: Props) => {
     <CollageStage len={HOLD_AT}>
       <CollageBoard name="Hai bờ sông">
         {data.title === "" ? null : <CollageTitle>{data.title ?? "So với bờ bên kia"}</CollageTitle>}
-        <div style={{ ...box(60, 290, 960, 720), display: "flex", alignItems: "stretch", justifyContent: "center", gap: 40, paddingBottom: 30, boxSizing: "border-box" }}>
+        <div style={{ ...box(60, data.title === "" ? 140 : 290, 960, 720), display: "flex", alignItems: "stretch", justifyContent: "center", gap: 40, paddingBottom: 30, boxSizing: "border-box" }}>
           <div style={{ display: "flex", flexDirection: "column", justifyContent: "flex-end", alignItems: "center", gap: 16 }}>
             {bar(hc, collage.paper)}
-            <Label>{c.label}</Label>
+            <Label note={c.note}>{c.label}</Label>
           </div>
           <div style={{ ...paperSurface(collage.paleBlue), width: 70, clipPath: "polygon(20% 0, 80% 0, 100% 100%, 0 100%)" }} />
           <div style={{ display: "flex", flexDirection: "column", justifyContent: "flex-end", alignItems: "center", gap: 16 }}>
@@ -84,7 +90,7 @@ export const ControlGhost = ({ data = {} }: Props) => {
                 {bar(ht, collage.ivory, Math.max(0, ht - hg) * lit)}
               </div>
             </div>
-            <Label>{tr.label}</Label>
+            <Label note={tr.note} red>{tr.label}</Label>
           </div>
         </div>
       </CollageBoard>

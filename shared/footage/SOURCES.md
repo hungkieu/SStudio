@@ -23,3 +23,4 @@ Dùng làm ảnh minh họa chung: không giới thiệu là công trình, nhà 
 | P07 | `asian-woman-working-in-traditional-factory-pexels-18882074.jpg` | ảnh | Tran Le Tuan | https://www.pexels.com/photo/asian-woman-working-in-traditional-factory-18882074/ |
 | P08 | `factory-worker-in-a-safety-helmet-pexels-19895881.jpg` | ảnh | ThisIsEngineering | https://www.pexels.com/photo/factory-worker-in-a-safety-helmet-19895881/ |
 | P09 | `antique-store-in-hanoi-street-pexels-18703294.jpg` | ảnh | Hiep Nguyen | https://www.pexels.com/photo/antique-store-in-hanoi-street-18703294/ |
+| P10 | `pouring-soup-into-bowl-pexels-11507519.jpg` | ảnh, khung giây 3 trích từ F05 (10/12/2026) | khanhhoangminh | https://www.pexels.com/video/pouring-soup-into-bowl-11507519/ |

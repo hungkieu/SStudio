@@ -55,7 +55,7 @@ export const MoneyPipes = ({ data = {} }: Props) => {
     <CollageStage len={HOLD_AT}>
       <CollageBoard name="Túi tiền chia ống">
         {data.title === "" ? null : <CollageTitle>{data.title ?? "Tiền tăng lương đi đâu?"}</CollageTitle>}
-        <div style={{ ...box(60, 270, W, 760), display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div style={{ ...box(60, data.title === "" ? 160 : 270, W, 760), display: "flex", flexDirection: "column", alignItems: "center" }}>
           <Img
             src={data.source ?? bag}
             style={{ width: 170, height: 170, objectFit: "contain", filter: collage.shadow, opacity: k(BAG_AT, BAG_AT + dur.base), transform: `scale(${k(BAG_AT, BAG_AT + dur.base, 0.7, 1)})` }}
@@ -66,9 +66,11 @@ export const MoneyPipes = ({ data = {} }: Props) => {
               const d = `M${W / 2} 0 C${W / 2} ${H / 2}, ${cx} ${H / 2}, ${cx} ${H}`;
               const a = PIPE_AT + i * 0.08;
               const wgt = Math.max(0, Math.min(1, it.weight));
-              return (
+              const grow = k(a, a + dur.slow, 0, 1, ease.inOut);
+              // grow = 0 thì không vẽ: nét độ dài 0 với đầu tròn vẫn để lại chấm ở cuối ống.
+              return grow <= 0 ? null : (
                 <g key={i} opacity={alpha(i)}>
-                  <path d={d} pathLength={1} fill="none" stroke={collage.paper} strokeWidth={18 + 30 * wgt} strokeLinecap="round" strokeDasharray="1 1" strokeDashoffset={1 - k(a, a + dur.slow, 0, 1, ease.inOut)} />
+                  <path d={d} pathLength={1} fill="none" stroke={collage.paper} strokeWidth={18 + 30 * wgt} strokeLinecap="round" strokeDasharray="1 1" strokeDashoffset={1 - grow} />
                   <path d={d} pathLength={1} fill="none" stroke={gold} strokeWidth={4 + 22 * wgt} strokeLinecap="round" strokeDasharray="0.05 0.07" strokeDashoffset={-t * 0.35} opacity={flow} />
                 </g>
               );
@@ -82,7 +84,7 @@ export const MoneyPipes = ({ data = {} }: Props) => {
                   <div style={{ ...paperSurface(), width: 130, height: 130, display: "flex", alignItems: "center", justifyContent: "center", filter: collage.shadow }}>
                     {it.icon ? <Img src={it.icon} style={{ width: 104, height: 104, objectFit: "contain" }} /> : null}
                   </div>
-                  <div style={{ fontFamily: collage.serif, fontWeight: 700, fontSize: 32, lineHeight: 1.15, color: collage.ivory, textAlign: "center" }}>{it.label}</div>
+                  <div style={{ fontFamily: collage.serif, fontWeight: 700, fontSize: 44, lineHeight: 1.15, color: collage.ivory, textAlign: "center" }}>{it.label}</div>
                 </div>
               );
             })}
