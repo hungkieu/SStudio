@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { AbsoluteFill, Img, useVideoConfig } from "remotion";
 import { Khung, mau } from "../chung";
 import grain from "./assets/van-giay.png";
+import { FONT } from "../../font";
 
 const SIDE = 1080;
 const blue = `color-mix(in srgb, ${mau.series[1]} 69%, ${mau.bg})`;
@@ -14,7 +15,7 @@ export const collage = {
   paleBlue: `color-mix(in srgb, ${blue} 46%, ${paper})`,
   paper,
   ivory: `color-mix(in srgb, ${mau.mapInk} 52%, white)`,
-  serif: '"Times New Roman", "Liberation Serif", "Noto Serif", serif',
+  serif: FONT, // ponytail: giữ tên khoá cũ cho 55 chỗ dùng; từ 12/12/2026 mọi chữ là Roboto (shared/font.ts)
   texture: `url("${grain}")`,
   shadow: `drop-shadow(4px 13px 10px ${mau.bg}77)`,
 };

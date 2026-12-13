@@ -1,0 +1,400 @@
+{
+  "entries": [
+    {
+      "id": "K01",
+      "claim": "Fed tăng lãi suất 0,25 điểm % lên 4,00–4,25% ngày 9/12 (2 giờ sáng 10/12 giờ VN), 12–0, lần tăng thứ hai năm 2026.",
+      "mechanism": "Fed siết tiền tệ vì lạm phát còn cao.",
+      "evidence": "Thông cáo FOMC qua CNBC, Fox Business.",
+      "figures": [
+        "0,25 điểm %",
+        "4,00–4,25%",
+        "12–0"
+      ],
+      "assumptions_and_limits": [
+        "Giờ VN = 14h00 giờ miền Đông + 12 giờ"
+      ],
+      "sources": [
+        "S06",
+        "S07"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "không phẩy hai lăm điểm phần trăm, lên bốn tới bốn phẩy hai lăm phần trăm",
+            "block_id": "B03"
+          }
+        },
+        {
+          "before": {
+            "text": "cả mười hai người bỏ phiếu đều đồng ý",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "claim": "Trung vị dự tính lãi suất cuối 2027 lên 4,6% (tháng 9: 4,1%), tức thêm khoảng hai lần tăng; 9/18 thấy hai lần, 8 thấy ba lần.",
+      "mechanism": "Biểu đồ chấm: mỗi quan chức đưa một mức dự tính; trung vị là mức ở giữa.",
+      "evidence": "Fox Business, CNBC; số 4,1% tháng 9 từ một trang tổng hợp.",
+      "figures": [
+        "4,1%",
+        "4,6%",
+        "9 và 8 trên 18"
+      ],
+      "assumptions_and_limits": [
+        "Dự tính, không phải cam kết",
+        "4,1% chưa đối chiếu bảng SEP"
+      ],
+      "sources": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B03"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "bốn phẩy sáu phần trăm, tức thêm khoảng hai lần tăng nữa",
+            "block_id": "B03"
+          }
+        },
+        {
+          "before": {
+            "text": "chín người thấy hai lần, tám người thấy ba lần",
+            "block_id": "B03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "claim": "CPI tháng 11: −0,1% so với tháng trước nhờ xăng −8,6%; 3,7% so với cùng kỳ; lõi 2,9% (tháng 9: 2,6%); sau đó khoảng 80% khả năng Fed tăng tiếp cuối tháng 1.",
+      "mechanism": "Giá xăng giảm kéo chỉ số chung xuống, phần lõi vẫn tăng nên kỳ vọng tăng lãi suất không giảm.",
+      "evidence": "CNBC, CBS; CME FedWatch qua CNBC.",
+      "figures": [
+        "−0,1%",
+        "−8,6%",
+        "3,7%",
+        "2,9%",
+        "2,6%",
+        "~80%"
+      ],
+      "assumptions_and_limits": [
+        "80% là xác suất thị trường định giá, không phải dự báo của Fed"
+      ],
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B05"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "giảm không phẩy một phần trăm so với tháng trước",
+            "block_id": "B05"
+          }
+        },
+        {
+          "before": {
+            "text": "lạm phát vẫn ở ba phẩy bảy phần trăm",
+            "block_id": "B05"
+          }
+        },
+        {
+          "before": {
+            "text": "lên hai phẩy chín phần trăm, từ hai phẩy sáu hồi tháng chín",
+            "block_id": "B05"
+          }
+        },
+        {
+          "before": {
+            "text": "khoảng tám mươi phần trăm khả năng",
+            "block_id": "B05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "claim": "Vàng tuần 7–11/12: đỉnh gần 3.850 sau Fed, đáy 3.641 sáng thứ Sáu, đóng quanh 3.730, giảm khoảng 65 USD (gần 2%).",
+      "mechanism": "Fed và lạm phát lõi giữ kỳ vọng lãi suất cao; thứ Sáu lợi suất, đô la hạ nên vàng hồi.",
+      "evidence": "Kitco 11/12, FXStreet, nến COMEX Yahoo.",
+      "figures": [
+        "~3.850",
+        "3.641",
+        "~3.730",
+        "−65 USD",
+        "−1,7%"
+      ],
+      "assumptions_and_limits": [
+        "Đỉnh giao ngay suy từ COMEX và FXStreet, cần ảnh OANDA"
+      ],
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S16"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B01",
+        "B04",
+        "B06"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "vọt lên gần ba ngàn tám trăm năm mươi",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "giá rơi về ba ngàn sáu trăm bốn mươi mốt",
+            "block_id": "B01"
+          }
+        },
+        {
+          "before": {
+            "text": "vàng giảm khoảng sáu mươi lăm đô",
+            "block_id": "B06"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "claim": "SJC chiều 11/12: 131,3 / 135,3 triệu đồng/lượng; giá thế giới quy đổi khoảng 118 triệu, chênh khoảng 17 triệu.",
+      "mechanism": "3.730 USD × 1,20565 oz/lượng × 26.230 đồng.",
+      "evidence": "Báo Nghệ An, VietnamPlus; tỷ giá Vietcombank theo Báo Lâm Đồng 9/12.",
+      "figures": [
+        "131,3",
+        "135,3",
+        "~118",
+        "~17"
+      ],
+      "assumptions_and_limits": [
+        "Quy đổi chưa tính thuế phí",
+        "Tỷ giá ngày 9/12"
+      ],
+      "sources": [
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B07"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mua vào một trăm ba mươi mốt triệu ba trăm ngàn, bán ra một trăm ba mươi lăm triệu ba trăm ngàn",
+            "block_id": "B07"
+          }
+        },
+        {
+          "before": {
+            "text": "chừng mười bảy triệu",
+            "block_id": "B07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "claim": "NY Fed 11/12: RMP khoảng 10 tỷ USD tín phiếu kho bạc từ 14/12/2026 đến 14/1/2027, cộng 12,4 tỷ tái đầu tư, tổng khoảng 22,4 tỷ.",
+      "mechanism": "Fed mua tín phiếu trên thị trường thứ cấp, trả bằng dự trữ mới tạo ra.",
+      "evidence": "Reuters qua Yahoo, political.org, EconReporter.",
+      "figures": [
+        "10 tỷ",
+        "12,4 tỷ",
+        "22,4 tỷ",
+        "14/12–14/1"
+      ],
+      "assumptions_and_limits": [
+        "Lịch từng lần mua chưa đối chiếu trang NY Fed"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B08",
+        "B11"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "từ ngày mười bốn tháng mười hai tới mười bốn tháng một",
+            "block_id": "B08"
+          }
+        },
+        {
+          "before": {
+            "text": "Tổng cộng khoảng hai mươi hai phẩy bốn tỷ đô",
+            "block_id": "B11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "claim": "Dự trữ là tiền ngân hàng gửi ở Fed, dùng để thanh toán giữa các ngân hàng; dự trữ cạn thì lãi vay qua đêm tăng. Cuối năm và mùa thuế tháng 4 (tiền vào tài khoản Bộ Tài chính ở Fed) làm dự trữ giảm.",
+      "mechanism": "Tiền vào TGA rời dự trữ ngân hàng; cuối năm ngân hàng thu gọn bảng cân đối.",
+      "evidence": "Reuters, political.org, NY Fed Teller Window.",
+      "figures": [],
+      "assumptions_and_limits": [
+        "Ẩn dụ ống nước là đơn giản hoá"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B09",
+        "B10"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "Tiền trong tài khoản đó gọi là dự trữ",
+            "block_id": "B09"
+          }
+        },
+        {
+          "before": {
+            "text": "Tiền thuế chảy vào tài khoản của Bộ Tài chính Mỹ, cũng nằm ở Fed",
+            "block_id": "B10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "claim": "Cuối tháng 11, SOFR cao hơn IORB khoảng 13 điểm cơ bản; 65 tỷ USD vay từ cửa repo thường trực trong hai ngày.",
+      "mechanism": "Lãi vay có thế chấp vượt lãi trên dự trữ là dấu hiệu dự trữ bắt đầu thiếu.",
+      "evidence": "Dữ liệu SOFR và repo thường trực của NY Fed (S23).",
+      "figures": [
+        "0,13 điểm %",
+        "65 tỷ",
+        "2 ngày"
+      ],
+      "assumptions_and_limits": [
+        "IORB 3,90% suy theo quy ước biên trên − 0,10",
+        "Hai ngày giao dịch 27/11 và 30/11: 23,15 + 41,67 = 64,8 tỷ"
+      ],
+      "sources": [
+        "S04",
+        "S23"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B10"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "vay sáu mươi lăm tỷ đô từ cửa cho vay thường trực",
+            "block_id": "B10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "claim": "RMP khác QE ở mục đích, thứ được mua và quy mô: QE cuối 2020 là 120 tỷ USD/tháng trái phiếu kho bạc và MBS; RMP là 10 tỷ tín phiếu dưới một năm; Fed gọi RMP là kỹ thuật, không đổi lập trường lãi suất.",
+      "mechanism": "QE ép lãi suất dài hạn xuống; RMP chỉ giữ dự trữ đủ.",
+      "evidence": "Thông cáo FOMC 16/12/2020; Reuters; FAQ Fed qua S04.",
+      "figures": [
+        "120 tỷ",
+        "10 tỷ"
+      ],
+      "assumptions_and_limits": [
+        "Ba điểm so sánh là quan điểm của kênh dựa trên tuyên bố của Fed"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S20"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B12"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "mỗi tháng Fed mua một trăm hai mươi tỷ đô",
+            "block_id": "B12"
+          }
+        },
+        {
+          "before": {
+            "text": "Đợt mua này chỉ mua giấy nợ dưới một năm",
+            "block_id": "B12"
+          }
+        },
+        {
+          "before": {
+            "text": "không đổi lập trường lãi suất",
+            "block_id": "B12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "claim": "RMP bắt đầu tháng 12/2025 sau khi Fed ngừng QT, khoảng 40 tỷ/tháng tới tháng 4, rồi khoảng 10 tỷ, dừng từ giữa tháng 8 bốn kỳ liền, nay mua lại.",
+      "mechanism": "",
+      "evidence": "political.org, EconReporter, Teller Window.",
+      "figures": [
+        "40 tỷ",
+        "10 tỷ",
+        "4 kỳ"
+      ],
+      "assumptions_and_limits": [
+        "Bỏ bước 25 tỷ chỉ một nguồn nhắc"
+      ],
+      "sources": [
+        "S02",
+        "S03",
+        "S05",
+        "S21"
+      ],
+      "priority": "CORE",
+      "locations": [
+        "B13"
+      ],
+      "checks": [
+        {
+          "before": {
+            "text": "khoảng bốn mươi tỷ đô mỗi tháng",
+            "block_id": "B13"
+          }
+        },
+        {
+          "before": {
+            "text": "Từ giữa tháng tám thì Fed dừng hẳn",
+            "block_id": "B13"
+          }
+        }
+      ]
+    }
+  ]
+}

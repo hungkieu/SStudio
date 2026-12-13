@@ -25,6 +25,7 @@ import b11 from "./assets/vo/B11.m4a";
 import b12 from "./assets/vo/B12.m4a";
 import b13 from "./assets/vo/B13.m4a";
 import b14 from "./assets/vo/B14.m4a";
+import { FONT } from "../../../shared/font";
 
 // ponytail: màu nền trắng riêng của video này; repo chưa có theme sáng chung, có thì chuyển sang đó.
 const C = {
@@ -37,7 +38,6 @@ const C = {
   gold: "#c99a06",
   goldBand: "rgba(201,154,6,0.38)",
 };
-const FONT = "'Avenir Next', Inter, system-ui, sans-serif";
 
 const text = (size: number, color = C.ink, weight = 700): CSSProperties => ({
   fontFamily: FONT,

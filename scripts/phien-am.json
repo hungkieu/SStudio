@@ -1,0 +1,13 @@
+{
+  "_": "Chữ ĐÃ DUYỆT cách đọc khi gửi giọng (F5/MCP Studio hoặc tự thu). Chữ không có ở đây thì để nguyên tiếng Anh trong lời, hoặc viết lại bằng tiếng Việt (\"lạm phát\" thay CPI). Thêm chữ chỉ khi người dùng nghe và duyệt. Gốc: studio cũ scripts/phien-am.json (25/11/2026) + video 0006 (6/12/2026).",
+  "SJC": "Ét Gi Xi",
+  "Bitcoin": "Bít Coi",
+  "PNJ": "Pi En Di",
+  "DOJI": "Đô Ji",
+  "RSI": "Ar Ét Ai",
+  "ETF": "I Ti Ép",
+  "PCE": "Pi Xi I",
+  "PMI": "Pi Em Ai",
+  "Kinh Tế 88": "Kinh Tế Tám Tám",
+  "_giu_tieng_anh": "Để nguyên tiếng Anh (người dùng nghe thử F5 ref-07 và duyệt 12/12/2026): Fed. F5 đọc \"Fed\" rõ nhất khi nằm giữa câu; đầu câu dễ thành \"fest\", ngay sau dấu phẩy dễ thành \"phép\", nên đặt Fed sau một chữ khác. SJC tiếng Anh F5 đọc gần \"Chelsea\": dùng \"Ét Gi Xi\". Ounce chưa thử lại. Không dùng \"Phét\"."
+}

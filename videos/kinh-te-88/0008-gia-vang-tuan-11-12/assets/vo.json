@@ -1,0 +1,737 @@
+[
+ {
+  "block": "B01",
+  "i": 1,
+  "text": "Giá vàng tuần này giảm gần hai phần trăm.",
+  "start": 0,
+  "dur": 1.704
+ },
+ {
+  "block": "B01",
+  "i": 2,
+  "text": "Tuần trước mình nói, vàng chỉ đổi xu hướng khi có nến ngày đóng cửa trên ba ngàn tám trăm tám mươi đô.",
+  "start": 2.05,
+  "dur": 4.313
+ },
+ {
+  "block": "B01",
+  "i": 3,
+  "text": "Tuần này, ngay sau khi Fed tăng lãi suất, vàng vọt lên gần ba ngàn tám trăm năm mươi, cách vạch đó khoảng ba mươi đô, rồi bị đánh bật.",
+  "start": 6.71,
+  "dur": 5.443
+ },
+ {
+  "block": "B01",
+  "i": 4,
+  "text": "Sáng thứ Sáu, giá rơi về ba ngàn sáu trăm bốn mươi mốt, trước khi hồi về quanh ba ngàn bảy trăm ba mươi lúc đóng cửa.",
+  "start": 12.499,
+  "dur": 4.918
+ },
+ {
+  "block": "B01",
+  "i": 5,
+  "text": "Cũng hôm thứ Sáu, chính Fed thông báo sẽ mua khoảng mười tỷ đô trái phiếu ngắn hạn trong một tháng.",
+  "start": 17.763,
+  "dur": 4.1
+ },
+ {
+  "block": "B01",
+  "i": 6,
+  "text": "Vừa tăng lãi suất xong, sao Fed lại bơm tiền?",
+  "start": 22.209,
+  "dur": 1.803
+ },
+ {
+  "block": "B01",
+  "i": 7,
+  "text": "Có phải Fed in tiền trở lại?",
+  "start": 24.358,
+  "dur": 1.179
+ },
+ {
+  "block": "B02",
+  "i": 1,
+  "text": "Đầu tuần, vàng đi ngang quanh ba ngàn tám trăm.",
+  "start": 0,
+  "dur": 1.852
+ },
+ {
+  "block": "B02",
+  "i": 2,
+  "text": "Thứ Ba có lúc lên ba ngàn tám trăm hai mươi ba, cao nhất kể từ ngày mười tám tháng mười một, rồi lùi lại.",
+  "start": 2.198,
+  "dur": 4.278
+ },
+ {
+  "block": "B02",
+  "i": 3,
+  "text": "Cả thị trường đang chờ Fed.",
+  "start": 6.822,
+  "dur": 1.163
+ },
+ {
+  "block": "B03",
+  "i": 1,
+  "text": "Hai giờ sáng thứ Năm giờ Việt Nam, Cục Dự trữ Liên bang Mỹ, hay còn gọi là Fed, đã tăng lãi suất thêm không phẩy hai lăm điểm phần trăm, lên bốn tới bốn phẩy hai lăm phần trăm.",
+  "start": 0,
+  "dur": 7.682
+ },
+ {
+  "block": "B03",
+  "i": 2,
+  "text": "Đây là lần tăng thứ hai trong năm, sau tháng chín, và cả mười hai người bỏ phiếu đều đồng ý.",
+  "start": 8.028,
+  "dur": 3.854
+ },
+ {
+  "block": "B03",
+  "i": 3,
+  "text": "Điều thị trường chờ là dự tính cho năm sau.",
+  "start": 12.228,
+  "dur": 1.835
+ },
+ {
+  "block": "B03",
+  "i": 4,
+  "text": "Hồi tháng chín, các quan chức Fed dự tính lãi suất cuối năm sau ở khoảng bốn phẩy một phần trăm.",
+  "start": 14.41,
+  "dur": 4.051
+ },
+ {
+  "block": "B03",
+  "i": 5,
+  "text": "Giờ con số đó là bốn phẩy sáu phần trăm, tức thêm khoảng hai lần tăng nữa.",
+  "start": 18.807,
+  "dur": 3.181
+ },
+ {
+  "block": "B03",
+  "i": 6,
+  "text": "Trong mười tám người đưa dự tính, chín người thấy hai lần, tám người thấy ba lần.",
+  "start": 22.334,
+  "dur": 3.392
+ },
+ {
+  "block": "B04",
+  "i": 1,
+  "text": "Vàng phản ứng khá lạ.",
+  "start": 0,
+  "dur": 0.9
+ },
+ {
+  "block": "B04",
+  "i": 2,
+  "text": "Lúc Fed công bố, đô la tăng.",
+  "start": 1.246,
+  "dur": 1.097
+ },
+ {
+  "block": "B04",
+  "i": 3,
+  "text": "Nhưng trong buổi họp báo của chủ tịch Fed, đô la lại bị bán.",
+  "start": 2.689,
+  "dur": 2.475
+ },
+ {
+  "block": "B04",
+  "i": 4,
+  "text": "Vàng chạy hơn một trăm đô chỉ trong khoảng ba giờ, lên gần ba ngàn tám trăm năm mươi.",
+  "start": 5.511,
+  "dur": 3.476
+ },
+ {
+  "block": "B04",
+  "i": 5,
+  "text": "Rồi sang ngày thứ Năm, giá quay đầu.",
+  "start": 9.333,
+  "dur": 1.491
+ },
+ {
+  "block": "B04",
+  "i": 6,
+  "text": "Cây nến ngày thứ Năm nuốt trọn cây nến hôm trước, và phá đường xu hướng tăng từ cuối tháng mười một.",
+  "start": 11.17,
+  "dur": 4.428
+ },
+ {
+  "block": "B05",
+  "i": 1,
+  "text": "Tám giờ ba mươi tối thứ Năm, Mỹ công bố lạm phát tháng mười một.",
+  "start": 0,
+  "dur": 2.689
+ },
+ {
+  "block": "B05",
+  "i": 2,
+  "text": "Giá tiêu dùng giảm không phẩy một phần trăm so với tháng trước, chủ yếu nhờ xăng giảm tám phẩy sáu phần trăm.",
+  "start": 3.035,
+  "dur": 4.51
+ },
+ {
+  "block": "B05",
+  "i": 3,
+  "text": "Nhưng so với cùng kỳ năm ngoái, lạm phát vẫn ở ba phẩy bảy phần trăm.",
+  "start": 7.891,
+  "dur": 2.902
+ },
+ {
+  "block": "B05",
+  "i": 4,
+  "text": "Lạm phát lõi, tức là bỏ xăng dầu và thực phẩm ra, lên hai phẩy chín phần trăm, từ hai phẩy sáu hồi tháng chín.",
+  "start": 11.139,
+  "dur": 4.559
+ },
+ {
+  "block": "B05",
+  "i": 5,
+  "text": "Thực phẩm tăng không phẩy năm phần trăm chỉ trong một tháng.",
+  "start": 16.045,
+  "dur": 2.443
+ },
+ {
+  "block": "B05",
+  "i": 6,
+  "text": "Nói cách khác, xăng rẻ đi đang che bớt phần giá cả vẫn còn nóng.",
+  "start": 18.834,
+  "dur": 2.656
+ },
+ {
+  "block": "B05",
+  "i": 7,
+  "text": "Sau báo cáo, thị trường đặt khoảng tám mươi phần trăm khả năng Fed tăng lãi suất tiếp vào cuối tháng một.",
+  "start": 21.836,
+  "dur": 4.212
+ },
+ {
+  "block": "B06",
+  "i": 1,
+  "text": "Sáng thứ Sáu giờ Việt Nam, vàng rơi về ba ngàn sáu trăm bốn mươi mốt, thấp nhất tuần.",
+  "start": 0,
+  "dur": 3.523
+ },
+ {
+  "block": "B06",
+  "i": 2,
+  "text": "Đến chiều tối, lợi suất trái phiếu Mỹ và đô la hạ nhiệt.",
+  "start": 3.869,
+  "dur": 2.508
+ },
+ {
+  "block": "B06",
+  "i": 3,
+  "text": "Cổ phiếu công nghệ bị bán vì lo ngại quanh các dự án trung tâm dữ liệu trí tuệ nhân tạo, và vàng lại được tìm đến như chỗ trú ẩn.",
+  "start": 6.724,
+  "dur": 5.577
+ },
+ {
+  "block": "B06",
+  "i": 4,
+  "text": "Vàng hồi hơn một phần trăm trong ngày, đóng cửa quanh ba ngàn bảy trăm ba mươi.",
+  "start": 12.647,
+  "dur": 3.165
+ },
+ {
+  "block": "B06",
+  "i": 5,
+  "text": "Tính cả tuần, vàng giảm khoảng sáu mươi lăm đô.",
+  "start": 16.157,
+  "dur": 1.983
+ },
+ {
+  "block": "B07",
+  "i": 1,
+  "text": "Trong nước, chiều thứ Sáu, Ét Gi Xi mua vào một trăm ba mươi mốt triệu ba trăm ngàn, bán ra một trăm ba mươi lăm triệu ba trăm ngàn đồng một lượng, gần bằng tuần trước.",
+  "start": 0,
+  "dur": 7.286
+ },
+ {
+  "block": "B07",
+  "i": 2,
+  "text": "Nếu quy đổi giá thế giới theo tỷ giá ngân hàng, mỗi lượng chỉ khoảng một trăm mười tám triệu.",
+  "start": 7.632,
+  "dur": 4.034
+ },
+ {
+  "block": "B07",
+  "i": 3,
+  "text": "Vàng miếng trong nước vẫn đắt hơn chừng mười bảy triệu.",
+  "start": 12.012,
+  "dur": 2.328
+ },
+ {
+  "block": "B08",
+  "i": 1,
+  "text": "Giờ tới câu hỏi trong tiêu đề: liệu Fed có đang bơm tiền không?",
+  "start": 0,
+  "dur": 2.557
+ },
+ {
+  "block": "B08",
+  "i": 2,
+  "text": "Hôm thứ Sáu, phía Fed thông báo: từ ngày mười bốn tháng mười hai tới mười bốn tháng một, họ sẽ mua khoảng mười tỷ đô tín phiếu kho bạc.",
+  "start": 2.904,
+  "dur": 5.856
+ },
+ {
+  "block": "B08",
+  "i": 3,
+  "text": "Đó là trái phiếu chính phủ Mỹ kỳ hạn dưới một năm.",
+  "start": 9.106,
+  "dur": 2.213
+ },
+ {
+  "block": "B08",
+  "i": 4,
+  "text": "Bản thân Fed gọi đây là đợt mua để quản lý dự trữ.",
+  "start": 11.665,
+  "dur": 2.246
+ },
+ {
+  "block": "B08",
+  "i": 5,
+  "text": "Thứ Tư vừa tăng lãi suất, thứ Sáu lại mua trái phiếu.",
+  "start": 14.256,
+  "dur": 2.227
+ },
+ {
+  "block": "B08",
+  "i": 6,
+  "text": "Nghe như vừa đạp phanh vừa đạp ga.",
+  "start": 16.829,
+  "dur": 1.376
+ },
+ {
+  "block": "B09",
+  "i": 1,
+  "text": "Để hiểu, cần biết một thứ gọi là dự trữ.",
+  "start": 0,
+  "dur": 1.852
+ },
+ {
+  "block": "B09",
+  "i": 2,
+  "text": "Các ngân hàng lớn ở Mỹ đều có tài khoản ở Fed.",
+  "start": 2.198,
+  "dur": 1.95
+ },
+ {
+  "block": "B09",
+  "i": 3,
+  "text": "Tiền trong tài khoản đó gọi là dự trữ.",
+  "start": 4.494,
+  "dur": 1.606
+ },
+ {
+  "block": "B09",
+  "i": 4,
+  "text": "Mỗi ngày, ngân hàng chuyển cho nhau rất nhiều tiền qua các tài khoản này.",
+  "start": 6.446,
+  "dur": 2.869
+ },
+ {
+  "block": "B09",
+  "i": 5,
+  "text": "Bạn hình dung dự trữ như nước trong một hệ thống ống nối các ngân hàng.",
+  "start": 9.662,
+  "dur": 2.968
+ },
+ {
+  "block": "B09",
+  "i": 6,
+  "text": "Nước đủ, tiền chảy êm.",
+  "start": 12.975,
+  "dur": 1.015
+ },
+ {
+  "block": "B09",
+  "i": 7,
+  "text": "Nước cạn, ngân hàng phải đi vay nhau qua đêm, và lãi vay qua đêm vọt lên.",
+  "start": 14.336,
+  "dur": 2.918
+ },
+ {
+  "block": "B10",
+  "i": 1,
+  "text": "Cuối năm và mùa thuế là lúc nước hay bị rút ra.",
+  "start": 0,
+  "dur": 1.983
+ },
+ {
+  "block": "B10",
+  "i": 2,
+  "text": "Cuối năm, các ngân hàng thu gọn sổ sách để chốt báo cáo, nên ít cho nhau vay.",
+  "start": 2.329,
+  "dur": 3.115
+ },
+ {
+  "block": "B10",
+  "i": 3,
+  "text": "Tháng tư, người Mỹ nộp thuế.",
+  "start": 5.791,
+  "dur": 1.245
+ },
+ {
+  "block": "B10",
+  "i": 4,
+  "text": "Tiền thuế chảy vào tài khoản của Bộ Tài chính Mỹ, cũng nằm ở Fed, và rời khỏi dự trữ của ngân hàng.",
+  "start": 7.382,
+  "dur": 4.166
+ },
+ {
+  "block": "B10",
+  "i": 5,
+  "text": "Dấu hiệu đã có từ cuối tháng mười một.",
+  "start": 11.893,
+  "dur": 1.685
+ },
+ {
+  "block": "B10",
+  "i": 6,
+  "text": "Lãi vay qua đêm có thế chấp cao hơn mức lãi Fed trả trên dự trữ khoảng không phẩy mười ba điểm phần trăm.",
+  "start": 13.925,
+  "dur": 4.395
+ },
+ {
+  "block": "B10",
+  "i": 7,
+  "text": "Và các ngân hàng đã vay sáu mươi lăm tỷ đô từ cửa cho vay thường trực của Fed, chỉ trong hai ngày.",
+  "start": 18.666,
+  "dur": 4.084
+ },
+ {
+  "block": "B11",
+  "i": 1,
+  "text": "Nên Fed thêm nước.",
+  "start": 0,
+  "dur": 0.736
+ },
+ {
+  "block": "B11",
+  "i": 2,
+  "text": "Cách làm là Fed mua tín phiếu từ thị trường và trả bằng dự trữ mới.",
+  "start": 1.082,
+  "dur": 2.935
+ },
+ {
+  "block": "B11",
+  "i": 3,
+  "text": "Ngoài mười tỷ mua mới, họ còn dùng mười hai phẩy bốn tỷ tiền từ trái phiếu đáo hạn để mua lại.",
+  "start": 4.363,
+  "dur": 4.215
+ },
+ {
+  "block": "B11",
+  "i": 4,
+  "text": "Tổng cộng khoảng hai mươi hai phẩy bốn tỷ đô trong một tháng.",
+  "start": 8.924,
+  "dur": 2.459
+ },
+ {
+  "block": "B11",
+  "i": 5,
+  "text": "Nghe thì lớn, nhưng Fed đang nắm khoảng sáu ngàn bảy trăm tỷ đô tài sản.",
+  "start": 11.729,
+  "dur": 3.001
+ },
+ {
+  "block": "B11",
+  "i": 6,
+  "text": "Phần mua thêm tháng này chưa tới hai phần ngàn.",
+  "start": 15.076,
+  "dur": 1.816
+ },
+ {
+  "block": "B12",
+  "i": 1,
+  "text": "Vậy đây có phải in tiền, hay nới lỏng định lượng như năm hai ngàn không trăm hai mươi?",
+  "start": 0,
+  "dur": 3.493
+ },
+ {
+  "block": "B12",
+  "i": 2,
+  "text": "Mình thấy khác ở ba điểm.",
+  "start": 3.839,
+  "dur": 1.064
+ },
+ {
+  "block": "B12",
+  "i": 3,
+  "text": "Thứ nhất là mục đích.",
+  "start": 5.249,
+  "dur": 0.832
+ },
+ {
+  "block": "B12",
+  "i": 4,
+  "text": "Nới lỏng định lượng muốn kéo lãi suất dài hạn xuống để người ta vay mượn, chi tiêu nhiều hơn.",
+  "start": 6.427,
+  "dur": 3.952
+ },
+ {
+  "block": "B12",
+  "i": 5,
+  "text": "Đợt mua này chỉ giữ cho dòng tiền giữa các ngân hàng khỏi tắc.",
+  "start": 10.726,
+  "dur": 2.574
+ },
+ {
+  "block": "B12",
+  "i": 6,
+  "text": "Thứ hai là thứ được mua.",
+  "start": 13.646,
+  "dur": 1.031
+ },
+ {
+  "block": "B12",
+  "i": 7,
+  "text": "Nới lỏng định lượng mua phần lớn trái phiếu dài hạn và chứng khoán thế chấp nhà.",
+  "start": 15.023,
+  "dur": 3.378
+ },
+ {
+  "block": "B12",
+  "i": 8,
+  "text": "Đợt mua này chỉ mua giấy nợ dưới một năm.",
+  "start": 18.747,
+  "dur": 1.803
+ },
+ {
+  "block": "B12",
+  "i": 9,
+  "text": "Thứ ba là quy mô.",
+  "start": 20.896,
+  "dur": 0.67
+ },
+ {
+  "block": "B12",
+  "i": 10,
+  "text": "Cuối năm hai ngàn không trăm hai mươi, mỗi tháng Fed mua một trăm hai mươi tỷ đô.",
+  "start": 21.912,
+  "dur": 3.23
+ },
+ {
+  "block": "B12",
+  "i": 11,
+  "text": "Lần này là mười tỷ.",
+  "start": 25.489,
+  "dur": 0.884
+ },
+ {
+  "block": "B12",
+  "i": 12,
+  "text": "Phía Fed cũng nói rõ đây là việc kỹ thuật, không đổi lập trường lãi suất.",
+  "start": 26.718,
+  "dur": 3.017
+ },
+ {
+  "block": "B12",
+  "i": 13,
+  "text": "Bằng chứng rõ nhất là hai ngày trước đó, chính Fed vừa tăng lãi suất.",
+  "start": 30.082,
+  "dur": 2.804
+ },
+ {
+  "block": "B12",
+  "i": 14,
+  "text": "Nếu lãi suất là nút chỉnh nhiệt độ của cả ngôi nhà, thì đợt mua này chỉ là người thợ giữ cho đường ống khỏi cạn nước.",
+  "start": 33.231,
+  "dur": 5.249
+ },
+ {
+  "block": "B12",
+  "i": 15,
+  "text": "Vậy Fed có thêm tiền vào hệ thống, nhưng đó là châm nước cho ống, không phải bơm tiền để kích thích kinh tế.",
+  "start": 38.826,
+  "dur": 4.576
+ },
+ {
+  "block": "B13",
+  "i": 1,
+  "text": "Đợt mua kiểu này cũng không phải chuyện mới, vì Fed đã bắt đầu từ tháng mười hai năm ngoái, ngay sau khi ngừng thu hẹp bảng cân đối, với tốc độ khoảng bốn mươi tỷ đô mỗi tháng.",
+  "start": 0,
+  "dur": 7.698
+ },
+ {
+  "block": "B13",
+  "i": 2,
+  "text": "Sau tháng tư, giảm còn khoảng mười tỷ.",
+  "start": 8.045,
+  "dur": 1.573
+ },
+ {
+  "block": "B13",
+  "i": 3,
+  "text": "Từ giữa tháng tám thì Fed dừng hẳn, bốn tháng liền không mua.",
+  "start": 9.964,
+  "dur": 2.508
+ },
+ {
+  "block": "B13",
+  "i": 4,
+  "text": "Giờ là mua lại, đúng lúc cuối năm.",
+  "start": 12.818,
+  "dur": 1.458
+ },
+ {
+  "block": "B14",
+  "i": 1,
+  "text": "Còn với vàng, mình nghĩ đợt mua này ít ý nghĩa.",
+  "start": 0,
+  "dur": 1.95
+ },
+ {
+  "block": "B14",
+  "i": 2,
+  "text": "Nó giảm rủi ro thị trường tiền bị tắc, kiểu lúc mọi người bán mọi thứ để lấy tiền mặt, kể cả vàng.",
+  "start": 2.296,
+  "dur": 4.527
+ },
+ {
+  "block": "B14",
+  "i": 3,
+  "text": "Nhưng nó không đổi hướng lãi suất.",
+  "start": 7.169,
+  "dur": 1.343
+ },
+ {
+  "block": "B14",
+  "i": 4,
+  "text": "Thứ quyết định vàng trong mấy tháng tới vẫn là Fed còn tăng thêm bao nhiêu lần.",
+  "start": 8.858,
+  "dur": 3.197
+ },
+ {
+  "block": "B14",
+  "i": 5,
+  "text": "Nếu bạn đọc tin Fed bơm tiền trở lại và nghĩ vàng sắp tăng vọt, thì theo mình, đó là đọc nhầm tin.",
+  "start": 12.402,
+  "dur": 4.182
+ },
+ {
+  "block": "B15",
+  "i": 1,
+  "text": "Về biểu đồ.",
+  "start": 0,
+  "dur": 0.555
+ },
+ {
+  "block": "B15",
+  "i": 2,
+  "text": "Ở khung ngày, đỉnh tuần này gần ba ngàn tám trăm năm mươi, vẫn dưới vùng cản ba ngàn tám trăm bảy mươi tới ba ngàn tám trăm tám mươi mình chỉ ra tuần trước, và thấp hơn đỉnh bốn ngàn một trăm năm mươi hồi tháng mười một.",
+  "start": 0.902,
+  "dur": 9.722
+ },
+ {
+  "block": "B15",
+  "i": 3,
+  "text": "Chuỗi đỉnh thấp dần từ tháng tám vẫn còn.",
+  "start": 10.969,
+  "dur": 1.819
+ },
+ {
+  "block": "B15",
+  "i": 4,
+  "text": "Nhưng ở dưới, đáy thứ Sáu giữ được ngay trên mức ba ngàn sáu trăm ba mươi của tuần trước, nên chuỗi đáy cao dần ở khung bốn giờ cũng chưa bị phá.",
+  "start": 13.134,
+  "dur": 6.266
+ },
+ {
+  "block": "B15",
+  "i": 5,
+  "text": "Vàng đang bị kẹp giữa hai vạch: khoảng ba ngàn sáu trăm ba mươi ở dưới, và ba ngàn tám trăm năm mươi tới ba ngàn tám trăm tám mươi ở trên.",
+  "start": 19.747,
+  "dur": 5.725
+ },
+ {
+  "block": "B16",
+  "i": 1,
+  "text": "Tuần sau là tuần đầy đủ cuối cùng trước kỳ nghỉ cuối năm.",
+  "start": 0,
+  "dur": 2.557
+ },
+ {
+  "block": "B16",
+  "i": 2,
+  "text": "Thứ Ba, Mỹ công bố giá sản xuất.",
+  "start": 2.904,
+  "dur": 1.327
+ },
+ {
+  "block": "B16",
+  "i": 3,
+  "text": "Thứ Tư, doanh số bán lẻ.",
+  "start": 4.576,
+  "dur": 0.832
+ },
+ {
+  "block": "B16",
+  "i": 4,
+  "text": "Thứ Năm, ngân hàng trung ương châu Âu và Anh họp.",
+  "start": 5.754,
+  "dur": 1.95
+ },
+ {
+  "block": "B16",
+  "i": 5,
+  "text": "Thứ Sáu, tới lượt Nhật Bản.",
+  "start": 8.051,
+  "dur": 1.209
+ },
+ {
+  "block": "B17",
+  "i": 1,
+  "text": "Nếu số liệu Mỹ tuần sau yếu, vàng có thể thử lại vùng ba ngàn tám trăm năm mươi tới ba ngàn tám trăm tám mươi.",
+  "start": 0,
+  "dur": 4.691
+ },
+ {
+  "block": "B17",
+  "i": 2,
+  "text": "Nhưng mình vẫn giữ điều kiện cũ: chỉ khi nến ngày đóng cửa trên ba ngàn tám trăm tám mươi, mình mới tin vàng đổi xu hướng.",
+  "start": 5.037,
+  "dur": 5.134
+ },
+ {
+  "block": "B17",
+  "i": 3,
+  "text": "Ngược lại, nếu thủng ba ngàn sáu trăm ba mươi, chuỗi đáy cao dần bị phá, vùng tiếp theo là ba ngàn sáu trăm, rồi ba ngàn năm trăm.",
+  "start": 10.517,
+  "dur": 5.265
+ },
+ {
+  "block": "B17",
+  "i": 4,
+  "text": "Mình nghiêng về việc vàng đi ngang trong khoảng ba ngàn sáu trăm bốn mươi tới ba ngàn tám trăm năm mươi trước kỳ nghỉ.",
+  "start": 16.128,
+  "dur": 4.721
+ },
+ {
+  "block": "B18",
+  "i": 1,
+  "text": "Trên đây là phân tích của mình, không phải lời khuyên đầu tư.",
+  "start": 0,
+  "dur": 2.377
+ },
+ {
+  "block": "B18",
+  "i": 2,
+  "text": "Bạn nghĩ đợt mua này của Fed chỉ là việc kỹ thuật, hay là nới lỏng trá hình?",
+  "start": 2.723,
+  "dur": 3.146
+ },
+ {
+  "block": "B18",
+  "i": 3,
+  "text": "Bình luận cho mình biết nhé.",
+  "start": 6.215,
+  "dur": 1.062
+ },
+ {
+  "block": "B18",
+  "i": 4,
+  "text": "Nếu thấy hữu ích, ủng hộ kênh bằng một lượt thích và đăng ký.",
+  "start": 7.623,
+  "dur": 2.656
+ }
+]

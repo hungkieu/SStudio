@@ -9,7 +9,7 @@
 //   GET  /api/rec?id=         các câu đã thu { "B01-03": { text, dur } }
 //   POST /api/rec/take?id=    một lượt thu dài + mốc bấm phím → cắt thành out/vo-rec/Bxx-ii.wav
 //   POST /api/rec/label?id=   { clip, text }: đổi lời ghi kèm câu đã thu
-//   POST /api/rec/build?id=   ["B01-01", ...]: ghép thành assets/vo/Bxx.m4a + assets/vo.json, nhận dạng giọng nếu tới được model
+//   POST /api/rec/build?id=[&asr=1]  ["B01-01", ...]: ghép thành assets/vo/Bxx.m4a + assets/vo.json; asr=1 thì nhận dạng giọng (lần lượt từng lượt)
 //   POST /api/script?id=&block=Bxx  thân mới của cụm trong script.md
 //   /videos/.../*.wav|m4a|json  nghe bản thu, file đã ghép, đọc vo.json
 // Chỉ nghe 127.0.0.1. Đọc mỗi lần gọi nên kịch bản mới hiện ngay, không cần bước dựng.
@@ -99,7 +99,7 @@ const subs = async (url, langs) => {
 // Một lượt thu (take) đọc liền nhiều câu; trang gửi kèm mốc bấm phím [{ c: "B01-03", text, t }] (giây từ lúc bắt đầu thu).
 // Server cắt take tại chỗ lặng gần mỗi mốc, câu đọc lại (bấm ↑) thì lấy lần đọc sau cùng. Mỗi câu thành out/vo-rec/Bxx-ii.wav
 // (PCM 48 kHz mono) kèm Bxx-ii.json { text, dur }. Ghép: câu từng cụm thành assets/vo/Bxx.m4a + assets/vo.json (như vo-mcp.mjs),
-// có nhận dạng giọng (ASR) thì thêm mốc từng chữ: vo.json[].words = [{ w, s, e }] (giây trong file cụm), chữ nghe khác có ok: false, heard.
+// ghép kèm ?asr=1 (nút "Ghép lại" của trang) thì nhận dạng giọng (ASR), thêm mốc từng chữ: vo.json[].words = [{ w, s, e }] (giây trong file cụm), chữ nghe khác có ok: false, heard.
 const RATE = 48000;
 const SPEECH_DB = -42; // ngưỡng coi là có tiếng (RMS 20 ms). Phòng ồn bị giữ lặng thừa thì nâng lên -38; mất âm cuối nhẹ thì hạ xuống -48.
 const CUT_HEAD = 0.12, CUT_TAIL = 0.15, PAD = 0.08, GAP = 0.45; // giây: bỏ tiếng gõ phím đầu/cuối take, chừa lặng quanh lời, lặng giữa các câu (như vo-mcp)
@@ -183,7 +183,11 @@ const WIN = process.env.WIN || "admin@192.168.2.105";
 const ASR_PY = "E:\\Git\\F5-TTS\\.venv\\Scripts\\python.exe"; // venv có torch CUDA + transformers, model PhoWhisper-medium (xem scripts/asr.py)
 const ASR_CMD = process.env.ASR_CMD || (process.platform === "win32" ? `${ASR_PY} scripts\\asr.py`
   : `ssh -o BatchMode=yes -o ConnectTimeout=4 ${WIN} "cd /d E:\\Git\\studio-v2 && ${ASR_PY} scripts\\asr.py"`);
-const asr = (pcm48) =>
+// Mỗi lượt asr.py tốn ~9 GB RAM và gần hết GPU 8 GB (đo 12/12/2026): chỉ cho một lượt chạy, lượt sau chờ.
+// ponytail: hàng đợi một chỗ; muốn nhẹ hơn thì đổi asr.py sang faster-whisper int8.
+let asrQ = Promise.resolve();
+const asr = (pcm48) => (asrQ = asrQ.catch(() => {}).then(() => asr1(pcm48)));
+const asr1 = (pcm48) =>
   new Promise((ok, fail) => {
     if (ASR_CMD === "off") return fail(new Error("ASR_CMD=off"));
     const n = Math.floor(pcm48.length / 6), pcm16 = Buffer.alloc(n * 2); // 48k → 16k: trung bình 3 mẫu
@@ -223,7 +227,7 @@ const align = (sents, heard) => {
 };
 
 // Ghép: câu nối nhau cách GAP giây lặng, chuẩn loudness giọng -16 LUFS, xuất AAC 48 kHz stereo. vo.json: thay cụm vừa ghép, giữ cụm khác.
-const recBuild = async (id, clips) => {
+const recBuild = async (id, clips, useAsr) => {
   const dir = recDir(id), meta = await recList(id), done = [];
   if (!clips.some((c) => meta[c])) throw err(400, "Không có câu nào đã thu trong danh sách ghép");
   await mkdir(join(VIDEOS, id, "assets/vo"), { recursive: true });
@@ -240,13 +244,13 @@ const recBuild = async (id, clips) => {
     const pcm = Buffer.concat(parts);
     let note = "";
     // ponytail: ASR chạy lại mỗi lần ghép (nạp model mỗi cụm); chậm thì giữ asr.py chạy thường trực.
-    await asr(pcm).then(
+    if (useAsr) await asr(pcm).then(
       (heard) => align(rows.map((r) => r.text), heard).forEach((w, k) => (rows[k].words = w)),
       (e) => (note = e.message),
     );
     vo.push(...rows);
     await ffmpeg(["-f", "wav", "-i", "pipe:0", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-f", "mp4", join(VIDEOS, id, `assets/vo/${block}.m4a`)], wav(pcm));
-    done.push({ block, n: list.length, dur: +t.toFixed(2), asr: note ? `không nhận dạng được: ${note}` : "ok", diff: rows.reduce((s, r) => s + (r.words?.filter((w) => w.ok === false).length || 0), 0) });
+    done.push({ block, n: list.length, dur: +t.toFixed(2), asr: !useAsr ? "skip" : note ? `không nhận dạng được: ${note}` : "ok", diff: rows.reduce((s, r) => s + (r.words?.filter((w) => w.ok === false).length || 0), 0) });
   }
   vo.sort((a, b) => a.block.localeCompare(b.block) || a.i - b.i);
   await writeFile(join(VIDEOS, id, "assets/vo.json"), JSON.stringify(vo, null, 1) + "\n");
@@ -301,7 +305,7 @@ createServer(async (req, res) => {
       const q = new URL(req.url, "http://x").searchParams, id = q.get("id");
       const body = req.method === "POST" ? Buffer.concat(await Array.fromAsync(req)) : null;
       const job = { "/api/rec": () => recList(id), "/api/rec/take": () => recTake(id, body), "/api/rec/label": () => recLabel(id, JSON.parse(body)),
-        "/api/rec/build": () => recBuild(id, JSON.parse(body)), "/api/script": () => saveBlock(id, q.get("block"), body.toString("utf8")) }[path];
+        "/api/rec/build": () => recBuild(id, JSON.parse(body), q.get("asr") === "1"), "/api/script": () => saveBlock(id, q.get("block"), body.toString("utf8")) }[path];
       if (!job || (path !== "/api/rec" && !body)) return send(res, 404, "Không có");
       return job().then((r) => send(res, 200, JSON.stringify(r), "application/json"), (e) => send(res, typeof e.code === "number" ? e.code : 500, e.message));
     }

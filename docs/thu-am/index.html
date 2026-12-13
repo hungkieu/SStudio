@@ -6,8 +6,8 @@
 <title>Thu âm</title>
 <!-- Tự thu giọng đọc theo script.md. Một lượt thu đọc liền nhiều câu, nhiều cụm: bấm ↓ khi sang câu kế, đọc vấp thì ↑ đọc lại.
      Lời tách từ dòng "- **Lời:**" của từng marker block:Bxx (cách tách câu như scripts/vo-align.py).
-     Server (scripts/docs-server.mjs, mục Thu âm): cắt lượt thu theo mốc thành out/vo-rec/Bxx-ii.wav, cụm đủ câu tự ghép ra assets/vo/Bxx.m4a + assets/vo.json,
-     nhận dạng giọng (scripts/asr.py, máy Windows) nếu tới được để lấy mốc từng chữ và đánh dấu chữ đọc khác kịch bản. Sửa cụm thì ghi thẳng script.md. -->
+     Server (scripts/docs-server.mjs, mục Thu âm): cắt lượt thu theo mốc thành out/vo-rec/Bxx-ii.wav, cụm đủ câu tự ghép ra assets/vo/Bxx.m4a + assets/vo.json (không nhận dạng, cho máy khỏi đơ),
+     nút "Ghép lại" mới nhận dạng giọng (scripts/asr.py, máy Windows, lần lượt từng cụm) để lấy mốc từng chữ và đánh dấu chữ đọc khác kịch bản. Sửa cụm thì ghi thẳng script.md. -->
 <style>
   :root { --bg: #f6f6f4; --side: #efefeb; --card: #fff; --ink: #16181d; --muted: #6b7079; --line: #e3e3df; --hover: #e4e4de; --rec: #dc2626; --ok: #16a34a; --warn: #d97706; --now: #fde68a; }
   @media (prefers-color-scheme: dark) {
@@ -72,7 +72,7 @@
   <label>Video<select id="video"></select></label>
   <label>Micro<select id="micSel"><option value="">Mặc định</option></select></label>
   <div id="blocks"></div>
-  <button class="btn" id="build" type="button" title="Ghép lại mọi cụm đã thu đủ câu (sau khi thu, cụm đủ câu tự ghép)">Ghép lại các cụm đủ câu</button>
+  <button class="btn" id="build" type="button" title="Ghép lại mọi cụm đủ câu và nhận dạng giọng để có mốc từng chữ. Nặng (~9 GB RAM, gần hết GPU): bấm khi thu xong hoặc lúc nghỉ. Sau mỗi lượt thu, cụm đủ câu tự ghép nhưng không nhận dạng.">Ghép lại + nhận dạng</button>
   <div id="built"></div>
 </aside>
 <main>
@@ -259,20 +259,20 @@ const loadVo = async () => {
   const list = await fetch(`/videos/${vid}/assets/vo.json${bust()}`).then((r) => (r.ok ? r.json() : [])).catch(() => []);
   vo = Object.fromEntries(list.map((v) => [`${v.block}-${pad2(v.i)}`, v]));
 };
-const build = async (list, prefix = "") => {
+const build = async (list, prefix = "", asr = false) => {
   if (!list.length) { status(prefix + "Đã lưu. Chưa có cụm nào đủ câu để ghép."); return; }
-  status(prefix + `Đang ghép ${list.map((b) => b.id).join(", ")} và nhận dạng giọng…`);
+  status(prefix + `Đang ghép ${list.map((b) => b.id).join(", ")}${asr ? " và nhận dạng giọng (lần lượt từng cụm, có thể vài phút)" : ""}…`);
   try {
-    const done = await api(`/api/rec/build?id=${encodeURIComponent(vid)}`, { method: "POST", body: JSON.stringify(list.flatMap((b) => b.sents.map((_, s) => `${b.id}-${pad2(s + 1)}`))) });
+    const done = await api(`/api/rec/build?id=${encodeURIComponent(vid)}${asr ? "&asr=1" : ""}`, { method: "POST", body: JSON.stringify(list.flatMap((b) => b.sents.map((_, s) => `${b.id}-${pad2(s + 1)}`))) });
     await loadVo();
-    const off = done.find((d) => d.asr !== "ok");
+    const off = done.find((d) => d.asr !== "ok" && d.asr !== "skip");
     const diff = done.reduce((s, d) => s + d.diff, 0);
-    status(prefix + `Đã ghép ${done.map((d) => d.block).join(", ")} vào assets/vo, cập nhật vo.json. ` + (off ? `Không có mốc chữ (${off.asr}).` : diff ? `${diff} chữ nghe khác kịch bản (gạch vàng).` : "Nhận dạng khớp kịch bản."), off ? "err" : "");
+    status(prefix + `Đã ghép ${done.map((d) => d.block).join(", ")} vào assets/vo, cập nhật vo.json. ` + (!asr ? "Chưa nhận dạng (bấm Ghép lại + nhận dạng khi thu xong)." : off ? `Không có mốc chữ (${off.asr}).` : diff ? `${diff} chữ nghe khác kịch bản (gạch vàng).` : "Nhận dạng khớp kịch bản."), off ? "err" : "");
     $("built").innerHTML = done.map((d) => `<div>${d.block}: ${d.n} câu, ${Math.floor(d.dur / 60)}:${pad2(Math.round(d.dur % 60))}</div>`).join("");
     draw();
   } catch (e) { status(`Ghép lỗi: ${e.message}`, "err"); }
 };
-$("build").onclick = () => build(blocks.filter((_, i) => full(i)));
+$("build").onclick = () => build(blocks.filter((_, i) => full(i)), "", true);
 
 // ---- Nghe ----
 const play = () => rec[clip()] && ((player.onended = null), (player.src = `/videos/${vid}/out/vo-rec/${clip()}.wav${bust()}`), player.play());

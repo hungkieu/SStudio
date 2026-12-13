@@ -14,7 +14,7 @@ Rút từ 10 khung hình tham khảo (kênh phân tích tài chính, nền tối
 | Biểu đồ | Panel xám nhạt hơn nền, tiêu đề màu nhấn nhạt góc trái trên, legend nằm trong dải đầu panel, trục mảnh, nguồn + ngày chữ nhỏ góc trái dưới. Phần dữ liệu cũ mờ, đoạn quan trọng sáng + glow, vùng chênh lệch tô gradient | Vừa có cảm giác "dữ liệu thật, có nguồn", vừa chỉ thẳng vào chỗ cần xem |
 | Chip / callout | Nền đỏ chữ trắng như bút dạ quang (tiêu đề báo, nhãn trục quan trọng). Callout = chấm tròn → nét → viên thuốc trắng chứa số | Nhấn chữ mà không đổi font, không đổi cỡ |
 | Chiều sâu | Lớp sau làm mờ (depth of field) khi lớp trước xuất hiện; kính lúp phóng to một thẻ | Chuyển cảnh mà không cắt cảnh, giữ mạch |
-| Chữ | Sans geometric (Inter), đậm cho nhãn, thường cho trục, số tabular | Sạch, "báo cáo phân tích" |
+| Chữ | Roboto (`shared/font.ts`, font cố định cho mọi video), đậm cho nhãn, thường cho trục, số tabular | Sạch, "báo cáo phân tích" |
 | Chuyển động (suy ra) | Đường giá vẽ dần, thẻ nảy vào lần lượt, nét đứt chạy dần, tiền/chấm chạy dọc đường nối, glow bật lên ở điểm chốt | Mỗi cảnh một ý, kết bằng một chỗ sáng |
 
 ## 2. Chuyển sang nền trắng

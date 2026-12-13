@@ -7,6 +7,7 @@ import { AbsoluteFill, Html5Audio, interpolate, Sequence, Series, useCurrentFram
 import { ease } from "./motion";
 import { mau } from "./shots/chung";
 import nhac from "./assets/audio/nhac-nen-moving-on-wayne-jones.mp3";
+import { FONT } from "./font";
 
 export type Line = { block: string; i: number; text: string; start: number; dur: number };
 export type Beat = readonly [block: string, from: number, kind: string, desc: string];
@@ -54,7 +55,7 @@ export const beatVideo = ({
     const t = (useCurrentFrame() + at) / FPS;
     const now = [...lines].reverse().find((l) => l.start <= t) ?? lines[0];
     return (
-      <AbsoluteFill style={{ background: mau.bg, color: mau.ink, fontFamily: "Inter, system-ui, sans-serif" }}>
+      <AbsoluteFill style={{ background: mau.bg, color: mau.ink, fontFamily: FONT }}>
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 40, height: "100%", padding: "80px 140px", boxSizing: "border-box" }}>
           <div style={{ fontSize: 34, lineHeight: 1.2, opacity: 0.6 }}>
             {block} · nhịp {n} · {beat[2]}
@@ -92,8 +93,8 @@ export const beatVideo = ({
     );
   };
 
-  // Nhạc nền: lặp đoạn 12–137 s của "Moving On", mỗi lần lặp chồng 2 s, mờ vào/ra; 0,11 ≈ thấp hơn giọng 22 dB (shared/assets/README.md).
-  const MUSIC = { from: 12 * FPS, len: 125 * FPS, step: 123 * FPS, fade: 2 * FPS, volume: 0.11 };
+  // Nhạc nền: lặp đoạn 12–137 s của "Moving On", mỗi lần lặp chồng 2 s, mờ vào/ra; 0,055 ≈ thấp hơn giọng 28 dB (0,11 trước 12/2026) (shared/assets/README.md).
+  const MUSIC = { from: 12 * FPS, len: 125 * FPS, step: 123 * FPS, fade: 2 * FPS, volume: 0.055 };
   const Music = () => (
     <>
       {Array.from({ length: Math.ceil(total / MUSIC.step) }, (_, k) => (

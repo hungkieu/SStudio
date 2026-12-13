@@ -8,6 +8,7 @@ import { useContext, type CSSProperties, type FC, type ReactNode } from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { BeatCtx } from "./beatVideo";
 import { dur, ease, useTween } from "./motion";
+import { FONT } from "./font";
 import { mau } from "./shots/chung";
 
 export const C = {
@@ -20,7 +21,7 @@ export const C = {
   line: mau.muted,
   card: `color-mix(in srgb, ${mau.ink} 6%, ${mau.bg})`,
 };
-export const FONT = "Inter, system-ui, sans-serif";
+export { FONT };
 
 // ── Thời điểm câu trong nhịp ─────────────────────────────
 // cue(i, frac): giây (tính từ đầu nhịp) câu i của cụm bắt đầu được đọc; frac 0–1 = mốc ước trong câu (theo độ dài câu). len: độ dài nhịp (giây).

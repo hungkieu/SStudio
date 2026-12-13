@@ -27,6 +27,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
    Asset 3D làm trong Blender (mô hình, nhân vật, chuyển động): chọn bằng `shared/3d/catalog.json`, cách thêm ở `shared/3d/README.md`. File `.blend` nằm trên máy Windows, không vào git. Xem ở preview `docs` (`/shots/#3d`).
    Làm video theo quy trình 7 bước (kịch bản > thumbnail + title > lời > audio > phân nhịp hình > hoàn thiện + khớp âm thanh > kiểm và xuất), dựng hình chỉ khi người dùng yêu cầu: cách đặt thư mục, mẫu file, điểm dừng ở `videos/README.md`. Người dùng đọc kịch bản ở preview `docs` (`/scripts/`), tự thu giọng ở `/thu-am/` (bước 4, cần máy Windows bật để có mốc từng chữ).
 4. Màu, font, easing, độ dài lấy từ theme/motion chung. Không cứng màu trong cảnh dùng chung.
+   **Font cố định: Roboto** cho mọi video, thumbnail, shot (người dùng yêu cầu 12/12/2026). Dùng `FONT` từ `shared/font.ts` (gói `@fontsource-variable/roboto`, OFL-1.1, chờ nạp đủ dấu tiếng Việt rồi mới render). Không khai báo font khác trong cảnh hay video. Chữ trong ảnh SVG dạng `data:` không nạp được font này: vẽ SVG inline.
 5. Mọi thứ chạy local. Không dùng dịch vụ render/sinh media trả phí hay API có key khi chưa được người dùng đồng ý cho video đó.
 6. Git không chứa video, âm thanh; media lưu và sao lưu ngoài git.
 

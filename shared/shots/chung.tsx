@@ -2,6 +2,7 @@
 // ponytail: màu ở đây vì repo chưa có theme.ts; có theme thì chuyển sang đó.
 import { AbsoluteFill } from "remotion";
 import { ease, useTween } from "../motion";
+import { FONT } from "../font";
 
 export const mau = {
   bg: "#0b0f17",
@@ -48,7 +49,7 @@ export const Khung: React.FC<{
       style={{
         backgroundColor: background,
         color: mau.ink,
-        fontFamily: "Inter, system-ui, sans-serif",
+        fontFamily: FONT,
       }}
     >
       <AbsoluteFill

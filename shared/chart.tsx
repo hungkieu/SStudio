@@ -7,6 +7,7 @@ import type { ReactNode } from "react";
 import { useId } from "react";
 import { interpolate } from "remotion";
 import { ease } from "./motion";
+import { FONT } from "./font";
 
 export type Ohlc = readonly [open: number, high: number, low: number, close: number];
 export type View = { readonly i0: number; readonly i1: number; readonly lo: number; readonly hi: number };
@@ -21,7 +22,7 @@ export const chartLight: ChartColors = {
   axis: "#d1d5db",
   up: "#16a34a",
   down: "#dc2626",
-  font: "'Avenir Next', Inter, system-ui, sans-serif",
+  font: FONT,
 };
 
 // Số kiểu Việt: 3.794,59 → "3.795" (làm tròn), dec = số chữ số thập phân.
