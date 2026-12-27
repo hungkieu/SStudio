@@ -126,7 +126,7 @@ Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp.
    - Nhịp dài (nhiều chục nhịp) nên giữ ở `beats.ts` trong thư mục video làm nguồn duy nhất, `Video.tsx` đọc từ đó; in bảng cho `TASKS.md` bằng `node scripts/beats-table.mjs videos/<kênh>/NNNN-<slug>`. Ví dụ: video 0001. Video giọng TTS liền một file dùng khung chung `shared/beatVideo.tsx` (Sequence theo nhịp, khung tạm, nhạc nền, chuyển cảnh giữa cụm), ví dụ `10-gio-di-ngu/0002`.
    - **DỪNG: người dùng xem trong Studio, duyệt nhịp hình.**
 6. **Hoàn thiện hình + khớp âm thanh.** Thay khung tạm bằng hình thật theo từng cụm. **Dùng lại trước:** chọn ảnh cắt giấy, nhạc nền, nhân vật giấy, bản đồ trong `shared/assets/catalog.json` (xem ở `/shots/#asset`), đọc phần kinh nghiệm trong `shared/assets/README.md`. Thiếu vật thì agent viết prompt theo đoạn phong cách chung trong `shared/assets/img/PROMPTS.md`, người dùng tạo bằng ChatGPT và lưu vào `shared/assets/img/`, agent thêm mục vào catalog; cảnh đọc ảnh theo tên, thiếu ảnh thì vẽ tạm (ví dụ `videos/kinh-te-88/0001-gia-tri-so-do/scenes.tsx`). Nhân vật giấy chuyển động dùng `shared/shots/intro/paperPerson.tsx`. Shot dùng được cho video khác thì làm ở `shared/shots/` theo README ở đó. Số liệu trên hình đối chiếu `ledger.json`/`research.md`. Điểm nhấn hình rơi đúng câu đang đọc (có `words` trong `vo.json` thì rơi đúng chữ). Thêm nhạc nền, tiếng động có giấy phép (ghi `SOURCES.md`), nhạc hạ xuống khi có lời. Nhạc mới để ở `shared/assets/audio/` và ghi vào catalog. Xong cụm nào kiểm 2–3 khung của cụm đó (`npx remotion still … --scale=0.4`).
-7. **Kiểm tra và xuất.** Video dài làm cả bước xuất trên máy Windows (`bash scripts/win.sh push` rồi `run`): render, chuẩn hóa loudness, mã hóa bản cuối; không render hay mã hóa trên Mac. Chuẩn hóa loudness, kiểm `ffprobe` và `ebur128` theo `AGENTS.md`. Xuất thêm `out/<slug>-thumb.jpg`, phụ đề `out/<slug>.srt` từ `vo.json` (có `words` thì chia dòng theo mốc chữ, mỗi dòng phụ đề tối đa 2 dòng chữ) và `out/<slug>-youtube.txt` (title, mô tả có mốc chương, nguồn, ghi công nhạc, dòng ghi nội dung AI). Giọng AI ghi rõ trong `SOURCES.md` để bật nhãn khi đăng. **DỪNG: báo kết quả kiểm, người dùng tự đăng.**
+7. **Kiểm tra và xuất.** Video dài làm cả bước xuất trên máy Windows (`bash scripts/win.sh push` rồi `run`): render, chuẩn hóa loudness, mã hóa bản cuối; không render hay mã hóa trên Mac. Chuẩn hóa loudness, rồi kiểm bằng `node scripts/kiem-xuat.mjs <file>` (khổ khác mặc định thì thêm `--size=RxC` theo spec). Xuất thêm `out/<slug>-thumb.jpg`, phụ đề `out/<slug>.srt` từ `vo.json` (có `words` thì chia dòng theo mốc chữ, mỗi dòng phụ đề tối đa 2 dòng chữ) và `out/<slug>-youtube.txt` (title, mô tả có mốc chương, nguồn, ghi công nhạc, dòng ghi nội dung AI). Giọng AI ghi rõ trong `SOURCES.md` để bật nhãn khi đăng. **DỪNG: báo kết quả kiểm, người dùng tự đăng.**
 
 ## Kinh nghiệm xuất và kiểm (video 0001, 12/2026)
 
@@ -139,6 +139,30 @@ Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp.
 - **Kiểm code:** `npm run lint` chỉ quét `src/` và `shared/` (cộng `tsc` toàn repo), không quét eslint thư mục `videos/`. Bảng cảnh dạng `"B01-3": () => {…hook…}` bị `react-hooks/rules-of-hooks` báo nhầm nếu chạy eslint riêng; vẫn chạy đúng vì được dựng như component.
 - **Xem nhiều ảnh:** `npx remotion ffmpeg` chỉ có bộ lọc `scale` (không `tile`, `pad`, `xstack`), máy không có PIL. Thu nhỏ bằng `sips -Z 140` rồi đọc từng ảnh; render khung kiểm bằng `npx remotion bundle` một lần rồi `npx remotion still <bundle> … --scale=0.3`.
 - **Kiểm hình trước khi người dùng xem:** render khung ở giữa mỗi chuyển động (vật bay, chữ hiện) chứ không chỉ đầu nhịp; người dùng soát được lỗi đè chữ, nhịp trống và giật khi sang nhịp.
+
+## Kinh nghiệm video nhạc (10-gio-di-ngu 0004, 0005, 12/2026)
+
+- **Hỏi trước, đo sau.** Nhận bài hát thì hỏi người dùng một lần: tempo (BPM), khổ hình, muốn nhiều hay ít chuyển động. Người dùng tạo nhạc nên thường biết sẵn tempo (người dùng nhắc 27/12/2026). Ở 0005 agent không hỏi, phải đo tempo và sửa khổ hình, chuyển động giữa chừng.
+- **Có BPM vẫn cần mốc phách đầu:** phách thứ k = mốc đầu + k × 60/BPM. Mốc đầu lấy từ tiếng trống hoặc tiếng đàn rõ đầu tiên. Nhạc đổi tempo hoặc người dùng không biết BPM thì đo bằng `librosa.beat.beat_track` (venv `E:\Git\F5-TTS\.venv`), ghi `nhip.json`. Số BPM librosa in ra chỉ là ước lượng (0005: in 95,7 nhưng khoảng cách phách thật ra khoảng 94,0), tính theo khoảng cách trung bình giữa các phách.
+- **Đo âm lượng file gốc trước tiên.** Bài 0005 chỉ −37 LUFS. Tăng lên −14 LUFS và chặn đỉnh (`volume` + `alimiter`) rồi mới nhận dạng lời và dựng.
+- **Mốc từng tiếng hát:** chạy `scripts/asr.py`, rồi khớp với lời người dùng gửi bằng edit distance; chữ hiện luôn lấy từ lời gửi, không lấy chữ máy nghe. Ba lỗi hay gặp:
+  - Đoạn nói hoặc nhạc thưa ở cuối bài bị bỏ sót: cắt riêng khúc 6–24 giây rồi nhận dạng lại.
+  - Tiếng đầu câu sau chỗ nghỉ bị gán quá sớm (vào lúc câu trước dứt): cách tiếng kế hơn 0,55 giây thì kéo về trước tiếng kế khoảng 0,27 giây.
+  - Khúc cắt không có lời làm `asr.py` không in gì: đừng coi là lỗi của cả bài.
+- **Chữ chạy vào theo nhịp:** cho câu dừng ở nửa phách gần tiếng đầu nhất, chạy trong 0,22 giây, bắt đầu sau khi câu trước hát xong. Bám nguyên phách dễ cắt mất tiếng cuối câu trước.
+- **Đèn bật tắt:** một phách sáng, một phách tắt, không chớp nhanh hơn 3 lần mỗi giây.
+- **Phụ đề hai dòng:** dùng `textWrap: "balance"` với từng tiếng là `span`, tránh rớt lẻ một chữ xuống dòng hai.
+- **Màu ra đúng `yuv420p` ngay từ Remotion:** thêm `--color-space=bt709` khi render (0005 kiểm bằng ffprobe), khỏi đổi dải màu ở bước ffmpeg.
+- **`tsconfig` chưa có `at`, `findLast`, `findLastIndex`:** dùng `filter` hoặc chỉ số mảng.
+- Video đơn giản 2 phút 24 giây, 800×1200 render khoảng một phút trên Windows: render cả bài rồi trích khung nhanh hơn chụp từng still.
+
+## Góc quay và hiệu ứng (video kể chuyện, video nhạc)
+
+- Mặc định là góc thẳng, nền yên. Chỉ đổi khi nói được lý do trong một câu: "đổi để người xem thấy hoặc cảm được gì". Không nói được thì giữ nguyên.
+- Lý do thường gặp: đổi cảm xúc, đổi người được chú ý, lộ ra điều bất ngờ, câu chốt.
+- Chọn 3–4 khoảnh khắc đắt nhất của bài trước, dồn góc lạ và hiệu ứng mạnh vào đó. Các cảnh còn lại làm nền cho chúng.
+- Ghi góc của các khoảnh khắc này trong kịch bản để người dùng duyệt trước khi xin ảnh.
+- Không có số góc tối thiểu. Ít góc mà đúng chỗ tốt hơn nhiều góc.
 
 ## Kinh nghiệm dựng bằng CapCut (thử 12/2026, video thử đã bỏ)
 

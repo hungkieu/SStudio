@@ -4,7 +4,7 @@
 #   bash scripts/win.sh push               Mac: git push → Windows: git pull --ff-only, rồi chép media Mac có sang Windows (ghi đè)
 #   bash scripts/win.sh pull               Mac: git pull --ff-only, rồi kéo media Windows có mà Mac chưa có (không ghi đè)
 #   bash scripts/win.sh pull <file...>     kéo đúng các file (đường dẫn tương đối repo), file text tự đổi CRLF → LF
-#   bash scripts/win.sh run "<lệnh cmd>"   chạy lệnh cmd trong E:\Git\studio-v2 (script .sh: "C:\Program Files\Git\bin\bash.exe" scripts/x.sh)
+#   bash scripts/win.sh run "<lệnh cmd>"   chạy lệnh cmd trong E:\Git\studio-v2 (script .sh: "C:\Program Files\Git\bin\bash.exe" scripts/x.sh, vì bash trơn là WSL)
 # Commit trên Windows: push lên GitHub từ phiên đăng nhập trên máy đó (qua ssh không có quyền push), rồi chạy `win.sh pull` trên Mac.
 # Đổi máy: WIN=user@host bash scripts/win.sh ...
 set -euo pipefail

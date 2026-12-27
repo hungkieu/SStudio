@@ -1,5 +1,5 @@
 // Font cố định cho mọi video, thumbnail, shot: Roboto (OFL-1.1), đóng gói theo repo (@fontsource-variable/roboto)
-// để Mac và Windows ra chữ như nhau, đủ dấu tiếng Việt. Không khai báo font khác trong cảnh hay video (AGENTS.md).
+// để Mac và Windows ra chữ như nhau, đủ dấu tiếng Việt. ESLint chặn nạp font khác trong shared/ và src/.
 // Chờ nạp xong cả 3 subset (latin, latin-ext, vietnamese) rồi mới render, tránh khung đầu dùng font dự phòng.
 import "@fontsource-variable/roboto";
 import { cancelRender, continueRender, delayRender } from "remotion";
