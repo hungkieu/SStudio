@@ -51,3 +51,5 @@ videos/*/*/gemini/
 
 # seek2mp4: Electron tải về, cache (tools/seek2mp4/render.mjs tạo lại được)
 tools/seek2mp4/.cache/
+videos/**/assets/gif/
+videos/**/assets/mau/

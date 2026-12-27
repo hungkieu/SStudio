@@ -1,0 +1,5 @@
+/* Chữ tiếng Việt đã sửa dấu bằng va-font.py. Chữ cái thường lấy từ gói gốc. */
+@font-face {
+  font-family: "Cherry Bomb One VN";
+  src: url("./cherry-bomb-one-vn.woff2") format("woff2");
+}
