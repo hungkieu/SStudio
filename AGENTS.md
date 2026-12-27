@@ -67,6 +67,7 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 ## Bố cục video dọc (9:16)
 
 - Vùng an toàn: chữ và chi tiết quan trọng không nằm trong 150px trên cùng, 400px dưới cùng, 140px mép phải (bị UI TikTok/Shorts che).
+- Video TikTok: chữ ở phía trên bắt đầu cách mép trên ít nhất **194px** (người dùng yêu cầu 27/12/2026: thêm 24px so với mức 170px của "Chưa ai muốn về").
 - 1–2 giây đầu phải có hook (chữ hoặc hình gây tò mò). Không mở đầu bằng logo/intro dài.
 - Phụ đề đốt vào video (burn-in): chữ to, viền hoặc nền tương phản, tối đa 2 dòng, dễ đọc trên điện thoại khi tắt tiếng.
 - Không dùng emoji làm thành phần đồ hoạ, trừ khi spec yêu cầu.
