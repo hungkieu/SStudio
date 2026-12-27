@@ -1,0 +1,8 @@
+{
+  "name": "seek2mp4-khoa",
+  "private": true,
+  "description": "Khóa phiên bản seek2mp4. Không nâng khi người dùng chưa đồng ý.",
+  "dependencies": {
+    "seek2mp4": "0.2.11"
+  }
+}

@@ -48,3 +48,6 @@ videos/*/*/gemini/
 *.blend
 *.blend1
 *.fbx
+
+# seek2mp4: Electron tải về, cache (tools/seek2mp4/render.mjs tạo lại được)
+tools/seek2mp4/.cache/

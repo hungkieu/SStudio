@@ -36,6 +36,8 @@ Quy tắc bắt buộc cho mọi LLM/agent làm việc trong repo này. Repo dù
 - Remotion (React) render local, một project ở gốc repo. Node 22+.
 - `ffmpeg`/`ffprobe`: bản brew nếu có, không thì `npx remotion ffmpeg` / `npx remotion ffprobe`.
 - Preview `npm run dev`, kiểm code `npm run lint`.
+- Xuất mặc định bằng Remotion. Cần xuất nhanh trên máy Windows (card NVIDIA): `node tools/seek2mp4/render.mjs <id> <out.mp4> [qp]`, hình do seek2mp4 vẽ, tiếng do Remotion xuất rồi ghép. Không dùng cho video có `<OffthreadVideo>` (seek2mp4 không hỗ trợ). Bản xuất cách này vẫn phải xem khung hình và kiểm như mục "Trước khi báo xong một bản xuất".
+- seek2mp4 khóa đúng 0.2.11 trong `tools/seek2mp4/`: không tự cập nhật, không gọi `npx seek2mp4`. Nâng bản phải hỏi người dùng và so lại từng khung với bản cũ.
 - Máy Windows (`admin@192.168.2.105`, repo ở `E:\Git\studio-v2`): mọi thao tác qua `bash scripts/win.sh up|push|run|pull`. Code đồng bộ qua GitHub (`origin`): `push` = Mac push rồi Windows `pull --ff-only`, `pull` = Mac `pull --ff-only`; media chép qua ssh. Sửa trên Windows thì commit và push từ phiên đăng nhập trên máy đó (qua ssh không có quyền push). Script `.sh` trên Windows chạy bằng `"C:\Program Files\Git\bin\bash.exe"` (`bash` trơn là WSL).
 
 ## Thông số xuất (mặc định, spec của video có thể ghi đè)
