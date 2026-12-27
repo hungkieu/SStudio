@@ -10,6 +10,8 @@
   "private": true,
   "dependencies": {
     "@fontsource-variable/roboto": "^5.3.1",
+    "@fontsource/charm": "^6.0.0",
+    "@fontsource/ma-shan-zheng": "^6.0.0",
     "@react-three/fiber": "^9.8.2",
     "@remotion/cli": "4.0.544",
     "@remotion/three": "4.0.544",

@@ -12,3 +12,5 @@ Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
 Config.setStudioPort(8080);
+// Cache của bundler không thấy ảnh mới thêm vào thư mục nạp bằng require.context: render vẫn thiếu ảnh mà không báo lỗi.
+Config.setCachingEnabled(false);
