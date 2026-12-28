@@ -15,6 +15,7 @@ videos/**/tts-log.txt
 .claude/skills/*
 !.claude/skills/studio/
 !.claude/skills/knowledge-storytelling/
+!.claude/skills/tach-fla/
 
 # Không đẩy video, âm thanh lên git. Lưu và sao lưu riêng (xem docs/WORKFLOW.md mục 4)
 *.mp4
@@ -53,3 +54,9 @@ videos/*/*/gemini/
 tools/seek2mp4/.cache/
 videos/**/assets/gif/
 videos/**/assets/mau/
+
+# Phim gấu: file Animate gốc và hình tách ra chỉ để tham khảo, chưa rõ giấy phép. Database nhãn thì vào git
+*.fla
+/shared/phim/tham-khao/*
+!/shared/phim/tham-khao/README.md
+!/shared/phim/tham-khao/bieu-cam.db

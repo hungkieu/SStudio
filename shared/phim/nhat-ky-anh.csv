@@ -1,0 +1,8 @@
+﻿ngay,anh,luot,khung,ket_qua,ly_do
+2026-12-29,1-nhan-vat,1,khung/dung.png,loại,"người dùng: đầu không được tròn. Nguyên nhân: khung mẫu vẽ đầu bầu dục, prompt ghi round. Số đo vẫn đạt (đầu 40,4%)"
+2026-12-29,1-nhan-vat,2,khung/dung.png,đạt,"đầu 35,9%; cao 2,78 đầu; nền trong suốt thật; má phình thấp hơn mẫu một chút"
+2026-12-29,2-dau,?,khung/dau.png,đạt,"mặt trống, cằm đủ"
+2026-12-29,3-dung,?,khung/dung-khong-dau.png,đạt,"lắp đầu vào chiếm 35,3% chiều cao; màu lệch nhẹ, chuẩn bằng code"
+2026-12-29,4-ngoi,?,khung/ngoi-khong-dau.png,đạt sau khi sửa bằng code,"tay bên trái ảnh thiếu một ngón, thay bằng bàn tay kia của chính ảnh: 4-ngoi-sua.png"
+2026-12-29,5-dung-thieu-tay,?,khung/dung-thieu-tay.png,đạt,"da ngả cam, cà vạt tươi hơn, chuẩn màu bằng code"
+2026-12-29,6-tay,?,khung/tay.png,đạt,"bắp tay xuôi hơn khung, bù bằng góc gốc 20 độ"

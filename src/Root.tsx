@@ -2,6 +2,7 @@
 // Shot: tự đăng ký từ shared/shots/catalog.json, không sửa ở đây.
 import { Composition, Folder } from "remotion";
 import { SHOT, shots } from "../shared/shots";
+import { ThuDongTac } from "../shared/phim/ThuDongTac";
 import { Video0001 } from "../videos/kinh-te-88/0001-gia-tri-so-do/Video";
 import { VideoThanhPhanNguyenTu } from "../videos/10-gio-di-ngu/0001-thanh-phan-nguyen-tu/Video";
 import { VideoNguyenToHoaHoc } from "../videos/10-gio-di-ngu/0002-nguyen-to-hoa-hoc/Video";
@@ -25,6 +26,9 @@ export const RemotionRoot: React.FC = () => {
           // thử props ở tab JSON của panel (nút Studio trên /shots/ mở thẳng shot). Không lưu ngược vào file.
           <Composition key={s.id} id={s.id} component={s.component} defaultProps={{ _props: s.props }} {...SHOT} />
         ))}
+      </Folder>
+      <Folder name="phim-gau">
+        <ThuDongTac />
       </Folder>
       {/* Mỗi kênh một thư mục, mỗi video một thư mục con đặt đúng tên thư mục video (NNNN-slug). */}
       <Folder name="kinh-te-88">
