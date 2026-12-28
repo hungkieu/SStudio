@@ -5,7 +5,15 @@
  * All configuration options: https://remotion.dev/docs/config
  */
 
+import { mkdirSync } from "node:fs";
+import { resolve } from "node:path";
 import { Config } from "@remotion/cli/config";
+
+// Windows: file tạm của render nằm ở out/tam/ (ổ E), không ghi vào ổ C. Không có lệnh nào đang render thì xóa được cả thư mục.
+if (process.platform === "win32") {
+  process.env.TEMP = process.env.TMP = resolve("out/tam");
+  mkdirSync(process.env.TEMP, { recursive: true });
+}
 
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");

@@ -137,7 +137,7 @@ Bước có **DỪNG** thì báo người dùng duyệt rồi mới làm tiếp.
 - **`win.sh run` chạy cmd**: chuỗi `move … && ffmpeg …` từng chết lặng ("cannot find the path"). Mỗi lần một việc, ghi ra tên file mới thay vì đổi tên rồi ghi đè. Lệnh dài chạy nền, log ra file trong `out/`.
 - Render dài 23 phút (41.652 khung) trên Windows mất khoảng 30 phút; file thô 264 MB.
 - **Kiểm code:** `npm run lint` chỉ quét `src/` và `shared/` (cộng `tsc` toàn repo), không quét eslint thư mục `videos/`. Bảng cảnh dạng `"B01-3": () => {…hook…}` bị `react-hooks/rules-of-hooks` báo nhầm nếu chạy eslint riêng; vẫn chạy đúng vì được dựng như component.
-- **Xem nhiều ảnh:** `npx remotion ffmpeg` chỉ có bộ lọc `scale` (không `tile`, `pad`, `xstack`), máy không có PIL. Thu nhỏ bằng `sips -Z 140` rồi đọc từng ảnh; render khung kiểm bằng `npx remotion bundle` một lần rồi `npx remotion still <bundle> … --scale=0.3`.
+- **Xem nhiều ảnh:** `npx remotion ffmpeg` chỉ có bộ lọc `scale` (không `tile`, `pad`, `xstack`), máy không có PIL. Thu nhỏ bằng `sips -Z 140` rồi đọc từng ảnh; render khung kiểm bằng `npx remotion bundle --out-dir=out/tam/bundle` một lần rồi `npx remotion still out/tam/bundle … --scale=0.3`. Không để bundle, bản render thử ở scratchpad hay `/tmp` (đều nằm ở ổ C, mỗi bundle tới 600 MB): tháng 12/2026 chúng làm đầy ổ C. Xong việc thì xóa `out/tam/`.
 - **Kiểm hình trước khi người dùng xem:** render khung ở giữa mỗi chuyển động (vật bay, chữ hiện) chứ không chỉ đầu nhịp; người dùng soát được lỗi đè chữ, nhịp trống và giật khi sang nhịp.
 
 ## Kinh nghiệm video nhạc (10-gio-di-ngu 0004, 0005, 12/2026)

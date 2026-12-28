@@ -12,6 +12,11 @@ const DAY = import.meta.dirname;
 const GOC = resolve(DAY, "../..");
 const REMOTION = join(GOC, "node_modules/@remotion/cli/remotion-cli.js");
 const SEEK = join(DAY, "node_modules/seek2mp4/dist/cli.js");
+// File tạm nằm ở out/tam/ như remotion.config.ts, không ghi vào ổ C.
+if (process.platform === "win32") {
+  process.env.TEMP = process.env.TMP = join(GOC, "out/tam");
+  mkdirSync(process.env.TEMP, { recursive: true });
+}
 // Electron, cache và kết quả kiểm máy nằm trong .cache/, không rải ra AppData.
 const env = { ...process.env, LOCALAPPDATA: join(DAY, ".cache") };
 
