@@ -10,6 +10,7 @@ import { VideoChuaAiMuonVe } from "../videos/10-gio-di-ngu/0004-chua-ai-muon-ve/
 import { VideoChuaAiMuonVeDoc } from "../videos/10-gio-di-ngu/0004-chua-ai-muon-ve/VideoDoc";
 import { VideoBongDen } from "../videos/10-gio-di-ngu/0005-bong-den/Video";
 import { VideoHaiConMeo } from "../videos/10-gio-di-ngu/0006-hai-con-meo/Video";
+import { VideoMocDiepPhiVu } from "../videos/10-gio-di-ngu/0007-moc-diep-phi-vu/Video";
 import { VideoVingroupViecLam } from "../videos/kinh-te-88/0005-vingroup-tao-viec-lam/Video";
 import { VideoGiaVangTuan0412 } from "../videos/kinh-te-88/0006-gia-vang-tuan-4-12/Video";
 import { VideoLuongToiThieu } from "../videos/kinh-te-88/0007-luong-toi-thieu-mat-viec/Video";
@@ -62,6 +63,9 @@ export const RemotionRoot: React.FC = () => {
         </Folder>
         <Folder name="0006-hai-con-meo">
           <VideoHaiConMeo />
+        </Folder>
+        <Folder name="0007-moc-diep-phi-vu">
+          <VideoMocDiepPhiVu />
         </Folder>
       </Folder>
     </>
