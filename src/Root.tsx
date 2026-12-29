@@ -2,7 +2,20 @@
 // Shot: tự đăng ký từ shared/shots/catalog.json, không sửa ở đây.
 import { Composition, Folder } from "remotion";
 import { SHOT, shots } from "../shared/shots";
+import { CanhSan } from "../shared/phim/CanhSan";
+import { HanhDong } from "../shared/phim/HanhDong";
+import { MoKet } from "../shared/phim/mo-ket/MoKet";
+import { BangHaNhan } from "../shared/phim/BangHaNhan";
+import { ChumDau } from "../shared/phim/ChumDau";
 import { ThuDongTac } from "../shared/phim/ThuDongTac";
+import { ThuThoai } from "../shared/phim/ThuThoai";
+import { Kho } from "../shared/phim/Kho";
+import { ThuHaNhan } from "../shared/phim/ThuHaNhan";
+import { ThuNet } from "../shared/phim/ThuNet";
+import { ThuVai } from "../shared/phim/ThuVai";
+import { VideoGioiThieu } from "../videos/phim-gau/0001-gioi-thieu/Video";
+import { VideoQuaTrinhLamPhim } from "../videos/phim-gau/0002-qua-trinh-lam-phim/Video";
+import { VideoVanBaoHeThong } from "../videos/phim-gau/0003-van-bao-he-thong/Video";
 import { Video0001 } from "../videos/kinh-te-88/0001-gia-tri-so-do/Video";
 import { VideoThanhPhanNguyenTu } from "../videos/10-gio-di-ngu/0001-thanh-phan-nguyen-tu/Video";
 import { VideoNguyenToHoaHoc } from "../videos/10-gio-di-ngu/0002-nguyen-to-hoa-hoc/Video";
@@ -28,7 +41,26 @@ export const RemotionRoot: React.FC = () => {
         ))}
       </Folder>
       <Folder name="phim-gau">
+        <BangHaNhan />
+        <ChumDau />
         <ThuDongTac />
+        <ThuThoai />
+        <Kho />
+        <ThuHaNhan />
+        <ThuNet />
+        <ThuVai />
+        <Folder name="canh-san">
+          <CanhSan />
+          <HanhDong />
+          <MoKet />
+        </Folder>
+        <Folder name="0001-gioi-thieu">
+          <VideoGioiThieu />
+        </Folder>
+        <Folder name="0002-qua-trinh-lam-phim">
+          <VideoQuaTrinhLamPhim />
+          <VideoVanBaoHeThong />
+        </Folder>
       </Folder>
       {/* Mỗi kênh một thư mục, mỗi video một thư mục con đặt đúng tên thư mục video (NNNN-slug). */}
       <Folder name="kinh-te-88">

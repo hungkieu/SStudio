@@ -1,0 +1,123 @@
+You are the character artist for my own 2D paper-doll cartoon, a deadpan comedy set in a Chinese immortal-cultivation (xianxia) world. You are working inside my repository, E:\Git\studio-v2. All paths below are relative to that folder. Read this whole brief first, then make TWELVE pictures of LOOSE PARTS for six supporting characters.
+
+WHY LOOSE PARTS
+I animate these characters like paper dolls: the head, the ear, the front hair, the back hair and the body are separate pieces that I stack and move by code. So hair is NEVER drawn on a head, and hair or a head is NEVER drawn on a body.
+
+FILES TO READ
+- Main character, approved: shared/phim/khung/ha-nhan/bo/G0-nhan-vat.png. The new characters stand next to this one. Match its body size, its thick even black line and its LOW AMOUNT OF DETAIL.
+- Layout guides, all in shared/phim/khung/vo-luong-tong/. The guide has the same name as the picture. Open it before drawing.
+- How the parts look when stacked (only to understand them, never draw this): the files ending in -chuan.png in the same folder.
+- shared/phim/thu/vo-luong-tong/C1.png: an earlier try of the senior brother. Take ONLY its haircut idea and its main colours. It is far too detailed and it was drawn in one piece: do not repeat that.
+
+  No. | Picture (.png)   | Parts, left to right
+  1   | dau-chung        | bald head from the front, bald head from behind, one ear
+  2   | dai-su-huynh-1   | front hair, ponytail, body
+  3   | dai-su-huynh-2   | two bodies
+  4   | nhi-su-ty-1      | front hair, back hair, body
+  5   | tieu-su-muoi-1   | front hair, one pigtail, two bodies
+  6   | tieu-su-muoi-2   | two bodies
+  7   | nguyen-anh-1     | front hair, beard, back hair
+  8   | nguyen-anh-2     | two bodies
+  9   | phan-dien-1      | front hair, one horn, back hair
+  10  | phan-dien-2      | two bodies
+  11  | thien-kieu-1     | front hair, back hair
+  12  | thien-kieu-2     | two bodies
+
+  Save each one as shared/phim/thu/vo-luong-tong/<picture>.png
+
+HOW TO WORK
+- Use your built-in image generation tool. NEVER draw the pictures with code (no SVG, no PIL, no canvas, no HTML). If you have no image generation tool, stop and tell me. Do not use a paid API or ask for an API key.
+- References for every picture: G0-nhan-vat.png and that picture's guide. From picture 3 on, also add my approved dai-su-huynh-1.png for the drawing style. For the second picture of a character, also add the first picture of the same character. Only pictures 2 and 3 also get C1.png.
+- ORDER AND STOP: make pictures 1 and 2. Then STOP, show them to me and wait for my OK. After my OK, do the other ten in the order of the table without asking again.
+- One picture per generation. Send STYLE and GENERAL RULES together with the description of that one picture.
+- Save the original PNG, unscaled and uncropped, with its transparency. Then:
+  1. Run: E:/Git/F5-TTS/.venv/Scripts/python.exe -X utf8 shared/phim/kiem-do-nen.py dai-su-huynh-1   (with that picture's name)
+  2. Open the picture, look at it, and go through the CHECKLIST.
+- If a check fails, rename the bad file to dai-su-huynh-1-l1.png, -l2.png and so on, then generate again with the problem stated clearly. At most 3 attempts per picture. After the third, keep the best one under the exact name, note what is wrong, and go on.
+- If the tool cannot make a transparent background, use flat pure green (#00ff00), or flat pure magenta (#ff00ff) for the youngest sister who wears green, and say so. Do not cut anything out yourself.
+- Create files only in shared/phim/thu/vo-luong-tong/. Do not change any other file, do not install anything, do not commit.
+- At the end report in Vietnamese: each picture, number of attempts, check result, and anything still wrong. Do not call a picture good if its check failed.
+
+STYLE: simple, bold, colourful cartoon
+- LINE: black outline of one even thickness, the same as on the main character. Inner lines almost as thick, and few of them.
+- COLOUR: strong, clean, saturated colours in LARGE simple areas. Not pastel, not faded. The richness comes from the colours, not from decoration.
+- SHADING: every area has its base colour plus ONE darker tone with a hard edge. No gradients, no airbrush, no gloss, no texture.
+- HAIR: 8 to 10 big tapered locks with pointed tips, clearly overlapping, each with its own outline. Under the locks one darker tone. In the whole hair only 2 or 3 small sharp highlights. No fine strands, no loose single hairs. It must not be one plain flat shape either.
+- CLOTHES: 4 to 6 short fold lines per body, one shadow tone. Hem bands are plain stripes. NO embroidery, NO patterns, NO gold ornaments, no chains, no jade pendant, no tassel (those belong to the main character).
+- ORNAMENT: only the one named in the description, simple and chunky.
+
+GENERAL RULES
+1. The parts of one picture never touch or overlap each other or the edges of the picture. Clear empty space between them.
+2. Size and position of every part exactly as in its guide. All bodies share one build. Never enlarge a part to fill the space.
+3. The guide is only a rough layout with pale colours. Do not copy its flat look, its bones, joints, grey body or the "GUIDE" label.
+4. BODIES HAVE NO HEAD AND NO HAIR. A complete short neck, porcelain white, with a smooth rounded top at the top red joint. Collar and both shoulders completely drawn, because hair no longer hides them. These are clean paper-doll parts, not injuries.
+5. Pose: every joint sits on its joint in the guide. Blue bones are the limbs on the left side of the picture, orange bones the limbs on the right side, red is the spine. Dashed bones are hidden behind the body.
+6. FRONT HAIR is a loose hairpiece, like a wig seen from the front, with nobody inside. It is one connected piece that covers the top of the skull. The opening for the face is EMPTY and transparent: no skin, no face, no head outline, no ear. The fringe stops where the guide shows it, and the side locks end at the height of the chin: they never reach the shoulders.
+7. BACK HAIR is a complete loose piece, fully drawn also where the head will cover it. No skin, no ear.
+8. Porcelain white skin, human hands with five fingers. Black cloth boots with thin soles, as on the main character. NO animal ears.
+9. Fully transparent background, a PNG with a real alpha channel, also between arms, legs and body. White parts stay solid. No ground, no shadow, no checkerboard, no glow, no text, no signature.
+10. Original designs only. Do not imitate any character from an existing film, game, comic or show.
+11. Format: landscape 3:2 (1536 x 1024).
+
+THE PICTURES
+
+1. dau-chung. Three parts, shared by all six characters.
+  Left: a completely bald human chibi head turned three-quarters to the left: full cheeks, small rounded chin, smooth skull. Porcelain white, one light grey hard-edged crescent of shade along the right side. FACE COMPLETELY EMPTY: no eyes, eyebrows, nose, mouth. NO ears, no hair, no neck.
+  Middle: the same bald head from behind, plain white, no ears, no neck.
+  Right: one small loose human ear, porcelain white, black outline, one simple inner line. The side that joins the head is on the left.
+
+SENIOR BROTHER, a proud handsome swordsman. Black hair with cool dark blue shadows and highlights. Pure white long robe, wide plain royal-blue hem and collar bands, royal-blue lining inside the wide sleeves, black belt, plain black wrist guards.
+2. dai-su-huynh-1.
+  Left, front hair: parted in the middle, curved locks to both sides of the forehead, one pointed lock at each temple, hair combed back to the crown. One simple plain golden crown on top.
+  Middle, ponytail: one big thick curved ponytail made of 4 or 5 large pointed locks, starting with a rounded end at the upper left.
+  Right, body: standing. The hand on the left side is a closed fist held out, EMPTY, as if gripping a sword that I add later. The other hand on the hip.
+3. dai-su-huynh-2.
+  Left: standing with arms crossed. Right: a big sword slash to the left, wide lunge, the arm on the left side stretched out with a closed EMPTY fist, robe and sleeves swinging. No sword.
+
+SECOND SISTER, cold and elegant. Very dark violet hair with brighter violet highlights. Long deep rose-pink dress with wide sleeves and plain plum hem bands, a plain violet shawl over the shoulders, plum sash.
+4. nhi-su-ty-1.
+  Left, front hair: parted in the middle, smooth curved locks framing the face, a small bun on the crown with ONE simple rose-pink hairpin. No flowers.
+  Middle, back hair: a wide curtain of long hair to the waist, 7 or 8 big locks with pointed tips, rounded at the top.
+  Right, body: standing, both hands folded in front.
+
+YOUNGEST SISTER, cheerful and careless. Warm chestnut hair with orange-brown highlights. Short bright leaf-green jacket with plain orange hem bands, white pleated skirt to the middle of the calf, a small plain orange cloth bag worn across the body.
+5. tieu-su-muoi-1.
+  First, front hair: a full straight fringe of 5 or 6 chunky locks, a short lock at each side. NO pigtails here.
+  Second: ONE short pigtail, the left one, hanging down in 3 pointed locks, with one red ribbon bow at its upper right end. I mirror it for the other side.
+  Third, body: standing, arms hanging down.
+  Fourth, body: standing, holding a small animal in both arms in front of the chest. For this picture also use shared/phim/thu/vo-luong-tong/D5.png: draw the small orange beast from the left half of it, without its crown, sitting in the arms.
+6. tieu-su-muoi-2.
+  Left: bending down to pick something up, knees bent, the arm on the left side reaching to the ground, hand open and empty. Right: standing, the arm on the left side stretched out to the left with an open hand, palm up.
+
+OLD MASTER, solemn and a little pompous. Silver-white hair with clear blue-grey shadows. Golden-yellow Taoist robe with very wide sleeves, plain dark red hem bands and belt.
+7. nguyen-anh-1.
+  Left, front hair: only a thin band of hair combed back from a high bare forehead, with one longer lock on the right side.
+  Middle, beard: a long pointed beard of 5 big locks, with a flat upper edge that follows the chin. No moustache, no mouth.
+  Right, back hair: hair combed up over the whole back of the head, with one round topknot and a plain wooden pin.
+8. nguyen-anh-2.
+  Left: standing with arms crossed, the wide sleeves hanging. Right: the same body from BEHIND, arms hidden in front of the body, plain back of the robe, heels towards the viewer.
+
+VILLAIN, theatrical. Black hair with strong purple highlights. Deep purple cloak with a high stiff standing collar and bright crimson lining, black robe, crimson belt.
+9. phan-dien-1.
+  Left, front hair: wild, swept back in big sharp locks, one single silver lock at the front.
+  Middle: ONE curved dark brown horn, the left one, with 3 simple ridges, as in the guide. I mirror it for the other side.
+  Right, back hair: a big wild mass of long uneven sharp locks. No horns.
+10. phan-dien-2.
+  Left: standing, both hands hidden inside the sleeves in front of the body. The high collar stands to both sides of the neck and leaves the neck free. Right: the same body from BEHIND, a plain purple cloak, heels towards the viewer.
+
+YOUNG GENIUS, a spoiled rich young cultivator. Dark brown hair with warm reddish-brown highlights. Bright sky-blue long robe, white inner collar, white belt. I recolour this blue later for three more people: use only this one blue and its darker shadow, and no blue in the hair.
+11. thien-kieu-1.
+  Left, front hair: a short parted fringe, a pointed lock at each side, and a plain sky-blue headband across the forehead.
+  Right, back hair: shoulder-length hair in big pointed locks, a small knot on top, the sky-blue headband tied at the back with two short ends.
+12. thien-kieu-2.
+  Left: standing, both arms thrown up in wild excitement, hands open. Right: the same pose seen from BEHIND.
+
+CHECKLIST for every picture
+- Right number of loose parts, in the right order, none touching another or the edge?
+- No hair on any head or body, no head on any body, empty transparent face opening in every front hair?
+- Next to G0-nhan-vat.png: same line thickness and about the same amount of detail? If there is embroidery, a pattern, gloss or many thin lines, it fails.
+- Hair made of big locks with one shadow tone, colours strong and clean?
+- Two arms, two legs, five fingers on every visible hand, pose and size as in the guide?
+- Real transparent background, no guide marks, no text?
+
+Start now with pictures 1 and 2, then stop and wait for my OK.

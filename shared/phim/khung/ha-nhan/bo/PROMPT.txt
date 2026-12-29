@@ -1,0 +1,100 @@
+You are the character artist for my own 2D paper-doll cartoon. You are working inside my repository, E:\Git\studio-v2. All paths below are relative to that folder. Read this whole brief first, then produce NINE separate pictures, one after another, in the order given below, and save each one yourself.
+
+FILES TO READ
+- Approved character: shared/phim/khung/ha-nhan/bo/G0-nhan-vat.png. It is the only reference for design, line and colours.
+- Layout guides, all in shared/phim/khung/ha-nhan/bo/. Open and look at each one before drawing its picture.
+
+  Picture | Guide                | Save the finished picture as
+  G1      | G1-dau.png           | shared/phim/thu/ha-nhan/G1.png
+  G2      | G2-dung.png          | shared/phim/thu/ha-nhan/G2.png
+  G3      | G3-ngoi.png          | shared/phim/thu/ha-nhan/G3.png
+  G4      | G4-noi.png           | shared/phim/thu/ha-nhan/G4.png
+  G5      | G5-so.png            | shared/phim/thu/ha-nhan/G5.png
+  G6      | G6-biet-than.png     | shared/phim/thu/ha-nhan/G6.png
+  G7      | G7-chay.png          | shared/phim/thu/ha-nhan/G7.png
+  G8      | G8-danh.png          | shared/phim/thu/ha-nhan/G8.png
+  G9      | G9-tay.png           | shared/phim/thu/ha-nhan/G9.png
+
+HOW TO WORK
+- Use your built-in image generation tool. Give it TWO reference images every time: G0-nhan-vat.png and the one guide for that picture. NEVER draw the pictures with code (no SVG, no PIL, no canvas, no HTML). If you have no image generation tool, stop and tell me; do not make a substitute. Do not use a paid API or ask for an API key.
+- One picture per generation. Never put several guides into one picture, and never make a collage of the whole set.
+- I have already approved the skeletons and this brief. For this task you do not need the approval stops described in shared/phim/README.md: do all nine pictures without asking me.
+- Before each generation, include the CHARACTER and GENERAL RULES sections in what you send to the image tool, together with the description of that one picture.
+- Save the original PNG from the tool, unscaled and uncropped, with its transparency, under the exact name in the table. If the tool saves somewhere else, copy the file there.
+- After saving each picture, do two checks:
+  1. Run: E:/Git/F5-TTS/.venv/Scripts/python.exe shared/phim/kiem-bo.py G1   (with that picture's number)
+  2. Open the saved picture, look at it, and go through the CHECKLIST at the end.
+- If a check fails, rename the bad file to G1-l1.png, G1-l2.png and so on, then generate again with the problem stated clearly. At most 3 attempts per picture. After the third, keep the best one under the exact name, note what is wrong, and go on.
+- If the tool cannot make a transparent background, do not fake it and do not cut it out yourself: save the picture on a flat pure green (#00ff00) background and say so in the report. The check will then complain about transparency; that alone is not a reason to generate again.
+- Create files only in shared/phim/thu/ha-nhan/. Never overwrite 1-nhan-vat.webp or 1-nhan-vat-l1.png. Do not change any other file, do not install anything, do not commit.
+- At the end, run the check once more without a number, then report in Vietnamese: a table with each picture, number of attempts, check result, and anything still wrong. Do not call a picture good if its check failed.
+
+THE CHARACTER (identical in every picture)
+- Outer coat: long open coat, dark slate blue (#4e5967), to the middle of the shins, wide plain sleeves, a narrow flat band of slightly lighter blue down each front edge.
+- Inner robe: plain light grey (#b4b4b4), cross-collared, slightly longer than the coat. Wide dark grey collar band; the flap on the RIGHT side of the picture crosses over the other, like the letter y. A little white undershirt shows at the neck. Narrow dark grey cloth belt.
+- A small round pale jade ring on a dark cord with a short red tassel hangs from the front of the belt.
+- White cloth leg wraps, black ankle boots with thin dark grey soles.
+- Human hands, pale off-white, five fingers, same black outline.
+- Straw hat (picture G1 only): golden brown brim, lighter crown, dark navy cloth band, three short black hairs poking out of the top.
+
+GENERAL RULES
+1. Line and colour: even black outline of one medium width, flat colours, one darker tone for a few simple folds. No gradients, no shine, no texture, no soft shading. Not kawaii, not a sticker, no white border.
+2. Size: draw every figure at exactly the size and position of its guide. All bodies share ONE scale, with the same line thickness, shoulder width, sleeve width and boots. Never enlarge a figure to fill the picture. Empty space is intentional.
+3. Pose: every shoulder, elbow, wrist, hip, knee and ankle sits on its joint in the guide. Blue bones are the limbs on the left side of the picture, orange bones the limbs on the right side, red is the spine. Dashed bones are hidden behind the back.
+4. The guide is only a layout. Never draw bones, joints, the grey body or the "GUIDE" label.
+5. BODIES HAVE NO HEAD. In pictures G2 to G8 draw the body only: no head, no face, no ears, no hat, no hair. The heads are separate parts that I place on top later. These are clean paper-doll parts, not injuries: each body has a complete short off-white neck with a smooth rounded top at the top red joint, and the whole collar and both shoulders are fully drawn. Keep the space above the neck empty.
+6. Figures in one picture must not touch or overlap each other. Leave clear empty space between them.
+7. Clothes follow the action: the open coat and the sleeves swing with the movement, but stay the same garment with the same length and the same parts.
+8. Background: fully transparent, a PNG with a real alpha channel, also between arms, legs and body. White and pale parts stay solid. No ground, no shadow, no checkerboard, no white glow, no speed lines, no effects, no text, no numbers.
+9. Format: landscape 3:2 (1536 x 1024) for all nine pictures.
+
+THE NINE PICTURES
+
+G1. TWO LOOSE HEADS WITH THE HAT.
+  Left: the head exactly as in the approved character, turned three-quarters to the left, wearing the straw hat. Steamed-bun shape, flat grey crescent of shade on the right, both black ears in front of the brim. FACE COMPLETELY EMPTY: smooth blank white, no eyes, nose, mouth or eyebrows. The chin is fully drawn, no neck.
+  Right: the same head and hat seen from BEHIND. The round brim covers the ears; only the white lower back of the head shows below it. Navy band and three hairs visible. No face, no neck.
+
+G2. THREE STANDING BODIES.
+  Left: turned three-quarters to the left, both hands clasped behind the back, elbows pushing the sleeves outward, no hand visible. Same body as the approved character.
+  Middle: the same body, but the whole arm on the LEFT side of the picture is absent, sleeve and hand included. The left edge of the coat is one clean, complete outline from shoulder to hem: no stump, no sleeve opening, no hole.
+  Right: the body seen from BEHIND. Plain blue back of the coat with one centre seam, no lapels, no belt and no jade visible, both hands clasped on the lower back in plain view, heels towards the viewer.
+
+G3. TWO SITTING BODIES, cross-legged on the floor, turned three-quarters to the left, back straight. The robe stretches over the knees, the coat falls to both sides.
+  Left: one hand resting on each knee.
+  Right: both hands hold up a small open booklet in front of the chest: a worn yellow almanac with curled corners. The covers face the viewer and are blank.
+
+G4. THREE TALKING BODIES, standing, turned three-quarters to the left.
+  Left: polite greeting, one fist cupped in the other palm in front of the chest, leaning forward a little.
+  Middle: arms crossed over the chest, stubborn.
+  Right: stunned, stiff as a board, both arms hanging straight down at the sides, fingers straight.
+
+G5. TWO FRIGHTENED BODIES.
+  Left: jumping back in alarm, body leaning to the right, knees bent, both hands raised beside the shoulders, palms open to the front, fingers spread.
+  Right: freezing in the middle of a step: the leg on the left side is lifted high to step forward, the body already pulls back, both arms held out low for balance.
+
+G6. TWO BODIES.
+  Left: squatting on the floor, curled up small, both arms wrapped around the knees, turned to the left. The coat spreads on the floor behind.
+  Right: standing with a helpless shrug, elbows at the sides, both forearms out to the sides, palms up, empty hands.
+
+G7. TWO ESCAPING BODIES, moving to the left.
+  Left: running away in panic, body leaning forward, front knee high, back leg kicked out behind, arms pumping, coat flying out behind to the right.
+  Right: sneaking on tiptoe, body bent forward a little, one knee lifted, both hands held up in front of the chest with limp wrists.
+
+G8. TWO FIGHTING BODIES, facing left.
+  Left: a straight punch: the arm on the left side stretched out fully to the left with a closed fist, the other fist at the waist, wide firm stance.
+  Right: a high front kick to the left: one leg stretched out with the sole of the boot facing left, the other leg straight on the ground, both fists held up in guard.
+
+G9. THREE LOOSE ARMS in a row, no body. They belong to the missing arm in picture G2. Each arm is one complete piece from shoulder to fingers: shoulder end on the right, closed and smoothly rounded, elbow bent, wide blue sleeve hanging from the forearm, a little of the dark inside of the sleeve and the grey inner sleeve visible at the wrist. The sleeves are identical.
+  Left: index finger pointing to the left, other fingers folded.
+  Middle: open hand, five fingers spread, palm facing the viewer.
+  Right: closed fist, knuckles to the left.
+
+CHECKLIST for every picture
+- Right number of figures, in the right order, none touching another?
+- G2 to G8: no head, no hat, clean rounded neck?
+- Same size and line thickness as the guide and the other pictures?
+- Joints match the guide, two arms and two legs (unless stated), five fingers on every visible hand?
+- Same clothes: blue coat, grey robe, y-shaped collar, belt, jade ring (except from behind), leg wraps, black boots?
+- Real transparent background, no guide marks, no text?
+
+Start now with picture G1.

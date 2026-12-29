@@ -1,0 +1,70 @@
+You are the artist for my own 2D paper-doll cartoon, a deadpan comedy in a Chinese immortal-cultivation (xianxia) world. You work in my repository; paths are relative to its root. My message names ONE item from the list below. Make only that item.
+
+HOW TO WORK
+- Use your built-in image generation tool. NEVER draw with code (no SVG, PIL, canvas, HTML). No paid API, no API key: if you have no image tool, stop and say so.
+- STYLE REFERENCE for everything: shared/phim/thu/ha-nhan-2/than-lap.png, the approved main character. Look at it first and give it to the image tool. Copy its thick even black outline, its few inner lines, its strong flat colours and its hard-edged single shade. Never draw this character.
+- Save as named below. Before drawing again, rename the old file with -l1, -l2 ... Never delete one. Create files only in shared/phim/thu/phu-2/. Change no other file, install nothing, commit nothing.
+- After each attempt run the check command, open the picture and the assembled picture that the command writes, and judge them as a strict art director: would this look good next to the main character in a finished cartoon? List the two worst weaknesses. If a check fails or a weakness is visible at a glance, draw again with that problem named clearly. At most 2 attempts, my quota is small. Leave the best one under the exact name.
+- Answer in at most 6 lines: attempts, check output, remaining weaknesses.
+
+COLOUR: backgrounds are muted and dark, characters stand out from them. the costume has ONE clear, clean main colour that is recognised at a glance and stands out from a dark brown background, plus black and white and one small accent. Clear but not neon. No dark grey-purple mud. One darker tone per area. Hair is almost black, dark brown or silver.
+Original designs only. Do not imitate a character or place from an existing film, game, comic or show. No text, no signature.
+
+=== CHARACTERS ===
+Save as shared/phim/thu/phu-2/<name>.png, landscape 1536 x 1024, fully transparent PNG with a real alpha channel, no shadow or glow. Files with -v1 or -v2 are rejected rounds.
+Give the image tool two pictures: 1. the guide shared/phim/khung/phu-2/<name>.png (copy position, size, pose, proportions and every outline, not the flat shapes and plain colours), 2. shared/phim/thu/phu-2/gemini-nhi-su-ty-3.webp (match drawing quality, line, hair strands, skin, calm colours).
+Check: E:/Git/F5-TTS/.venv/Scripts/python.exe -X utf8 shared/phim/khung/ve-vai.py kiem <name>
+
+THE THREE PARTS, left to right. I stack them like paper dolls: back hair at the bottom, then the body, then the head on top.
+1. HEAD WITH THE HAIR THAT GROWS ON TOP: face, ear, fringe, crown of the head, bun or knot, ornaments and a few thin loose strands. No long hair hanging down behind it, no neck.
+2. BACK HAIR alone: the hair that falls behind the head and back, one complete loose piece, also drawn where the head will cover it. No skin, no ear, no ornament. Darker than the hair on top, because it lies in the shade.
+3. BODY without head and without hair. At the top a very short, wide skin-coloured neck rises from the layered collar.
+
+FACE SHAPE, copy the outline exactly from IMAGE 1, it is measured for this type of character: soft and slim for the second sister, round and full for the youngest sister, firmer for the senior brother, broad for the old master. Head turned three-quarters to the left: the face lies toward the left, the hair bulges out behind the ear on the right. The chin is always rounded, never pointed, no straight jaw lines. Skin colour as in the guide, a well-drawn ear. The face is COMPLETELY EMPTY: no eyes, eyebrows, nose, mouth or blush.
+
+HAIR, the most finely drawn part: full volume that stands clear of the skull, combed in a clear flow, shown by many fine tapered strand lines, dense at the hairline and the hair tie. Groups of strands overlap. A soft broken highlight only a little lighter than the hair, never white. Lines inside the hair are thin and dark brown, one third of the outer outline. Never fat flat triangular slabs like a plastic wig.
+
+CLOTHES simpler than the head: soft cloth, six to ten thin folds, plain bands, no embroidery. Robe down to the ankles, only black cloth shoes peek out, both pointing left. Well-drawn hands with five fingers.
+
+nhi-su-ty: the second sister, cold and elegant, tall and slender, shoulders clearly narrower than her head.
+- HEAD: black hair #2a2528. The hair rises HIGH and round above the forehead: from the hairline to the top of the hair is more than half the height of the face. It is built from many overlapping swept-back strands, going up into three interwoven looped coils on the crown. The hairline is a low soft arch with a small dip at the parting, it covers the upper forehead, so the visible face is short and wide. The hair hugs the temples and cheeks closely and ends in slim points beside the cheeks. ONE larger white magnolia with two leaves on the left side of the hair, one small blossom on the right, a slim silver pin with a short bead drop. Three or four loose hairs of different length, not symmetrical, falling free beside the cheek, never along the hairline.
+- BACK HAIR: long, straight and SLIM, not wider than the head, down to below the waist, dividing into several streams with thin tips of different lengths.
+- BODY: clear jade-teal hanfu #23878c with darker teal shade, white inner collar with a thin black inner band, wide soft sleeves, black sash wound twice and tied in a small knot whose two ends hang down to the knees. The skirt gathers at the sash and opens in soft pleats down to the ankles. No shawl. Hands folded in front of the sash, relaxed.
+
+dai-su-huynh: the senior brother, proud handsome swordsman, tall, shoulders broader than his head. Hair black-brown #2b2627.
+- On the HEAD: hair combed up from the forehead in full volume to the root of a high ponytail, small parted fringe of fine strands, a narrow finely made antique-gold hair crown at the root, one long thin strand on each side of the face. The ponytail itself is NOT on the head.
+- BACK HAIR: only the high ponytail, one long elegant curve with thin separate tips.
+- BODY: off-white robe #ece9e1 with warm grey shade, bands and wide sleeve lining clear cobalt blue #2f5d9b, dark inner collar, black belt with one small silver buckle, black wrist guards. Both hands on the hips, chest out, self-satisfied.
+
+tieu-su-muoi: the youngest sister, cheerful and careless, clearly the shortest, small build. Hair dark chestnut #43302a.
+- On the HEAD: airy fringe of fine strands with a small gap, two high buns with soft coiled loops, thin dull-red ribbons whose ends hang down, two slim loose locks beside the cheeks.
+- BACK HAIR: loose hair to the shoulder blades, light waves, thin tips.
+- BODY: fresh leaf-green jacket #6fa05a with ochre bands #cf9a45 over an ankle-long cream skirt with thin pleats, small brown leather bag worn across the body. Both hands on the strap of the bag.
+
+nguyen-anh: the old master, solemn and pompous, big belly and very wide sleeves. Hair silver-white #dcdcde with cool grey shade.
+- On the HEAD: high forehead, hair combed back in long flowing strands into a topknot with a small dark wooden crown and pin; long slim moustache and a flowing pointed beard of many fine strands. The place for the mouth stays free.
+- BACK HAIR: long loose silver hair down to the chest, thin tips.
+- BODY: golden ochre robe #bf8f35, bands and belt dark brown-red #5a2a28, dark inner collar. Hands folded on the belly.
+
+=== BACKGROUNDS ===
+MUTED like an old painted theatre set: greyed dark brown wood, moss green, slate, faded teal; the strongest colour only in one or two small spots. Finely drawn: wooden lattice windows, roof tiles, layered foliage, not big empty flat areas.
+BACKGROUNDS: full, layered scenes in deep mid-tones, clearly darker than the white faces: dark wood, teal and green foliage, blue-green water and distance, warm lanterns, red or orange accents, dramatic skies. Dark foreground, colourful middle, hazy cooler distance. Keep the standing area simple, and leave the most saturated colours in small spots so that the characters still lead.
+The check command also measures the whole picture: lightness 34-60 of 100, chroma 10-28, at least 15 percent really dark area. Too bright = deepen the shade sides, the foreground and the edges. Too high chroma = calm the large areas and keep the strongest colours for small spots.
+Known mistakes of the first round (files ending in -v1.png), do not repeat them: one single flat colour over the whole wall or sky, floor and wall in the same hue, neon colours, an empty middle that looks unfinished. The middle must stay calm but not empty: give it large low-contrast architecture (wall panels, lattice screens, beams, far roofs), only slightly darker or lighter than the wall itself.
+Save as shared/phim/thu/phu-2/canh-<name>.png, landscape 1536 x 1024, fully opaque, edge to edge.
+Check: E:/Git/F5-TTS/.venv/Scripts/python.exe -X utf8 shared/phim/khung/ve-phu-2.py canh <name>
+(it stands the main character in the scene as a test, about 70 percent of the picture height)
+Rules for all four:
+1. Eye-level camera, like a stage. The floor meets the back wall or the landscape at 68 percent of the height. The lower third is EMPTY open floor for the characters. Nothing in front of it.
+2. Interesting things stand at the left and right edges and in the upper half. The middle stays calm: large quiet areas behind the characters, so that a figure in dark blue, white, green, red or yellow stands out clearly.
+3. Three clear layers of depth: far (lighter, bluish), middle, near. Outlines of the background are about half as thick as on the character and dark brown or dark blue instead of black.
+4. One clear, quiet colour mood per place with one small contrasting accent.
+5. No people, animals, writing, signs with letters.
+
+chinh-dien: the great hall of a once glorious, now very poor sect. Old dark red-brown round pillars, greyed teal roof beams, a raised platform with one plain dull-gold throne-like chair at the right side, warm sunlight falling in through a big round window on the left. Funny signs of poverty: a wooden bucket under a leak, one pillar propped with a bamboo pole, a patched curtain. Walls: dark greyed brown wood panels with a calm row of lattice screens in the middle, NOT orange; floor: brown wood in a cooler, darker hue than the wall. Mood: dark brown and faded red, accent dull gold.
+
+san-dem: the courtyard of the sect at night. Deep blue sky, one huge pale-yellow full moon at the upper left, a pavilion with teal roof at the right with two glowing orange paper lanterns, dark blue mountains in mist, stone floor in blue-grey with a clear band of moonlight. Mood: greyed blue-slate, accent warm orange light. Sky from deep indigo at the top to violet-blue at the horizon in three flat hard-edged bands, a few big stars, NOT pure neon blue. In the middle far away the calm dark roofs and wall of the sect. The lanterns throw a warm orange pool of light on the floor at the right. Clearly lighter behind the characters, so that a figure in dark navy stands out.
+
+luyen-dan: the alchemy room. A big bronze-green three-legged furnace at the right with a bright orange fire under it, shelves with small dull-coloured bottles, gourds and dried herbs on the left wall, a round window with bamboo behind it, one soot-black burn mark on the wall from an explosion. Walls: greyed moss-green plaster between dark brown beams, with one calm wide medicine cabinet of many small plain drawers in the middle, low contrast; floor: warm brown stone tiles. The furnace is polished bronze with green patina, the fire throws one hard-edged patch of orange light on the floor and the wall beside it. NOT an orange room. Mood: moss green and brown, accent orange fire.
+
+thac-nuoc: a training ground below a waterfall. A pale blue-green waterfall in the left third falling into a pool, high cliffs with lush green, one crooked pine at the right edge, a round flat stone platform as the floor, pink blossom trees far away. Late afternoon, greyed teal sky with one warm band at the horizon, dark overhanging leaves in the two upper corners, cool grey-blue stone floor in a middle tone with a few big cracks. Mood: moss green and slate, accent a little faded pink. Keep the composition of canh-thac-nuoc-v1.png if it exists: it was good, only far too bright and colourful.

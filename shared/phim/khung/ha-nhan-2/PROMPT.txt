@@ -1,0 +1,36 @@
+ONE test picture of Ha Nhan's new body. Draw it, check it, save it, then STOP and wait for my OK. Do not draw any other pose.
+
+Use your built-in image generation tool with files A, B and C as references. NEVER draw the picture with code (no SVG, PIL, canvas, HTML). No paid API, no API key: if you have no image tool, stop and tell me. Change no other file in the repository.
+
+FILES (paths from the repository root), look at all three first
+A. shared/phim/khung/ha-nhan-2/than.png  -  the guide. Pale shapes = the clothes. Coloured bones and joints = the skeleton. Copy its position, size, pose and proportions exactly.
+B. shared/phim/khung/ha-nhan-2/lap.png  -  the same body with the head I already have. It only shows you how the body will be used and how tall and wide the finished person is. Do NOT draw this head.
+C. shared/phim/thu/ha-nhan/G2.png  -  the old body of the same character. Copy ONLY its black outline and amount of detail. Its proportions are wrong: too short, too narrow, bare legs.
+
+WHAT TO DRAW
+- One headless body, portrait 1024 x 1536, turned slightly to the left, standing relaxed like a lazy old master. Both hands are clasped behind the back: the elbows push the sleeves out on both sides, no hand is visible.
+- TALL AND BROAD. The widest place is at the elbows, about 52 percent of the body height. From there the coat falls almost straight down. He is broad and heavy, not short, and not a triangle.
+- NO HEAD, NO NECK. The body ends at the top in a thick, high, closed collar, because the chin of the big head will rest on it and cover it. No skin anywhere.
+- Long open outer coat reaching THE ANKLES. Only the shoes peek out below. No bare legs, no leg wraps.
+- Inner robe as long as the coat, cross-collared: the flap on the right side of the picture lies on top, so the collar reads like the letter y. Plain cloth belt.
+- A small round pale jade ring hangs from the belt on a black cord, with a short red tassel.
+- Black cloth shoes with thin soles, both pointing left.
+
+COLOUR
+Strong, clean, saturated colours in large simple areas, never pastel or washed-out. The guide is pale only so that you can see the bones: do not copy its colours.
+- Outer coat: deep indigo blue #2b4a86, darker tone #1d3464. A flat band #4a6fb5 down each front edge.
+- Inner robe: dark charcoal #3b3f4a, darker tone #2a2d36. Collar and belt: #1f2128, with a thin white under-collar at the throat.
+- Every large area has its base colour plus ONE darker tone with a hard edge: under the arms, inside the front opening, along the right side.
+- Five to eight long folds in total, falling from the elbows and the belt. No embroidery, no pattern, no gloss, no gradient, no texture.
+- Even black outline, same thickness as C.
+
+BACKGROUND
+Fully transparent PNG with a real alpha channel. No ground, shadow, glow, text, or checkerboard. No bones, joints or guide colours left in the picture.
+
+SAVE AND CHECK
+1. Save as shared/phim/thu/ha-nhan-2/than.png (create the folder). If the file exists, rename the old one than-l1.png, then than-l2.png. Never delete one.
+2. Run: E:/Git/F5-TTS/.venv/Scripts/python.exe -X utf8 shared/phim/khung/ve-ha-nhan-2.py kiem shared/phim/thu/ha-nhan-2/than.png
+   It prints ĐẠT (pass) or HỎNG (fail) for each check and writes than-lap.png, the body with the head on it.
+3. Open than-lap.png and look: does the chin rest on the collar with no gap, is he tall and broad like B, do only the shoes show below the coat, is the drawing as simple as the head?
+4. If something fails, fix the picture and check again, at most 3 attempts in total. Do not edit the checking script or the guide, and do not stretch the picture with code.
+5. Report: which attempt, the check output, what you would still improve. Then stop.

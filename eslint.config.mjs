@@ -4,7 +4,7 @@ export default [
   ...[config].flat(),
   {
     files: ["src/**/*.{ts,tsx}", "shared/**/*.{ts,tsx}"],
-    ignores: ["shared/font.ts"],
+    ignores: ["shared/font.ts", "shared/phim/font.ts"],
     rules: {
       "no-restricted-imports": [
         "error",

@@ -1,0 +1,6 @@
+INTRO-01 V01|Xin chào, mình là Ngơ!
+INTRO-02 V01|Chúc mừng bạn nhận vé|trải nghiệm tu vi Tác Giả cảnh,
+INTRO-03 V01|hãy bình luận để tự tay|viết tiếp cốt truyện nhé.
+OUTRO-01 V01|Tập này đến đây là hết rồi!
+OUTRO-02 V01|Thấy vui thì cho mình xin một like,|một đăng ký và một lượt share nhé.
+OUTRO-03 V01|Và nhớ bình luận,|mọi người muốn truyện đi hướng nào,|phần sau mình làm theo hướng đó!

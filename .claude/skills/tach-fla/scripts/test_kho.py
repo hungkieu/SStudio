@@ -34,5 +34,10 @@ with tempfile.TemporaryDirectory() as td:
     for tu, n in ((["tức giận", "mày cau"], 1), (["mắt đỏ"], 1), (["vui"], 0), (["tức giận", "--mieng", "ngậm"], 0), (["x' or '1'='1"], 0)):
         ra = chay("tim", *tu)[1]
         assert f"{n} biểu cảm." in ra, (tu, ra)
+    mon, nm = td / "mon.txt", ("--nguon", "x", "--giay-phep", "x")
+    mon.write_text("rung|nền|khong/co.png|<R/>|đêm|Rừng tối|Rình rập", encoding="utf8")
+    assert "không thấy file" in chay("nap-mon", str(mon), *nm)[1]
+    mon.write_text("rung|nền|package.json|<R/>|đêm|Rừng tối|Rình rập", encoding="utf8")
+    assert not chay("nap-mon", str(mon), *nm)[0] and "1 món" in chay("tim-mon", "nền", "đêm")[1] and "0 món" in chay("tim-mon", "biển")[1]
     assert chay("sql", "delete from bo")[0]  # sql chỉ đọc
 print("ok")

@@ -15,6 +15,8 @@ if (process.platform === "win32") {
   mkdirSync(process.env.TEMP, { recursive: true });
 }
 
+// Hiệu ứng lực (shared/phim/Luc.tsx) và hoa 3D vẽ bằng WebGL, cần card đồ họa.
+if (process.platform === "win32") Config.setChromiumOpenGlRenderer("angle");
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);

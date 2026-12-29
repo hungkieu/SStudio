@@ -768,6 +768,59 @@
   "notes": "Âm lượng 0,35–0,5 dưới giọng. File không vào git."
  },
  {
+  "id": "sfx-dinh",
+  "kind": "audio",
+  "cat": "Tiếng động",
+  "name": "Tiếng đinh (chuông hai nốt)",
+  "one": "Hệ thống thông báo, hoàn thành nhiệm vụ",
+  "file": "shared/assets/audio/sfx-dinh.wav",
+  "source": "Tự sinh bằng toán 29/12/2026: hai nốt mi, si cách 0,09 giây, sin tắt dần",
+  "license": "Tự tạo, không bản quyền",
+  "used": [
+   "phim-gau/0003"
+  ],
+  "notes": "Âm lượng 0,3–0,45 dưới giọng. File không vào git."
+ },
+ {
+  "id": "nhac-nen-luu-thuy-hanh-van",
+  "kind": "audio",
+  "cat": "Nhạc nền",
+  "name": "Lưu thủy hành vân (流水行云)",
+  "one": "Nhạc nền cho phim gấu, từ tập sau 003",
+  "file": "shared/assets/audio/nhac-nen-luu-thuy-hanh-van.wav",
+  "size": "56,2 s, −15,7 LUFS",
+  "source": "Suno, người dùng tạo 29/12/2026, id cc521ecd-55f4-43c1-a426-fbaca6bfab15",
+  "license": "Suno gói Pro (người dùng cho biết 29/12/2026). Âm thanh AI tạo",
+  "used": [],
+  "notes": "Phim gấu: nhac={{ src, giay: 56.2 }} của GhepTap, tự lặp, âm lượng 0,09 dưới giọng (ước lượng, chưa nghe thử). File không vào git."
+ },
+ {
+  "id": "sfx-kiem-chem",
+  "kind": "audio",
+  "cat": "Tiếng động",
+  "name": "Kiếm chém",
+  "one": "Một nhát chém kim loại gọn",
+  "file": "shared/assets/audio/sfx-kiem-chem.wav",
+  "size": "0,5 s, to nhất ở giây 0,1",
+  "source": "\"Sword sound 2\", freesound_community, https://pixabay.com/sound-effects/sword-sound-2-36274/ ; người dùng tải 29/12/2026, cắt giây 0,1–0,6, tăng 5 dB",
+  "license": "Pixabay Content License: dùng thương mại được, không bắt buộc ghi công, không đăng lại file rời",
+  "used": [],
+  "notes": "Chém liên tiếp thì đổi playbackRate 0,88–1,18 cho đỡ đều. File không vào git."
+ },
+ {
+  "id": "sfx-no-chuong",
+  "kind": "audio",
+  "cat": "Tiếng động",
+  "name": "Nổ chưởng lực",
+  "one": "Tiếng dâng lên 1 giây rồi nổ trầm lớn, đuôi tắt dần",
+  "file": "shared/assets/audio/sfx-no-chuong.wav",
+  "size": "3,5 s, nổ ở giây 1,0",
+  "source": "Suno Sounds, người dùng tạo 29/12/2026 theo shared/phim/PROMPTS-TIENG.md; cắt giây 4,95–8,45 của file gốc 9,6 s (có ba cú nổ: 0,1; 3,1; 5,95)",
+  "license": "Suno gói Pro (người dùng cho biết 29/12/2026). Âm thanh AI tạo",
+  "used": [],
+  "notes": "Đặt sớm hơn lúc chạm 1 giây. Âm lượng 0,85 khi không có giọng. File không vào git."
+ },
+ {
   "id": "paper-person",
   "kind": "code",
   "cat": "Vẽ bằng code",

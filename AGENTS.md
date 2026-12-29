@@ -12,6 +12,21 @@ File này nạp vào mọi phiên, nên chỉ giữ điều phiên nào cũng c�
 
 ## Quy trình
 
+Mọi việc đều chạy theo sơ đồ này, xong từng bước nhỏ cũng vậy:
+
+```mermaid
+flowchart TD
+  A["Giao nhiệm vụ"] --> B["AI thực hiện"]
+  B --> C["Chạy ứng dụng"]
+  C --> D["Thu thập log và kết quả<br/>(quyết định, token, số đo)"]
+  D --> E{"Đạt tiêu chí?"}
+  E -->|Chưa| F["Phân tích và điều chỉnh"]
+  F --> C
+  E -->|Đạt| G["Báo cáo kèm bằng chứng"]
+```
+
+Log ghi ngay lúc làm vào `TASKS.md` của việc đó, không để cuối mới gom. Phim gấu: tiêu chí ở `docs/PHIM-GAU.md` mục 9, kết quả ghi `shared/phim/nghiem-thu.md`.
+
 - Luôn là spec > plan > task. Video mới hoặc thay đổi lớn: cập nhật spec trước, rồi plan, rồi task.
 - **Làm video: đọc `videos/README.md` trước** (7 bước, điểm dừng chờ duyệt, mẫu file, cách đặt thư mục) và `CHANNEL.md` của kênh. Dựng hình chỉ khi người dùng yêu cầu. Không làm đẹp khi nhịp chưa được duyệt.
 - Dùng lại trước, làm mới sau. Thứ dùng cho nhiều video để ở `shared/`, không copy vào từng video. Chọn bằng catalog, không mở code hay từng ảnh:
@@ -20,6 +35,7 @@ File này nạp vào mọi phiên, nên chỉ giữ điều phiên nào cũng c�
   |---|---|---|
   | Shot (cảnh chuyển động dựng sẵn) | `shared/shots/catalog.json` | `shared/shots/README.md` |
   | Ảnh cắt giấy, nhạc nền, nhân vật giấy, bản đồ | `shared/assets/catalog.json` | `shared/assets/README.md` |
+  | Phim gấu: nhân vật, quần áo, cảnh | `shared/phim/README.md` | Skill `nhan-vat-phim-gau`: tạo nhân vật, tạo hoạt ảnh (hình mới do máy vẽ ảnh vẽ, có điểm dừng chờ duyệt) |
   | Mô hình, nhân vật, chuyển động 3D (Blender) | `shared/3d/catalog.json` | `shared/3d/README.md` |
 
 - Màu, easing, độ dài lấy từ theme/motion chung, không cứng màu trong cảnh dùng chung.
@@ -46,7 +62,7 @@ File này nạp vào mọi phiên, nên chỉ giữ điều phiên nào cũng c�
 | Facebook video (feed) | 1920×1080 hoặc 1080×1350 | Theo spec |
 
 - H.264 High, `yuv420p`, 30 hoặc 60 fps cố định, `+faststart`. AAC 48 kHz stereo, khoảng −14 LUFS, true peak ≤ −1 dBTP. Giọng đọc phải nghe rõ trên nhạc nền.
-- Tên file: `out/<slug>-<tiktok|shorts|youtube|facebook>.mp4`. Thumbnail YouTube: `out/<slug>-thumb.jpg`, 1280×720.
+- Tên file, đặt trong thư mục của video (`videos/<kênh>/NNNN-<slug>/out/`, không phải `out/` ở gốc repo): `<slug>-<tiktok|shorts|youtube|facebook>.mp4`. Thumbnail YouTube: `<slug>-thumb.jpg`, 1280×720.
 - **Trước khi báo xong một bản xuất:** chạy `node scripts/kiem-xuat.mjs <file>` (kiểm mọi thông số trên, trừ giọng nghe rõ hay không), đối chiếu thời lượng với spec và xem vài khung hình. Chưa chạy thì nói rõ "chưa kiểm".
 
 ## Dựng bố cục (thumbnail, cảnh, shot)

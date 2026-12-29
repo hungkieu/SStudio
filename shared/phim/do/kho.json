@@ -1,0 +1,236 @@
+{
+ "tay-chia": {
+  "nhom": "tay",
+  "tag": "Hà Nhân, chìa tay, xin, mời; mép trái sát khung",
+  "rong": 310,
+  "cao": 198
+ },
+ "tay-nam-vao-ao": {
+  "nhom": "tay",
+  "tag": "túm áo, giận; mép trên sát khung",
+  "rong": 247,
+  "cao": 271
+ },
+ "tay-chen-tra": {
+  "nhom": "tay",
+  "tag": "uống trà, tay áo kem; mép phải sát khung",
+  "rong": 311,
+  "cao": 202
+ },
+ "tay-bang-bo": {
+  "nhom": "tay",
+  "tag": "bị thương, băng; mép phải sát khung",
+  "rong": 310,
+  "cao": 137
+ },
+ "giay-buoc": {
+  "nhom": "chân",
+  "tag": "Hà Nhân, bước tới; mép trên, phải sát khung",
+  "rong": 284,
+  "cao": 249
+ },
+ "tay-vien-dan": {
+  "nhom": "tay",
+  "tag": "viên đan, tay áo đỏ; mép trái, dưới sát khung",
+  "rong": 285,
+  "cao": 242
+ },
+ "ho-lo-duong": {
+  "nhom": "đồ",
+  "tag": "kẹo, chợ",
+  "rong": 260,
+  "cao": 256
+ },
+ "dua-hau": {
+  "nhom": "đồ",
+  "tag": "hóng chuyện, ăn dưa",
+  "rong": 302,
+  "cao": 232
+ },
+ "ca": {
+  "nhom": "đồ",
+  "tag": "cá to, chợ, bếp",
+  "rong": 334,
+  "cao": 193
+ },
+ "lenh-bai": {
+  "nhom": "đồ",
+  "tag": "tông môn, quyền lực",
+  "rong": 240,
+  "cao": 291
+ },
+ "tui-tien": {
+  "nhom": "đồ",
+  "tag": "tiền, công đức",
+  "rong": 308,
+  "cao": 258
+ },
+ "the-tre": {
+  "nhom": "đồ",
+  "tag": "sách, bí kíp, cáo thị",
+  "rong": 321,
+  "cao": 217
+ },
+ "nom-cam-dua": {
+  "nhom": "nộm",
+  "tag": "hóng chuyện, đứng, cầm dưa",
+  "rong": 240,
+  "cao": 426
+ },
+ "nom-an-dua": {
+  "nhom": "nộm",
+  "tag": "hóng chuyện, ăn dưa",
+  "rong": 237,
+  "cao": 426
+ },
+ "nom-thi-tham": {
+  "nhom": "nộm",
+  "tag": "nói xấu, thì thầm",
+  "rong": 341,
+  "cao": 415
+ },
+ "nom-soc": {
+  "nhom": "nộm",
+  "tag": "sốc, há miệng",
+  "rong": 228,
+  "cao": 430
+ },
+ "nom-chi-cuoi": {
+  "nhom": "nộm",
+  "tag": "chỉ trỏ, cười nhạo",
+  "rong": 331,
+  "cao": 427
+ },
+ "nom-quay-lung": {
+  "nhom": "nộm",
+  "tag": "ngồi xổm, quay lưng, tiền cảnh",
+  "rong": 303,
+  "cao": 401
+ },
+ "linh-thach": {
+  "nhom": "đồ",
+  "tag": "một viên linh thạch, tiền tu tiên",
+  "rong": 240,
+  "cao": 257
+ },
+ "tay-ba-vien": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen, xòe ba viên linh thạch, nghèo; mép trái sát khung",
+  "rong": 429,
+  "cao": 224
+ },
+ "dong-linh-thach": {
+  "nhom": "đồ",
+  "tag": "đống linh thạch, giàu",
+  "rong": 483,
+  "cao": 243
+ },
+ "ruong-linh-thach": {
+  "nhom": "đồ",
+  "tag": "rương đầy linh thạch, giàu",
+  "rong": 414,
+  "cao": 393
+ },
+ "ghe-quy": {
+  "nhom": "đồ",
+  "tag": "ghế quý, công tử, bề trên ngồi",
+  "rong": 420,
+  "cao": 440
+ },
+ "tay-vung": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen, ném, rải tiền; mép phải sát khung",
+  "rong": 442,
+  "cao": 277
+ },
+ "lo-dan": {
+  "nhom": "đồ",
+  "tag": "lọ đan dược, thuốc",
+  "rong": 201,
+  "cao": 210
+ },
+ "tui-tru-vat": {
+  "nhom": "đồ",
+  "tag": "túi trữ vật",
+  "rong": 238,
+  "cao": 223
+ },
+ "choi": {
+  "nhom": "đồ",
+  "tag": "chổi, tạp dịch",
+  "rong": 199,
+  "cao": 296
+ },
+ "bo-doan": {
+  "nhom": "đồ",
+  "tag": "bồ đoàn, ngồi thiền",
+  "rong": 302,
+  "cao": 148
+ },
+ "tay-cam-sach": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen cầm sách, nhìn từ bìa; mép dưới sát khung",
+  "rong": 362,
+  "cao": 235
+ },
+ "sach-mo": {
+  "nhom": "đồ",
+  "tag": "sách mở, trang trống để ghi chữ",
+  "rong": 302,
+  "cao": 202
+ },
+ "guong": {
+  "nhom": "đồ",
+  "tag": "gương, mị lực",
+  "rong": 207,
+  "cao": 276
+ },
+ "trong-kiem": {
+  "nhom": "đồ",
+  "tag": "kiếm nặng",
+  "rong": 149,
+  "cao": 330
+ },
+ "linh-can": {
+  "nhom": "đồ",
+  "tag": "linh căn, tư chất",
+  "rong": 290,
+  "cao": 278
+ },
+ "cau-lua": {
+  "nhom": "đồ",
+  "tag": "hỏa đạn, thuật pháp",
+  "rong": 287,
+  "cao": 181
+ },
+ "cui": {
+  "nhom": "đồ",
+  "tag": "củi, rìu, tạp dịch",
+  "rong": 328,
+  "cao": 286
+ },
+ "ganh-nuoc": {
+  "nhom": "đồ",
+  "tag": "gánh nước, tạp dịch",
+  "rong": 351,
+  "cao": 241
+ },
+ "tay-dam": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen, nắm đấm, thể chất, sức mạnh; mép phải sát khung",
+  "rong": 427,
+  "cao": 211
+ },
+ "tay-chi": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen, chỉ tay; mép phải sát khung",
+  "rong": 429,
+  "cao": 210
+ },
+ "tay-xoe": {
+  "nhom": "tay",
+  "tag": "Hà Nhân áo đen, xòe tay; mép phải sát khung",
+  "rong": 433,
+  "cao": 240
+ }
+}

@@ -3,7 +3,10 @@ dist/
 .env
 .DS_Store
 videos/*/*/out/
+videos/*/out/
+.hyperframes/
 /out/
+/shared/phim/mo-ket/out/
 __pycache__/
 
 # Ghi chú riêng và log sản xuất chỉ giữ trên máy
@@ -16,6 +19,7 @@ videos/**/tts-log.txt
 !.claude/skills/studio/
 !.claude/skills/knowledge-storytelling/
 !.claude/skills/tach-fla/
+!.claude/skills/nhan-vat-phim-gau/
 
 # Không đẩy video, âm thanh lên git. Lưu và sao lưu riêng (xem docs/WORKFLOW.md mục 4)
 *.mp4

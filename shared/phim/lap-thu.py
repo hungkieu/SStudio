@@ -22,6 +22,7 @@ TAY_Y, TAY_CO, TAY_GOC = 436, 0.85, 20
 
 # màu ảnh 1 người dùng đã chốt; ChatGPT vẽ mỗi ảnh lệch một chút nên kéo về đây
 MAU = {"ao": (194, 208, 237), "ca-vat": (141, 47, 43), "da": (246, 235, 231), "quan": (81, 78, 80)}
+SEP = {**MAU, "ao": (122, 132, 156), "ca-vat": (196, 150, 58)}  # áo xám xanh, cà vạt vàng: vai thứ hai khi thử
 
 
 def vung(r, g, b):  # vùng rộng gồm cả mép pha với nét đen, và lõi để đo màu
@@ -39,7 +40,7 @@ def do_mau(a):
 
 
 @lru_cache
-def mo(ten):
+def mo(ten, sep=False):
     a = np.asarray(Image.open(GOC / "thu" / ten).convert("RGBA")).copy()
     a[a[..., 3] < 10] = 0  # bụi gần như trong suốt quanh hình
     mau = do_mau(a)
@@ -47,7 +48,7 @@ def mo(ten):
         c = a[..., :3].astype(float)
         for k, (rong, _) in vung(*np.moveaxis(c, 2, 0)).items():
             if k in mau:
-                c[rong] = np.clip(c[rong] * (np.array(MAU[k]) / mau[k]), 0, 255)
+                c[rong] = np.clip(c[rong] * (np.array((SEP if sep else MAU)[k]) / mau[k]), 0, 255)
         a[..., :3] = c.round().astype("uint8")
     return Image.fromarray(a)
 
@@ -101,6 +102,9 @@ def xuat():
         a = mo("6-tay.png")
         a.crop((x0, 0, min(x0 + 485, a.width), a.height)).save(ra / f"tay-{k}.png")
         tay[k] = [vai - x0, TAY_Y]
+    mo(THAN["dung"]["anh"], True).save(ra / "dung-sep.png")
+    a = mo("6-tay.png", True)
+    a.crop((TAY["dam"][0], 0, min(TAY["dam"][0] + 485, a.width), a.height)).save(ra / "tay-dam-sep.png")
     neo = {"dau": {"neo": DAU["neo"], "co": DAU["co"]}, "than": {k: {n: v for n, v in t.items() if n != "anh"} for k, t in THAN.items()}, "tay": {"neo": tay, "co": TAY_CO, "goc": TAY_GOC}}
     (ra / "neo.json").write_text(json.dumps(neo, indent=1), encoding="utf-8")
 

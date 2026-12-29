@@ -1,23 +1,9 @@
 // Cảnh thử động tác (giai đoạn 2, docs/PHIM-GAU.md): mỗi đoạn 4 giây, bắt đầu và kết thúc ở tư thế đứng yên.
-// Mặt lấy từ tham-khao/ (không vào git, không được đưa vào video). Máy thiếu thư mục đó thì mặt để trống.
 import { AbsoluteFill, Composition, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONT } from "../font";
 import { ease, useTween } from "../motion";
 import { Gau } from "./Gau";
-
-type Ctx = { keys(): string[]; (id: string): string | { default: string } };
-// Bundler chỉ nhận require.context viết thẳng, không qua biến
-const ctx = (require as unknown as { context(d: string, sub: boolean, r: RegExp): Ctx }).context(
-  "./tham-khao",
-  true,
-  /mat-nguoi\/(tu-dac-mim-cuoi|nhuong-may-hoi-lai|sup-mi-meo-mieng|ha-hoc-tron-mat|be-moi-khinh)-[12]\.svg$/,
-);
-const anhMat = (ten: string, mo: boolean) => {
-  const k = `./mat-nguoi/${ten}-${mo ? 1 : 2}.svg`;
-  if (!ctx.keys().includes(k)) return undefined;
-  const m = ctx(k);
-  return typeof m === "string" ? m : m.default;
-};
+import { anhMat } from "./mat";
 
 type Kieu = "yen" | "lac-dau" | "ruon" | "lui" | "tay";
 type Cot = { nhan: string; mat: string; do?: number; than?: "dung" | "ngoi"; tay?: "chi" | "xoe" | "dam" };

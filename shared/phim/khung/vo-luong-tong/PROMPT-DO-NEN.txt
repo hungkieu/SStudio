@@ -1,0 +1,92 @@
+You are the prop and background artist for my own 2D paper-doll cartoon, a deadpan comedy set in a Chinese immortal-cultivation (xianxia) world. You are working inside my repository, E:\Git\studio-v2. All paths below are relative to that folder. Read this whole brief first, then make the ELEVEN pictures below, one at a time.
+
+FILES TO READ
+- Style reference: shared/phim/khung/ha-nhan/bo/G0-nhan-vat.png. This is the approved main character. Copy its line and flat colouring. Never draw this character in these pictures.
+- Layout guides for the five backgrounds, in shared/phim/khung/vo-luong-tong/. Open each one before drawing its picture.
+
+  Picture | What                        | Guide               | Save as
+  N1      | Sect gate                   | N1-cong-tong.png    | shared/phim/thu/vo-luong-tong/N1.png
+  N2      | Mountain top and open sky   | N2-dinh-nui.png     | shared/phim/thu/vo-luong-tong/N2.png
+  N3      | Forest                      | N3-rung.png         | shared/phim/thu/vo-luong-tong/N3.png
+  N4      | Market street               | N4-pho.png          | shared/phim/thu/vo-luong-tong/N4.png
+  N5      | Old storybook hall          | N5-trang-truyen.png | shared/phim/thu/vo-luong-tong/N5.png
+  D1      | Shell, broken sword, book   | none                | shared/phim/thu/vo-luong-tong/D1.png
+  D2      | Star chart, compass         | none                | shared/phim/thu/vo-luong-tong/D2.png
+  D3      | Four craft tools            | none                | shared/phim/thu/vo-luong-tong/D3.png
+  D4      | Fortune-teller stall        | none                | shared/phim/thu/vo-luong-tong/D4.png
+  D5      | Little beast and its crown  | none                | shared/phim/thu/vo-luong-tong/D5.png
+  D6      | Foreground plants           | none                | shared/phim/thu/vo-luong-tong/D6.png
+
+HOW TO WORK
+- Use your built-in image generation tool. NEVER draw the pictures with code (no SVG, no PIL, no canvas, no HTML). If you have no image generation tool, stop and tell me. Do not use a paid API or ask for an API key.
+- References: always give it G0-nhan-vat.png. For N1 to N5 add the guide. From N2 on, also add my approved N1.png, so that all backgrounds look like one place.
+- ORDER AND STOP: make N1 first. Then STOP, show it to me and wait for my OK. After my OK, do the other ten without asking again.
+- One picture per generation. Send the GENERAL RULES together with the description of that one picture.
+- Save the original PNG, unscaled and uncropped, under the exact name in the table.
+- After saving each picture:
+  1. Run: E:/Git/F5-TTS/.venv/Scripts/python.exe -X utf8 shared/phim/kiem-do-nen.py N1   (with that picture's name)
+  2. Open the picture, look at it, and go through the CHECKLIST.
+- If a check fails, rename the bad file to N1-l1.png, N1-l2.png and so on, then generate again with the problem stated clearly. At most 3 attempts per picture. After the third, keep the best one under the exact name, note what is wrong, and go on.
+- If the tool cannot make a transparent background for D1 to D6, use a flat pure green (#00ff00) background and say so in the report. Do not cut it out yourself.
+- Create files only in shared/phim/thu/vo-luong-tong/. Do not change any other file, do not install anything, do not commit.
+- At the end, run the check once without a name, then report in Vietnamese: a table with each picture, number of attempts, check result, and anything still wrong. Do not call a picture good if its check failed.
+
+GENERAL RULES
+1. Style: cheap deadpan web cartoon. Flat colours, one darker tone for a few simple shadows. No gradients, no glow, no shine, no texture, no soft shading, no painterly look. Not kawaii, no white sticker border.
+2. NO TEXT of any kind: no letters, no Chinese characters, no numbers, no signature. Signs, books, banners and charts stay blank. I add the words later.
+3. No people, no animals (except picture D5).
+4. Original designs only. Do not imitate any existing film, game, show or brand.
+5. Format: landscape 3:2 (1536 x 1024), or larger in the same ratio if the tool allows.
+
+RULES FOR THE BACKGROUNDS, N1 TO N5
+- Follow the guide for the position of the ground line and of the big shapes, but draw real, richer shapes. The guide is only a rough sketch: do not copy its plain look.
+- Characters stand in front of it, so the background must stay quiet: outlines thinner and lighter than on the character (warm grey-brown, not black), soft muted colours, no strong contrast.
+- Keep the ground wide, flat and empty: characters stand on it. Nothing important in the lowest quarter.
+- Seen straight on at eye level. The picture fills the whole frame, edge to edge, fully opaque: no border, no vignette.
+
+N1. SECT GATE, daytime. A grand stone and wood mountain gate of an old cultivation sect, in the middle: two thick reddish-brown pillars on stone bases, two stacked curved roofs with grey-green tiles, and between the pillars one large BLANK pale name board, same place and size as in the guide. Behind the gate wide stone steps go up into the mist. Pale beige mountains with a little snow on two peaks, a few flat clouds. Wide pale stone courtyard in front. Warm cream sky.
+
+N2. MOUNTAIN TOP, daytime. A flat bare rock plateau across the whole width. Behind it a sea of flat clouds and a few pointed blue-grey peaks, low on the horizon as in the guide. A very large, calm, pale blue-grey sky, almost empty: big characters and labels go there.
+
+N3. FOREST, daytime. Tall trees with pale brown trunks and simple flat light-green crowns, denser at the left and right edges, with an opening in the middle. A second, paler row of trees behind. Flat grass ground, a few tufts and small stones near the trees.
+
+N4. MARKET STREET of an old Chinese-style town, daytime. A row of low wooden shops with grey tiled roofs, wooden doors and windows, two or three plain cloth awnings and unlit paper lanterns, all blank. An opening in the middle as in the guide, showing more roofs far away. Wide sandy street in front, empty.
+
+N5. OLD STORYBOOK HALL. An illustration printed in an old book: a gloomy stone hall with two big pillars at the sides as in the guide, a dark doorway far away in the middle, two unlit braziers. ONLY yellowed-paper colours: cream, tan and faded brown, with brown ink lines. Flat, clearly paler than the other backgrounds, so that it reads as "a page from the story".
+
+RULES FOR THE OBJECTS, D1 TO D6
+- Even black outline of one medium width, the same as on the character. Flat colours.
+- Fully transparent background, a PNG with a real alpha channel, no ground, no shadow, no checkerboard, no white glow.
+- Each object is one complete separate piece. Clear empty space between the pieces and around the edges of the picture. Draw them large: together they fill most of the picture.
+
+D1. THREE OBJECTS, left to right.
+  Left: an empty turtle shell seen from the side and a little from above, a big dome with simple hexagon plates, dull olive green, lighter rim, a bit old and worn. No turtle, no head, no legs. Not cracked.
+  Middle: a BROKEN straight Chinese sword, lying perfectly horizontal, handle on the left, blade pointing right. The blade is snapped off at about half its length with a jagged edge. Pale steel, small brass guard, dark brown wrapped handle. The whole sword is about 600 pixels long.
+  Right: a closed old thread-bound Chinese book standing upright, seen straight from the front. Pale grey-blue BLANK cover, visible thread binding along the left side, one empty white title strip.
+
+D2. TWO OBJECTS, same size, both seen straight from the front.
+  Left: a round star chart, dark navy disc with a thin brass rim, pale yellow dots joined by thin lines into invented constellations.
+  Right: a square wooden feng shui compass plate, light brown, with a round cream dial and plain concentric rings divided by lines. No characters on it. NO NEEDLE: only a small brass pin in the exact centre, because I animate the needle separately.
+
+D3. FOUR OBJECTS in a row, same height, left to right: a round-bellied bronze pill furnace with three legs and a lid; a blacksmith's anvil with a hammer resting on it; an upright yellow paper talisman with a meaningless red squiggle that is not a real character; a brown medicine gourd with a cork and a red cord.
+
+D4. TWO OBJECTS.
+  Left, wide: a simple fortune-teller's table seen straight from the front. A plain wooden top, and a faded red cloth hanging down the front to the ground, slightly patched. NOTHING on the table.
+  Right, tall: a bamboo pole with a crossbar and a long BLANK off-white cloth banner hanging from it, its lower edge cut in a swallowtail, a little frayed.
+
+D5. TWO PIECES.
+  Left, large: a small stray demon beast, sitting, facing the viewer and turned slightly to the left. A round fluffy body, a big head, two large pointed ears, a thick fox-like tail curling up on the right. Apricot orange, cream belly and tail tip. Its own simple face: two small black dot eyes, a tiny nose, a small neutral mouth. It looks harmless and slightly stupid. Clear dark silhouette: ears and tail must be readable as a pure shadow.
+  Right, small: a little golden crown with three points, seen from the front, made to fit between the ears of the beast.
+
+D6. THREE SEPARATE FOREGROUND PLANTS. They are shown big and blurred at the edge of the frame, so draw simple dark silhouettes with only two tones and no thin details.
+  Left: a hanging bunch of leafy branches coming from the upper left corner, dark green. All leaves connected.
+  Middle: a tall clump of reeds with drooping plumes, standing, dull brown. All stems connected at the base.
+  Right: a branch of peach blossom coming from the upper right corner, dark brown bark, dusty pink flowers. All connected.
+
+CHECKLIST
+- No text, no people, right number of pieces?
+- N1 to N5: ground line where the guide has it, ground empty, lines lighter than on the character, no border?
+- N1: name board blank and in the place shown by the guide?
+- D1 to D6: real transparent background, black outline of the same width as on the character, pieces not touching each other or the edges?
+
+Start now with picture N1, then stop and wait for my OK.

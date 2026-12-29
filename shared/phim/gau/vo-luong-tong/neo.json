@@ -1,0 +1,362 @@
+{
+ "mat": {
+  "neo": [
+   245,
+   470
+  ],
+  "co": 1.0,
+  "khung": [
+   469,
+   474
+  ]
+ },
+ "gay": {
+  "neo": [
+   250,
+   470
+  ],
+  "co": 1.0,
+  "khung": [
+   465,
+   476
+  ]
+ },
+ "tai": {
+  "neo": [
+   -191,
+   252
+  ],
+  "co": 1.0,
+  "khung": [
+   94,
+   134
+  ]
+ },
+ "dai-su-huynh-truoc": {
+  "neo": [
+   253,
+   542
+  ],
+  "co": 1.1876,
+  "khung": [
+   507,
+   516
+  ]
+ },
+ "dai-su-huynh-sau": {
+  "neo": [
+   -39,
+   568
+  ],
+  "co": 1.1876,
+  "khung": [
+   317,
+   698
+  ]
+ },
+ "dai-su-huynh-cam-kiem": {
+  "neo": [
+   329,
+   17
+  ],
+  "co": 1.1876,
+  "khung": [
+   525,
+   744
+  ],
+  "tay": [
+   29,
+   187
+  ]
+ },
+ "dai-su-huynh-khoanh-tay": {
+  "neo": [
+   194,
+   17
+  ],
+  "co": 1.0395,
+  "khung": [
+   383,
+   861
+  ]
+ },
+ "dai-su-huynh-chem": {
+  "neo": [
+   491,
+   17
+  ],
+  "co": 1.0395,
+  "khung": [
+   955,
+   797
+  ],
+  "tay": [
+   36,
+   160
+  ]
+ },
+ "nhi-su-ty-truoc": {
+  "neo": [
+   250,
+   570
+  ],
+  "co": 1.1848,
+  "khung": [
+   454,
+   521
+  ]
+ },
+ "nhi-su-ty-sau": {
+  "neo": [
+   286,
+   482
+  ],
+  "co": 1.1848,
+  "khung": [
+   508,
+   770
+  ]
+ },
+ "nhi-su-ty-chap-truoc": {
+  "neo": [
+   192,
+   17
+  ],
+  "co": 1.1848,
+  "khung": [
+   342,
+   797
+  ]
+ },
+ "tieu-su-muoi-truoc": {
+  "neo": [
+   221,
+   425
+  ],
+  "co": 1.2755,
+  "khung": [
+   434,
+   346
+  ]
+ },
+ "tieu-su-muoi-duoi": {
+  "neo": [
+   356,
+   423
+  ],
+  "co": 1.2755,
+  "khung": [
+   187,
+   299
+  ]
+ },
+ "tieu-su-muoi-buong-tay": {
+  "neo": [
+   182,
+   17
+  ],
+  "co": 1.2755,
+  "khung": [
+   356,
+   686
+  ]
+ },
+ "tieu-su-muoi-om-vat": {
+  "neo": [
+   154,
+   17
+  ],
+  "co": 1.2755,
+  "khung": [
+   321,
+   687
+  ]
+ },
+ "tieu-su-muoi-cui-nhat": {
+  "neo": [
+   257,
+   17
+  ],
+  "co": 1.007,
+  "khung": [
+   586,
+   732
+  ]
+ },
+ "tieu-su-muoi-chia-tay": {
+  "neo": [
+   491,
+   17
+  ],
+  "co": 1.007,
+  "khung": [
+   702,
+   844
+  ]
+ },
+ "nguyen-anh-truoc": {
+  "neo": [
+   215,
+   532
+  ],
+  "co": 1.0,
+  "khung": [
+   450,
+   399
+  ]
+ },
+ "nguyen-anh-rau": {
+  "neo": [
+   221,
+   61
+  ],
+  "co": 1.0,
+  "khung": [
+   325,
+   405
+  ]
+ },
+ "nguyen-anh-sau": {
+  "neo": [
+   271,
+   638
+  ],
+  "co": 1.0,
+  "khung": [
+   521,
+   558
+  ]
+ },
+ "nguyen-anh-khoanh-tay": {
+  "neo": [
+   216,
+   17
+  ],
+  "co": 1.0,
+  "khung": [
+   392,
+   891
+  ]
+ },
+ "nguyen-anh-lung-khoanh": {
+  "neo": [
+   163,
+   17
+  ],
+  "co": 1.0,
+  "khung": [
+   346,
+   838
+  ]
+ },
+ "phan-dien-truoc": {
+  "neo": [
+   304,
+   602
+  ],
+  "co": 1.0741,
+  "khung": [
+   519,
+   511
+  ]
+ },
+ "phan-dien-sung": {
+  "neo": [
+   247,
+   667
+  ],
+  "co": 1.0741,
+  "khung": [
+   168,
+   309
+  ]
+ },
+ "phan-dien-sau": {
+  "neo": [
+   307,
+   568
+  ],
+  "co": 1.0741,
+  "khung": [
+   668,
+   846
+  ]
+ },
+ "phan-dien-giau-tay": {
+  "neo": [
+   249,
+   17
+  ],
+  "co": 1.0,
+  "khung": [
+   481,
+   881
+  ]
+ },
+ "phan-dien-lung-khoanh": {
+  "neo": [
+   246,
+   17
+  ],
+  "co": 1.0,
+  "khung": [
+   487,
+   876
+  ]
+ },
+ "thien-kieu-truoc": {
+  "neo": [
+   327,
+   538
+  ],
+  "co": 1.0,
+  "khung": [
+   633,
+   534
+  ]
+ },
+ "thien-kieu-sau": {
+  "neo": [
+   342,
+   591
+  ],
+  "co": 1.0,
+  "khung": [
+   696,
+   747
+  ]
+ },
+ "thien-kieu-gio-tay": {
+  "neo": [
+   333,
+   163
+  ],
+  "co": 1.139,
+  "khung": [
+   674,
+   909
+  ]
+ },
+ "thien-kieu-lung-gio": {
+  "neo": [
+   338,
+   154
+  ],
+  "co": 1.139,
+  "khung": [
+   683,
+   886
+  ]
+ },
+ "kiem": {
+  "neo": [
+   134,
+   74
+  ],
+  "co": 1.15,
+  "khung": [
+   542,
+   144
+  ]
+ }
+}

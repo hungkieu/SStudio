@@ -1,0 +1,718 @@
+{
+"bam-mat-chay-mau": [
+"meme",
+0.765
+],
+"be-moi-khinh": [
+"meme",
+1.011
+],
+"can-loi-net-manh": [
+"meme",
+1.148
+],
+"cau-co-moi-treu": [
+"meme",
+0.965
+],
+"cuoi-gian-tit-mat": [
+"meme",
+0.969
+],
+"cuoi-guong-gao": [
+"meme",
+0.841
+],
+"cuoi-ha-he-mat-xech": [
+"meme",
+1.073
+],
+"cuoi-ha-hong": [
+"meme",
+0.846
+],
+"cuoi-khay-liec-ngang": [
+"meme",
+0.869
+],
+"cuoi-lan-meo-mieng": [
+"meme",
+0.815
+],
+"cuoi-ngoac-nham-mat": [
+"meme",
+1.024
+],
+"cuoi-nhe-mat-ti-hi": [
+"meme",
+0.898
+],
+"cuoi-nhech-mot-ben": [
+"meme",
+0.917
+],
+"cuoi-then-ma-hong": [
+"meme",
+1.268
+],
+"cuoi-tuoi-lo-rang": [
+"meme",
+0.742
+],
+"dien-tiet-mat-loang": [
+"meme",
+1.173
+],
+"do-ma-gian-xao": [
+"meme",
+1.187
+],
+"do-mat-chay-mau-mui": [
+"meme",
+1.88
+],
+"gian-meo-mat": [
+"meme",
+0.726
+],
+"ha-hoc-tron-mat": [
+"meme",
+0.846
+],
+"het-hoang-so": [
+"meme",
+0.802
+],
+"hung-du-mot-mat": [
+"meme",
+1.13
+],
+"khoc-ngoac-nuoc-mat": [
+"meme",
+1.252
+],
+"khoc-tham-hai-hang": [
+"meme",
+0.804
+],
+"kieu-ky-nhin-xuong": [
+"meme",
+0.984
+],
+"kinh-pixel-ngam-thuoc": [
+"meme",
+1.796
+],
+"liec-do-chung": [
+"meme",
+0.984
+],
+"liec-lanh-moi-mim": [
+"meme",
+1.021
+],
+"liec-ngai-ngung": [
+"meme",
+1.049
+],
+"liec-xuong-am-u": [
+"meme",
+0.846
+],
+"luom-lanh-may-rau": [
+"meme",
+1.021
+],
+"mat-to-moi-hong": [
+"meme",
+1.101
+],
+"may-ram-do-xet": [
+"meme",
+0.998
+],
+"met-moi-quang-mat": [
+"meme",
+0.917
+],
+"mieng-meu-lo-rang": [
+"meme",
+1.05
+],
+"mom-thu-ngo-ngac": [
+"meme",
+0.776
+],
+"nghien-rang-nham-mat": [
+"meme",
+1.023
+],
+"nguoc-nhin-doi": [
+"meme",
+0.767
+],
+"nham-mat-chiu-dung": [
+"meme",
+0.908
+],
+"nhan-mat-ren": [
+"meme",
+0.834
+],
+"nheo-mat-hoi-van": [
+"meme",
+0.811
+],
+"nhin-chong-choc": [
+"meme",
+0.889
+],
+"nhuong-may-hoi-lai": [
+"meme",
+0.707
+],
+"ong-cu-rau-de": [
+"meme",
+0.667
+],
+"quat-lech-may": [
+"meme",
+0.808
+],
+"say-do-mat": [
+"meme",
+1.186
+],
+"sup-mi-meo-mieng": [
+"meme",
+0.995
+],
+"tron-mat-ha-mieng-lech": [
+"meme",
+0.888
+],
+"tron-mat-quang-tham": [
+"meme",
+1.14
+],
+"tu-dac-mim-cuoi": [
+"meme",
+1.007
+],
+"nam-bam-dap-mat-mui": [
+"ve",
+1.324
+],
+"nam-bat-an": [
+"ve",
+1.343
+],
+"nam-bat-luc": [
+"ve",
+1.301
+],
+"nam-biu-moi": [
+"ve",
+1.391
+],
+"nam-can-loi": [
+"ve",
+1.383
+],
+"nam-cang-thang-mo-hoi": [
+"ve",
+1.415
+],
+"nam-cau-may": [
+"ve",
+1.409
+],
+"nam-cau-may-cuoi": [
+"ve",
+1.285
+],
+"nam-che-gieu": [
+"ve",
+1.33
+],
+"nam-chong-mat": [
+"ve",
+1.155
+],
+"nam-cui-nhin-xuong": [
+"ve",
+1.399
+],
+"nam-cuoi-an-y": [
+"ve",
+1.543
+],
+"nam-cuoi-gian-mat-toi": [
+"ve",
+1.145
+],
+"nam-cuoi-kho": [
+"ve",
+1.399
+],
+"nam-cuoi-nguong-soc-den": [
+"ve",
+1.329
+],
+"nam-cuoi-nhech-may-cau": [
+"ve",
+1.151
+],
+"nam-cuoi-tham-may-cao": [
+"ve",
+1.286
+],
+"nam-cuoi-tit-mat": [
+"ve",
+1.357
+],
+"nam-doi-la": [
+"ve",
+1.329
+],
+"nam-gam-thet": [
+"ve",
+1.026
+],
+"nam-hac-hoa": [
+"ve",
+1.271
+],
+"nam-hau-nghien-rang": [
+"ve",
+1.425
+],
+"nam-hoang-hon": [
+"ve",
+1.223
+],
+"nam-hung-ton-nghien-rang": [
+"ve",
+1.467
+],
+"nam-khinh-khinh": [
+"ve",
+1.227
+],
+"nam-khoc-dam-dia": [
+"ve",
+1.327
+],
+"nam-kinh-den-tre-mui": [
+"ve",
+1.262
+],
+"nam-liec-phai": [
+"ve",
+1.441
+],
+"nam-liec-trai": [
+"ve",
+1.503
+],
+"nam-mat-ac-quy-do": [
+"ve",
+1.19
+],
+"nam-mat-diu-dang": [
+"ve",
+1.582
+],
+"nam-mat-thuong": [
+"ve",
+1.441
+],
+"nam-mat-tim": [
+"ve",
+1.566
+],
+"nam-mim-cuoi": [
+"ve",
+1.441
+],
+"nam-nghi-ra": [
+"ve",
+0.685
+],
+"nam-nguoc-len": [
+"ve",
+1.514
+],
+"nam-nguong-do-mat": [
+"ve",
+1.38
+],
+"nam-nham-mat-noi": [
+"ve",
+1.453
+],
+"nam-nhay-mat-cuoi": [
+"ve",
+1.369
+],
+"nam-nhuong-may-cuoi": [
+"ve",
+1.275
+],
+"nam-nin-cuoi": [
+"ve",
+1.477
+],
+"nam-noi-gan-cuoi-du": [
+"ve",
+1.035
+],
+"nam-phan-no": [
+"ve",
+1.143
+],
+"nam-quang-tham": [
+"ve",
+1.479
+],
+"nam-suy-sup-hoc-hac": [
+"ve",
+1.32
+],
+"nam-tho-dai": [
+"ve",
+1.253
+],
+"nam-thoi-huyet": [
+"ve",
+1.127
+],
+"nam-tron-mat-dung-hinh": [
+"ve",
+1.355
+],
+"nam-trong-thuong-chien-dau": [
+"ve",
+1.406
+],
+"nam-tui-than-rung-rung": [
+"ve",
+1.465
+],
+"chong-mat-xoan-oc": [
+"ve",
+1.391
+],
+"cuoi-chay-nuoc-mat": [
+"ve",
+1.483
+],
+"cuoi-khay-liec": [
+"ve",
+1.485
+],
+"cuoi-nham-hiem": [
+"ve",
+1.549
+],
+"cuoi-nhe-rang": [
+"ve",
+1.485
+],
+"cuoi-tit-mat": [
+"ve",
+1.573
+],
+"cuoi-tru-do-mo-hoi": [
+"ve",
+1.555
+],
+"do-mat-nhin-di": [
+"ve",
+1.687
+],
+"hoi-buon-tre-mieng": [
+"ve",
+1.586
+],
+"khoc-nhu-suoi": [
+"ve",
+1.575
+],
+"leu-leu-le-luoi": [
+"ve",
+1.542
+],
+"lo-lang-may-ru": [
+"ve",
+1.641
+],
+"luom-nghiem": [
+"ve",
+1.587
+],
+"mat-lap-lanh-sao": [
+"ve",
+1.27
+],
+"mat-tim-chay-dai": [
+"ve",
+1.379
+],
+"mat-toi-sam": [
+"ve",
+1.189
+],
+"nghe-hoi-ngo": [
+"ve",
+1.373
+],
+"nghieng-may-nghi-ngo": [
+"ve",
+1.61
+],
+"nham-mat-cuoi-lap-lanh": [
+"ve",
+1.769
+],
+"nham-mat-gat": [
+"ve",
+1.386
+],
+"nham-mat-phung-phiu": [
+"ve",
+1.495
+],
+"nhay-mat-cuoi": [
+"ve",
+1.449
+],
+"nhin-len-suy-nghi": [
+"ve",
+1.586
+],
+"rung-rung-nuoc-mat": [
+"ve",
+1.631
+],
+"soc-trang-mat": [
+"ve",
+1.382
+],
+"toat-mo-hoi-dong-tu-nho": [
+"ve",
+1.146
+],
+"tuc-noi-gan": [
+"ve",
+1.376
+],
+"tuoi-tan-mac-dinh": [
+"ve",
+1.409
+],
+"uat-uc-can-rang": [
+"ve",
+1.592
+],
+"vua-khoc-vua-gao": [
+"ve",
+1.435
+],
+"dan-cuoi": [
+"chuan",
+1.161
+],
+"dan-gian": [
+"chuan",
+1.161
+],
+"dan-hoang": [
+"chuan",
+1.161
+],
+"dan-thuong": [
+"chuan",
+1.161
+],
+"ba-cuoi": [
+"chuan",
+1.161
+],
+"ba-gian": [
+"chuan",
+1.161
+],
+"ba-hoang": [
+"chuan",
+1.161
+],
+"ba-thuong": [
+"chuan",
+1.161
+],
+"m-anh-tuan": [
+"meme",
+1.0
+],
+"m-cau-co": [
+"meme",
+1.0
+],
+"m-cuoi-gian": [
+"meme",
+1.0
+],
+"m-cuoi-ngoac": [
+"meme",
+1.0
+],
+"m-cuoi-nham-hiem": [
+"meme",
+1.0
+],
+"m-cuoi-nhech": [
+"meme",
+1.0
+],
+"m-cuoi-tit": [
+"meme",
+1.0
+],
+"m-gian": [
+"meme",
+1.0
+],
+"m-gian-ngoac": [
+"meme",
+1.0
+],
+"m-het-gian": [
+"meme",
+1.0
+],
+"m-hoang-hot": [
+"meme",
+1.0
+],
+"m-khinh-bi": [
+"meme",
+1.0
+],
+"m-lanh-lung": [
+"meme",
+1.0
+],
+"m-le-luoi": [
+"meme",
+1.0
+],
+"m-mat-ac": [
+"meme",
+1.0
+],
+"m-meu-mao": [
+"meme",
+1.0
+],
+"m-mo-gian": [
+"meme",
+1.0
+],
+"m-mom-thu": [
+"meme",
+1.0
+],
+"m-ngo-ngac": [
+"meme",
+1.0
+],
+"m-ngua-mat-cuoi": [
+"meme",
+1.0
+],
+"m-nham": [
+"meme",
+1.0
+],
+"m-nham-mat": [
+"meme",
+1.0
+],
+"m-nham-nho": [
+"meme",
+1.0
+],
+"m-quat": [
+"meme",
+1.0
+],
+"m-say-do": [
+"meme",
+1.0
+],
+"m-tron-mat": [
+"meme",
+1.0
+],
+"m-tu-dac": [
+"meme",
+1.0
+],
+"m-u-am": [
+"meme",
+1.0
+],
+"m-vui-ve": [
+"meme",
+1.0
+],
+"hiep-cuoi": [
+"chuan",
+1.161
+],
+"hiep-gian": [
+"chuan",
+1.161
+],
+"hiep-hoang": [
+"chuan",
+1.161
+],
+"hiep-thuong": [
+"chuan",
+1.161
+],
+"nu-can-loi": [
+"chuan",
+1.161
+],
+"nu-canh-cao": [
+"chuan",
+1.161
+],
+"nu-cuoi-nhat": [
+"chuan",
+1.161
+],
+"nu-lanh-nhat": [
+"chuan",
+1.161
+],
+"nu-liec-khinh": [
+"chuan",
+1.161
+],
+"nu-nen-buon": [
+"chuan",
+1.161
+],
+"nu-sung-sot": [
+"chuan",
+1.161
+],
+"nu-tho-dai": [
+"chuan",
+1.161
+]
+}

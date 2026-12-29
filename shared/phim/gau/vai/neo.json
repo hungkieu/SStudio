@@ -1,0 +1,847 @@
+{
+ "ba-chu-quan": {
+  "loai": "lao-ba",
+  "bieu": {
+   "thuong": "ba-thuong",
+   "cuoi": "ba-cuoi",
+   "gian": "ba-gian",
+   "hoang": "ba-hoang"
+  },
+  "dinh": 169,
+  "dat": 1779,
+  "trai": 225,
+  "phai": 865,
+  "mat": {
+   "ve": [
+    392,
+    553,
+    266,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    181,
+    180
+   ],
+   "chuan": [
+    366,
+    460,
+    329,
+    300
+   ]
+  }
+ },
+ "dai-su-huynh": {
+  "loai": "my-nam",
+  "bieu": {
+   "thuong": "hiep-thuong",
+   "cuoi": "hiep-cuoi",
+   "gian": "hiep-gian",
+   "hoang": "hiep-hoang"
+  },
+  "dinh": 208,
+  "dat": 1918,
+  "trai": 225,
+  "phai": 865,
+  "mat": {
+   "ve": [
+    395,
+    553,
+    261,
+    171
+   ],
+   "meme": [
+    429,
+    538,
+    177,
+    180
+   ],
+   "chuan": [
+    370,
+    460,
+    322,
+    300
+   ]
+  },
+  "dang": {
+   "ra-don": [
+    -128,
+    674,
+    996,
+    1244
+   ],
+   "quy": [
+    169,
+    674,
+    813,
+    855
+   ]
+  }
+ },
+ "ac-nu": {
+  "loai": "ac-nu",
+  "bieu": {
+   "thuong": "nu-liec-khinh",
+   "cuoi": "nu-cuoi-nhat",
+   "gian": "nu-canh-cao",
+   "hoang": "nu-sung-sot"
+  },
+  "dinh": 256,
+  "dat": 1670,
+  "trai": 281,
+  "phai": 804,
+  "mat": {
+   "ve": [
+    408,
+    553,
+    233,
+    171
+   ],
+   "meme": [
+    438,
+    538,
+    159,
+    180
+   ],
+   "chuan": [
+    385,
+    460,
+    289,
+    300
+   ]
+  }
+ },
+ "lao-ba": {
+  "loai": "lao-ba",
+  "bieu": {
+   "thuong": "ba-thuong",
+   "cuoi": "ba-cuoi",
+   "gian": "ba-gian",
+   "hoang": "ba-hoang"
+  },
+  "dinh": 210,
+  "dat": 1708,
+  "trai": 230,
+  "phai": 857,
+  "mat": {
+   "ve": [
+    403,
+    553,
+    245,
+    171
+   ],
+   "meme": [
+    434,
+    538,
+    166,
+    180
+   ],
+   "chuan": [
+    379,
+    460,
+    303,
+    300
+   ]
+  }
+ },
+ "nam-thuong": {
+  "loai": "nam-thuong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 260,
+  "dat": 1648,
+  "trai": 266,
+  "phai": 821,
+  "mat": {
+   "ve": [
+    394,
+    553,
+    263,
+    171
+   ],
+   "meme": [
+    428,
+    538,
+    179,
+    180
+   ],
+   "chuan": [
+    368,
+    460,
+    326,
+    300
+   ]
+  }
+ },
+ "lao-nong": {
+  "loai": "lao-ong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 199,
+  "dat": 1755,
+  "trai": 232,
+  "phai": 857,
+  "mat": {
+   "ve": [
+    392,
+    553,
+    266,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    181,
+    180
+   ],
+   "chuan": [
+    366,
+    460,
+    329,
+    300
+   ]
+  }
+ },
+ "tuong-quan": {
+  "loai": "ac-nam",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 208,
+  "dat": 1795,
+  "trai": 213,
+  "phai": 879,
+  "mat": {
+   "ve": [
+    377,
+    553,
+    298,
+    171
+   ],
+   "meme": [
+    415,
+    538,
+    203,
+    180
+   ],
+   "chuan": [
+    348,
+    460,
+    369,
+    300
+   ]
+  }
+ },
+ "toc-bac": {
+  "loai": "my-nam",
+  "bieu": {
+   "thuong": "hiep-thuong",
+   "cuoi": "hiep-cuoi",
+   "gian": "hiep-gian",
+   "hoang": "hiep-hoang"
+  },
+  "dinh": 179,
+  "dat": 1812,
+  "trai": 240,
+  "phai": 852,
+  "mat": {
+   "ve": [
+    395,
+    553,
+    262,
+    171
+   ],
+   "meme": [
+    428,
+    538,
+    178,
+    180
+   ],
+   "chuan": [
+    369,
+    460,
+    324,
+    300
+   ]
+  }
+ },
+ "nhi-su-ty": {
+  "loai": "mi-nhan",
+  "bieu": {
+   "thuong": "nu-lanh-nhat",
+   "cuoi": "nu-cuoi-nhat",
+   "gian": "nu-canh-cao",
+   "hoang": "nu-sung-sot",
+   "buon": "nu-nen-buon",
+   "khinh": "nu-liec-khinh",
+   "chan": "nu-can-loi"
+  },
+  "dinh": 249,
+  "dat": 1629,
+  "trai": 288,
+  "phai": 800,
+  "mat": {
+   "ve": [
+    413,
+    553,
+    222,
+    171
+   ],
+   "meme": [
+    442,
+    538,
+    151,
+    180
+   ],
+   "chuan": [
+    392,
+    460,
+    275,
+    300
+   ]
+  }
+ },
+ "tieu-su-muoi": {
+  "loai": "nu-thuong",
+  "bieu": {
+   "thuong": "tuoi-tan-mac-dinh",
+   "cuoi": "cuoi-tit-mat",
+   "gian": "tuc-noi-gan",
+   "hoang": "soc-trang-mat",
+   "buon": "rung-rung-nuoc-mat"
+  },
+  "dinh": 46,
+  "dat": 1654,
+  "trai": 298,
+  "phai": 808,
+  "mat": {
+   "ve": [
+    372,
+    553,
+    308,
+    171
+   ],
+   "meme": [
+    412,
+    538,
+    210,
+    180
+   ],
+   "chuan": [
+    342,
+    460,
+    381,
+    300
+   ]
+  }
+ },
+ "de-tu": {
+  "loai": "nam-thuong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 277,
+  "dat": 1618,
+  "trai": 281,
+  "phai": 803,
+  "mat": {
+   "ve": [
+    391,
+    553,
+    269,
+    171
+   ],
+   "meme": [
+    426,
+    538,
+    183,
+    180
+   ],
+   "chuan": [
+    365,
+    460,
+    332,
+    300
+   ]
+  }
+ },
+ "nguyen-anh": {
+  "loai": "lao-ong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 165,
+  "dat": 1816,
+  "trai": 263,
+  "phai": 822,
+  "mat": {
+   "ve": [
+    392,
+    553,
+    266,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    181,
+    180
+   ],
+   "chuan": [
+    366,
+    460,
+    329,
+    300
+   ]
+  }
+ },
+ "phan-dien": {
+  "loai": "ac-nam",
+  "bieu": {
+   "thuong": "nam-cuoi-tham-may-cao",
+   "cuoi": "nam-mat-ac-quy-do",
+   "gian": "nam-gam-thet",
+   "hoang": "hiep-hoang"
+  },
+  "dinh": 247,
+  "dat": 1722,
+  "trai": 246,
+  "phai": 845,
+  "mat": {
+   "ve": [
+    384,
+    553,
+    284,
+    171
+   ],
+   "meme": [
+    420,
+    538,
+    193,
+    180
+   ],
+   "chuan": [
+    356,
+    460,
+    351,
+    300
+   ]
+  },
+  "dang": {
+   "ra-don": [
+    -118,
+    681,
+    981,
+    1041
+   ],
+   "quy": [
+    212,
+    684,
+    757,
+    850
+   ]
+  }
+ },
+ "thien-kieu": {
+  "loai": "my-nam",
+  "bieu": {
+   "thuong": "hiep-thuong",
+   "cuoi": "hiep-cuoi",
+   "gian": "hiep-gian",
+   "hoang": "hiep-hoang"
+  },
+  "dinh": 226,
+  "dat": 1882,
+  "trai": 233,
+  "phai": 863,
+  "mat": {
+   "ve": [
+    393,
+    553,
+    264,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    180,
+    180
+   ],
+   "chuan": [
+    367,
+    460,
+    327,
+    300
+   ]
+  }
+ },
+ "hong-y": {
+  "loai": "mi-nhan",
+  "bieu": {
+   "thuong": "nu-lanh-nhat",
+   "cuoi": "nu-cuoi-nhat",
+   "gian": "nu-canh-cao",
+   "hoang": "nu-sung-sot",
+   "buon": "nu-nen-buon",
+   "khinh": "nu-liec-khinh",
+   "chan": "nu-can-loi"
+  },
+  "dinh": 191,
+  "dat": 1727,
+  "trai": 268,
+  "phai": 772,
+  "mat": {
+   "ve": [
+    385,
+    553,
+    260,
+    171
+   ],
+   "meme": [
+    418,
+    538,
+    177,
+    180
+   ],
+   "chuan": [
+    359,
+    460,
+    321,
+    300
+   ]
+  }
+ },
+ "quy-toc": {
+  "loai": "lao-ong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 155,
+  "dat": 1833,
+  "trai": 200,
+  "phai": 882,
+  "mat": {
+   "ve": [
+    392,
+    553,
+    266,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    181,
+    180
+   ],
+   "chuan": [
+    366,
+    460,
+    329,
+    300
+   ]
+  }
+ },
+ "di-nhan": {
+  "loai": "nam-thuong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 339,
+  "dat": 1475,
+  "trai": 279,
+  "phai": 809,
+  "mat": {
+   "ve": [
+    347,
+    581,
+    325,
+    171
+   ],
+   "meme": [
+    389,
+    566,
+    221,
+    180
+   ],
+   "chuan": [
+    315,
+    488,
+    402,
+    300
+   ]
+  }
+ },
+ "tinh-linh": {
+  "loai": "nu-thuong",
+  "bieu": {
+   "thuong": "nu-lanh-nhat",
+   "cuoi": "nu-cuoi-nhat",
+   "gian": "nu-canh-cao",
+   "hoang": "nu-sung-sot",
+   "buon": "nu-nen-buon",
+   "khinh": "nu-liec-khinh"
+  },
+  "dinh": 259,
+  "dat": 1562,
+  "trai": 313,
+  "phai": 785,
+  "mat": {
+   "ve": [
+    401,
+    553,
+    249,
+    171
+   ],
+   "meme": [
+    433,
+    538,
+    169,
+    180
+   ],
+   "chuan": [
+    376,
+    460,
+    308,
+    300
+   ]
+  }
+ },
+ "hoa-khoi": {
+  "loai": "mi-nhan",
+  "bieu": {
+   "thuong": "nu-lanh-nhat",
+   "cuoi": "nu-cuoi-nhat",
+   "gian": "nu-canh-cao",
+   "hoang": "nu-sung-sot",
+   "buon": "nu-nen-buon",
+   "khinh": "nu-liec-khinh"
+  },
+  "dinh": 185,
+  "dat": 1738,
+  "trai": 243,
+  "phai": 844,
+  "mat": {
+   "ve": [
+    410,
+    553,
+    229,
+    171
+   ],
+   "meme": [
+    440,
+    538,
+    156,
+    180
+   ],
+   "chuan": [
+    388,
+    460,
+    283,
+    300
+   ]
+  }
+ },
+ "lao-non": {
+  "loai": "lao-ong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 142,
+  "dat": 1861,
+  "trai": 214,
+  "phai": 881,
+  "mat": {
+   "ve": [
+    392,
+    553,
+    266,
+    171
+   ],
+   "meme": [
+    427,
+    538,
+    181,
+    180
+   ],
+   "chuan": [
+    366,
+    460,
+    329,
+    300
+   ]
+  }
+ },
+ "dau-linh": {
+  "loai": "nam-thuong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 280,
+  "dat": 1611,
+  "trai": 278,
+  "phai": 812,
+  "mat": {
+   "ve": [
+    385,
+    553,
+    281,
+    171
+   ],
+   "meme": [
+    422,
+    538,
+    191,
+    180
+   ],
+   "chuan": [
+    358,
+    460,
+    347,
+    300
+   ]
+  }
+ },
+ "soi-do": {
+  "loai": "my-nam",
+  "bieu": {
+   "thuong": "hiep-thuong",
+   "cuoi": "hiep-cuoi",
+   "gian": "hiep-gian",
+   "hoang": "hiep-hoang"
+  },
+  "dinh": 189,
+  "dat": 1960,
+  "trai": 203,
+  "phai": 896,
+  "mat": {
+   "ve": [
+    389,
+    553,
+    273,
+    171
+   ],
+   "meme": [
+    424,
+    538,
+    186,
+    180
+   ],
+   "chuan": [
+    362,
+    460,
+    338,
+    300
+   ]
+  },
+  "dang": {
+   "ra-don": [
+    -42,
+    656,
+    963,
+    1304
+   ],
+   "quy": [
+    163,
+    655,
+    856,
+    863
+   ]
+  }
+ },
+ "nguoi-ban": {
+  "loai": "nam-thuong",
+  "bieu": {
+   "thuong": "dan-thuong",
+   "cuoi": "dan-cuoi",
+   "gian": "dan-gian",
+   "hoang": "dan-hoang"
+  },
+  "dinh": 272,
+  "dat": 1625,
+  "trai": 319,
+  "phai": 765,
+  "mat": {
+   "ve": [
+    399,
+    553,
+    252,
+    171
+   ],
+   "meme": [
+    432,
+    538,
+    172,
+    180
+   ],
+   "chuan": [
+    374,
+    460,
+    312,
+    300
+   ]
+  }
+ },
+ "nha-hoan": {
+  "loai": "nu-thuong",
+  "bieu": {
+   "thuong": "tuoi-tan-mac-dinh",
+   "cuoi": "cuoi-tit-mat",
+   "gian": "tuc-noi-gan",
+   "hoang": "soc-trang-mat"
+  },
+  "dinh": 207,
+  "dat": 1687,
+  "trai": 240,
+  "phai": 854,
+  "mat": {
+   "ve": [
+    382,
+    553,
+    287,
+    171
+   ],
+   "meme": [
+    419,
+    538,
+    195,
+    180
+   ],
+   "chuan": [
+    354,
+    460,
+    355,
+    300
+   ]
+  }
+ }
+}

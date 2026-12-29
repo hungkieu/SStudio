@@ -1,0 +1,111 @@
+B01-01|Hạ Nhân xuyên đến tu tiên giới đã mười chín năm,|cuối cùng cũng đợi được bàn tay vàng của mình.|Ấy thế mà vừa nhìn rõ mấy chữ trên bảng hệ thống,|hắn liền lạnh cả nửa người.
+B01-02 V01|Vạn Bảo Hệ Thống?|Ngươi đùa ta đấy à?
+B01-03 V01|Toàn thân ta có đúng ba viên hạ phẩm linh thạch.|Nào, ngươi chọn lấy một viên,|chúng ta đặt tên cho nó là Nhất Bảo.
+B01-04|Có điều, chẳng bao lâu sau, Hạ Nhân liền phát hiện,|cái hệ thống này hình như có chút khác thường.
+B01-05|Mỗi canh giờ tự động sinh ra linh thạch,|tiêu tiền còn được hoàn trả gấp bội.|Thậm chí, ngay cả lúc tâm trạng vui vẻ,|hắn cũng có thể nhận thưởng.
+B01-06 V01|Ngươi cho ta linh thạch, ta vui.|Thấy ta vui, ngươi lại cho ta linh thạch?
+B01-07|Từ đó, tu tiên giới có thêm|một vị quý công tử lai lịch thần bí.|Ra ngoài có hộ đạo nhân theo cùng,|cưỡi phi chu đỉnh cấp,|ra tay lại vô cùng hào phóng.
+B01-08|Có người đoán hắn là truyền nhân|của một tông môn ẩn thế.|Có người lại bảo hắn là đích tử|của một vị đại năng.|Thậm chí, còn có kẻ nghi ngờ hắn là|trích tiên từ thượng giới hạ phàm.
+B01-09|Còn năm ấy, vị trích tiên này|chỉ có một tâm nguyện.|Được làm đệ tử ngoại môn|của Kinh Hồng Kiếm Tông.
+B02-01 V01|Không được, tốc độ tu luyện vẫn quá chậm.|Kỳ khảo hạch kéo dài năm năm,|năm nay đã là năm cuối cùng rồi.
+B02-02|Quy củ của Kinh Hồng Kiếm Tông rất đơn giản.|Trong năm năm đầu kể từ khi nhập môn,|mỗi tháng tông môn đều|cấp phát tài nguyên tu luyện.|Đệ tử chẳng phải lo kế sinh nhai,|chỉ việc an tâm tu luyện.
+B02-03|Trong vòng năm năm,|ai đột phá đến Luyện Khí trung kỳ,|người ấy mới chính thức|trở thành đệ tử ngoại môn.|Hết hạn mà vẫn chưa đột phá,|nhất loạt giáng xuống làm đệ tử tạp dịch.
+B02-04 V01|Haizz, xuyên đến tu tiên giới mười chín năm.|Vốn tưởng mình là thiên chi kiêu tử, nào ngờ,|cũng chỉ là một kẻ qua đường.
+B02-05 V21|Đinh! Hệ thống tải hoàn tất.|Vạn Bảo Hệ Thống liên kết thành công.
+im|0.9
+B02-06 V21|Bổn hệ thống chuyên hỗ trợ ký chủ|tích lũy tài phú,|nâng cao tư chất, tu luyện vạn pháp,|kết giao thiện duyên,|giúp ký chủ sống một đời|tu tiên tiêu dao tự tại.
+B02-07 V01|A ha ha ha! Ta biết ngay mà!|Người xuyên không sao có thể|thiếu bàn tay vàng cho được!
+B02-08 V01|Hệ thống của ta, cuối cùng ngươi cũng đến rồi!
+B02-09 V01|Khoan đã. Vạn Bảo Hệ Thống?
+B02-10 V01|Bây giờ,|ngay cả một lọ đan dược ta còn mua chẳng nổi.|Ngươi bảo ta lấy gì mà tích lũy vạn bảo?
+B03-01 V21|Ký chủ, Hạ Nhân.|Tuổi, mười chín.|Thể chất, một phẩy chín.|Trí lực, một. Mị lực, không phẩy chín.
+B03-02 V21|Linh căn, trung phẩm.|Tài sản, ba viên hạ phẩm linh thạch.
+B03-03 V01|Chút gia sản ấy của ta,|ngươi khỏi cần đọc ra cũng được.
+B03-04 V21|Kỹ năng, Trọng Kiếm Quyết, Hỏa Đạn Thuật,|Xuất Trần Thuật.
+B03-05 V21|Tụ Tài Thiên Phú, cấp một.|Mỗi canh giờ tự động nhận|một viên hạ phẩm linh thạch.
+im|0.9
+B03-06 V01|Phiền ngươi đọc lại câu vừa rồi|một lần nữa được không?
+B03-07 V21|Mỗi canh giờ tự động nhận|một viên hạ phẩm linh thạch.|Tiêu dùng tích lũy đủ|một trăm viên hạ phẩm linh thạch,|có thể nâng cấp Tụ Tài Thiên Phú.
+B03-08 V01|Khụ khụ.|Vừa nãy hình như tại hạ hơi lớn tiếng rồi.
+B03-09 V01n|Một canh giờ một viên.|Một ngày có mười hai canh giờ,|tính ra là mười hai viên.
+B03-10 V01n|Một tháng, tận ba trăm sáu mươi viên!
+B03-11|Phải biết rằng, trong kỳ khảo hạch,|toàn bộ tài nguyên tu luyện|tông môn cấp phát mỗi tháng,|quy ra hạ phẩm linh thạch,|cũng chỉ đáng giá mười viên.
+B03-12 V01n|Gấp hẳn ba mươi sáu lần tông môn!|Có chừng ấy linh thạch,|ta có thể mua đủ loại|đan dược hỗ trợ tu luyện.|Đến lúc đó,|tốc độ tu luyện nhất định sẽ nhanh hơn nhiều.
+B03-13 V01n|Quan trọng nhất là,|Tụ Tài Thiên Phú này còn có thể nâng cấp!
+B03-14 V01|Khoan, ta không nghe nhầm đấy chứ?|Một trăm viên linh thạch kia,|ngươi muốn ta tiêu đi à?
+B03-15 V21|Đúng vậy, thưa ký chủ.|Tiêu dùng tích lũy đủ một trăm viên.
+B03-16 V01|Vậy ta đem một trăm viên đi mua đan dược,|đan dược thì về tay ta, còn thiên phú,|ngươi vẫn nâng cấp cho ta?
+B03-17 V21|Đúng vậy, thưa ký chủ.
+B03-18 V01|Được. Ta nhất định sẽ chăm chỉ tu luyện,|tranh thủ tiêu hết số tiền này|càng sớm càng tốt.
+B04-01 V21|Đinh! Nhiệm vụ hằng ngày đã được ban bố.
+B04-02 V21|Nhiệm vụ thứ nhất, chạy bộ ba ki-lô-mét.|Phần thưởng, thể chất cộng không phẩy một.|Thân là chủ nhân của vạn bảo,|sao có thể thiếu một thân thể khỏe mạnh?
+B04-03 V21|Nhiệm vụ thứ hai,|tập trung đọc sách một canh giờ.|Phần thưởng, trí lực cộng không phẩy một.|Trong tay có vạn bảo|mà trong bụng chẳng có lấy một chữ,|suy cho cùng cũng chỉ là một kẻ giữ của.
+B04-04 V21|Nhiệm vụ thứ ba, nghỉ ngơi bốn canh giờ.|Phần thưởng, mị lực cộng không phẩy một.|Nghỉ ngơi điều độ giúp nuôi dưỡng tinh thần,|cải thiện sắc diện, nâng cao khí chất.
+B04-05 V21|Hoàn thành toàn bộ nhiệm vụ hằng ngày,|thưởng thêm năm mươi điểm|kinh nghiệm phổ thông.|Kinh nghiệm phổ thông có thể dùng|để nâng cấp kỹ năng|và nâng cao phẩm chất linh căn.
+B04-06 V01|Ngay cả phẩm chất linh căn|cũng có thể nâng lên được sao?
+B04-07 V01n|Ta khổ tu hơn bốn năm,|tu vi vẫn dừng ở Luyện Khí sơ kỳ.|Mấy môn thuật pháp kia,|cũng chỉ vừa đủ nhập môn.
+B04-08 V01n|Còn đám thiên tài ấy,|chỉ mất có vài tháng đã tiến bộ vượt bậc.|Suy cho cùng,|vẫn là do tư chất linh căn của ta quá kém.
+B04-09 V01n|Nay đã có kinh nghiệm phổ thông,|mấy chuyện này đều có cách giải quyết rồi!
+B04-10 V01|A ha ha ha!
+B05-01 V26|Ơ, ai kia? Hắn đang làm gì vậy?
+B05-02 V27|Hình như đang chạy bộ.
+B05-03 V26|Giờ này mà còn có tâm trạng chạy bộ?|Rảnh quá hóa rồ rồi sao?
+B05-04 V26|Chỉ còn vài tháng nữa là hết hạn khảo hạch.|Hắn không lo tu luyện,|chẳng sợ bị giáng xuống làm tạp dịch à?
+B05-05 V27|Ta biết hắn. Hình như tên là Hạ Nhân.|Ta nhớ lúc nhập môn,|hắn có trung phẩm linh căn.
+B05-06 V26|Trung phẩm linh căn à?|Nếu ngộ tính lại kém một chút,|không lĩnh ngộ được tinh túy của công pháp,|e rằng tốc độ tu luyện khó mà theo kịp.
+B05-07 V27|Chắc thấy đột phá vô vọng,|nên dứt khoát bỏ cuộc rồi.
+B05-08 V26|Cũng có thể. Thôi, mặc kệ hắn đi.|Thời gian tu luyện của chúng ta còn chẳng đủ,|mau về thôi.
+B05-09 V26|Mà này, hắn bắt đầu chạy từ bao giờ thế?
+B05-10 V27|Ta nào biết.|Lúc hai ta đến đây, hắn đã chạy rồi.
+B05-11 V26|Thế hai ta đứng đây bao lâu rồi?
+im|0.9
+B05-12 V21|Đinh! Chúc mừng ký chủ đã hoàn thành|nhiệm vụ hằng ngày thứ nhất.|Chạy bộ ba ki-lô-mét,|thưởng thể chất cộng không phẩy một.
+B05-13 V01|Ồ? Đây là, cường độ nhục thân?
+B05-14 V01|Thể chất tăng lên,|vậy mà có thể trực tiếp|cường hóa nhục thân của ta!
+B05-15|Ở tu tiên giới,|ai mà chẳng biết con đường thể tu|gian nan đến nhường nào.|Tài nguyên tiêu tốn nhiều vô kể,|lúc tu luyện lại phải chịu đủ mọi đau đớn.
+B05-16|Chẳng biết đã có bao nhiêu tu sĩ|bước lên con đường thể tu,|cuối cùng đều vì không chịu nổi khổ|mà bỏ dở giữa chừng.
+B05-17 V01n|Còn ta thì sao?|Mỗi ngày chỉ cần chạy ba ki-lô-mét,|nhục thân liền có thể mạnh lên đều đặn.|Vừa chẳng phải chịu đau đớn,|vừa tiết kiệm được|bao nhiêu tài nguyên tu luyện.
+B05-18 V01n|Chuyện này mà để đám thể tu kia biết được,|e rằng mắt chúng cũng phải xanh lè|vì ghen tị mất.
+B05-19 V01|A ha ha ha!
+B06-01 V28|Hạ Nhân? Sao ngươi lại ở đây?
+B06-02 V01|À, tu luyện hơi mệt,|ra ngoài hít thở một chút, giãn gân cốt ấy mà.
+B06-03 V28|Dạo này ngươi tu luyện thế nào rồi?|Đã chạm tới bình cảnh chưa?
+B06-04 V01|Vẫn chưa, cũng như trước thôi.|Còn ngươi?
+B06-05 V28|Gia đình ta vừa gửi đến một lọ Dưỡng Khí Đan.|Có lọ đan dược này,|chắc ta có thể đột phá|trước khi kỳ khảo hạch kết thúc.
+B06-06 V01|Vậy thì chúc mừng ngươi nhé.
+B06-07 V28n|Ghen tị chứ gì?|Với gia cảnh nhà họ Hạ,|e rằng ngay cả một lọ Dưỡng Khí Đan|cũng chẳng lấy ra nổi.
+B06-08 V28n|Tài nguyên tu luyện không có,|linh căn lại chỉ là trung phẩm,|thời gian khảo hạch cũng chẳng còn bao lâu.|Tiền đồ của Hạ Nhân,|liếc mắt một cái là thấy hết.|Tám chín phần là phải xuống làm tạp dịch rồi.
+B06-09 V28n|Một người làm tạp dịch,|một người sắp trở thành đệ tử chính thức.|Sau này, khoảng cách giữa ta và ngươi|sẽ chỉ càng lúc càng xa.
+B06-10 V28|Khụ. Ta về tu luyện trước đây,|ngươi cũng cố gắng lên nhé.
+B06-11 V01n|Hừ, chẳng qua chỉ là một lọ Dưỡng Khí Đan.|Với thu nhập hiện giờ của ta,|mỗi tháng mua hai lọ vẫn còn dư dả.
+B06-12|Vị đồng môn kia đã tính xong|tiền đồ cả đời cho Hạ Nhân.|Còn Hạ Nhân, tính tới tính lui|vẫn chưa tính xong hai lọ Dưỡng Khí Đan.
+B06-13 V01n|Không biết mua hai lọ,|đã đủ một trăm viên|hạ phẩm linh thạch chưa nhỉ?
+B07-01 V01n|Thể chất tương ứng với cường độ nhục thân.|Vậy còn trí lực?|Chẳng lẽ là ngộ tính?
+B07-02|Một tu sĩ có thể lĩnh ngộ công pháp cao thâm,|nắm giữ thuật pháp tinh diệu hay không,|còn phải xem ngộ tính của người đó.
+B07-03|Cùng một môn công pháp,|người có ngộ tính cao tiến bộ thần tốc.|Người có ngộ tính thấp,|tham ngộ cả đời chưa chắc đã hiểu.|Thậm chí, ở một vài phương diện,|ngộ tính còn quan trọng hơn cả linh căn.
+B07-04 V01|Xem ra, mấy thuộc tính này|còn lợi hại hơn ta tưởng nhiều.
+B07-05 V01|Thể chất, trí lực, mị lực.|Khoan đã, sao lại không có phẩm đức nhỉ?
+B07-06 V01n|Thôi kệ, tu tiên mà.|Đôi khi phẩm đức cao quá, cũng dễ chịu thiệt.
+B07-07|Hạ Nhân lấy từ trong túi trữ vật|ra một cuốn sách,|bắt đầu chăm chú đọc.
+B07-08 V21|Đinh! Chúc mừng ký chủ đã hoàn thành|nhiệm vụ hằng ngày thứ hai.|Tập trung đọc sách một canh giờ,|thưởng trí lực cộng không phẩy một.
+B07-09 V01|Ồ?|Sao đầu óc bỗng dưng tỉnh táo hẳn lên thế này?
+B07-10 V01n|Mấy chỗ trong công pháp|trước kia ta nghĩ mãi không thông,|giờ lại thông suốt cả rồi.|Ngay cả mấy điểm then chốt vốn rối như tơ vò,|lúc này cũng đã rõ mồn một.
+B07-11 V01|Thì ra câu bên dưới|là để giảng giải cho câu bên trên.
+im|0.9
+B07-12 V01|Thảo nào. Lần nào đọc đến câu bên trên,|ta cũng dừng lại,|nhất quyết phải nghĩ cho thông|rồi mới chịu đọc tiếp.
+B07-13 V01|Bá đạo quá đi mất!|Trí lực tăng lên,|ngộ tính của ta quả nhiên cũng tăng theo.|Mới cộng có không phẩy một,|khả năng lĩnh ngộ công pháp|đã thay đổi rõ rệt đến thế này.
+B07-14 V01n|Ngày nào ta cũng hoàn thành nhiệm vụ,|vậy sau này,|ngộ tính của ta còn đáng sợ đến mức nào nữa?
+B07-15 V01|Đến lúc đó, lĩnh ngộ công pháp thần thông,|chẳng phải dễ như trở bàn tay sao?
+B07-16 V01|A ha ha ha!
+B08-01 V01|Ơ? Nghỉ ngơi bốn canh giờ.|Không biết tu luyện|có được tính là nghỉ ngơi không nhỉ?
+B08-02|Hạ Nhân chợt nảy ra một ý,|liền quyết định thử xem sao.|Nhân lúc vừa có cảm ngộ mới về công pháp,|hắn bèn khoanh chân ngồi xuống,|bắt đầu tu luyện.
+B08-03 V21|Đinh! Chúc mừng ký chủ đã hoàn thành|nhiệm vụ hằng ngày thứ ba.|Nghỉ ngơi bốn canh giờ,|thưởng mị lực cộng không phẩy một.
+B08-04 V01|Quả nhiên là vậy!
+B08-05 V01|Tu sĩ chúng ta tu luyện, vận chuyển linh khí,|ôn dưỡng nhục thân, nuôi dưỡng thần hồn,|cố bản bồi nguyên.|Đây chẳng phải là|một hình thức nghỉ ngơi sâu hơn sao?
+B08-06 V01n|Có điều, mị lực tăng lên rồi,|sao ta chẳng thấy khác mấy nhỉ?|Hai lần trước, thay đổi rõ rệt lắm mà.
+B08-07 V21|Đinh! Toàn bộ nhiệm vụ hôm nay đã hoàn thành.|Thưởng thêm năm mươi điểm|kinh nghiệm phổ thông.
+B08-08|Hạ Nhân chẳng chút do dự,|đem toàn bộ năm mươi điểm kinh nghiệm|vừa nhận được cộng vào mục linh căn.
+B08-09|Muốn từ trung phẩm linh căn|tăng lên thượng phẩm,|tổng cộng cần một nghìn điểm|kinh nghiệm phổ thông.
+B08-10 V01n|Mỗi ngày năm mươi điểm.|Chỉ cần hai mươi ngày,|ta liền có thể thoát thai hoán cốt!
+B08-11 V01n|Đến lúc đó, có thượng phẩm linh căn,|ta tu luyện nhất định sẽ làm ít công to.
+B08-12 V01|Một mạch phá vỡ bình cảnh,|bước vào Luyện Khí trung kỳ|trước khi kỳ khảo hạch kết thúc.|Chuyện này, ta hoàn toàn có lòng tin!

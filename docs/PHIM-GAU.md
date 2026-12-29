@@ -14,12 +14,12 @@ Ba nguyên tắc:
 
 ## 2. Các bộ phận
 
-Một agent làm hết, nhưng mỗi vai có đầu ra riêng và một điểm duyệt.
+Kịch bản do agent khác viết, phần còn lại một agent làm hết. Mỗi vai có đầu ra riêng và một điểm duyệt.
 
 | Bộ phận | Đầu ra | Nằm ở | Bạn duyệt |
 |---|---|---|---|
-| Biên kịch | `SPEC.md`, `script.md` | Thư mục tập | Truyện, câu thoại |
-| Trợ lý đạo diễn | Bảng bóc tách trong `TASKS.md` | Thư mục tập | Không cần |
+| Biên kịch: agent khác, ngoài repo, viết theo `shared/phim/PROMPT-KICH-BAN.md` | `script.md` | Thư mục tập | Truyện, câu thoại |
+| Trợ lý đạo diễn: nhận kịch bản, kiểm dạng, bóc tách | `SPEC.md`, bảng bóc tách trong `TASKS.md` | Thư mục tập | Không cần |
 | Thiết kế nhân vật | Đầu, mặt, thân theo tư thế | `shared/phim/` | Bảng mẫu nhân vật |
 | Bối cảnh, đạo cụ | Nền, đồ vật | `shared/phim/` | Bảng mẫu |
 | Lồng tiếng | Giọng từng vai, `vo.json` | `assets/vo/` của tập | Nghe |
@@ -42,8 +42,10 @@ shared/phim/
   SOURCES.md     nguồn, giấy phép
 ```
 
-- **Danh mục là `kho.ts`, không phải `catalog.json`.** Tập phim ghi sai tên hoặc gọi đồ chưa có thì `npm run lint` báo lỗi ngay, không cần thêm script kiểm.
-- **Biểu cảm tham khảo nằm trong SQLite** (`shared/phim/tham-khao/bieu-cam.db`), nạp và tìm bằng skill `tach-fla`. Kho phim thật vẫn dùng `kho.ts`, vì chỉ TypeScript mới để `npm run lint` bắt được tên sai trong tập phim.
+- **Một thư viện cho mọi thứ dùng chung** (người dùng quyết 29/12/2026), bổ sung dần qua từng video. Đã nạp: biểu cảm, nền, tiền cảnh, đồ vật. **Chưa nạp nhân vật** vì chưa đạt chuẩn thẩm mỹ. Nhân vật, dáng, hành động, nền, đồ vật được gắn tag, mô tả, dùng khi nào, rồi tìm bằng lệnh như biểu cảm. Lưu chung file SQLite với biểu cảm (`shared/phim/tham-khao/bieu-cam.db`), thêm bảng.
+- **Một nguồn:** script xuất danh sách tên từ SQLite ra `kho.ts`, không sửa tay file này. Tập phim ghi sai tên hoặc gọi đồ chưa có thì `npm run lint` báo ngay.
+- **Hành động có sẵn, dựng chỉ ghép** (người dùng quyết 29/12/2026): hành động thường (đứng, nói, nghe, đi, chạy, ngồi, chỉ, xòe tay, khoanh tay, rướn, lùi, quay lưng, giật mình, chém, ngã) làm một lần, nhân vật nào cũng gọi được bằng tên. Chỉ hành động đặc biệt mới viết riêng. Nhân vật mới vẽ đủ bộ dáng chuẩn ngay từ đầu.
+- **Duyệt một lần khi vào kho.** Tập sau dùng lại thì không kiểm lại.
 - **Bảng mẫu** là một composition `phim-bang-mau` trong Remotion Studio, bày toàn bộ kho để bạn xem một lần. Không làm thêm trang trong `docs`.
 - **Nhạc và tiếng động** để ở `shared/assets/audio/` như hiện nay, không lập kho thứ hai.
 
@@ -59,15 +61,27 @@ shared/phim/
 | Thân | Mỗi bộ đồ là một thân hoàn chỉnh, không mặc chồng. Ba dáng: áo ngắn với quần, áo thụng tay rộng, vest công sở. Cùng dáng thì đổi màu và phụ kiện để ra vai khác |
 | Tay rời | Ngoại lệ, chỉ khi kịch bản có câu cần tay cử động: thêm một ảnh thân thiếu tay đó và một ảnh nguyên cánh tay, xoay quanh vai |
 
-- **Tỉ lệ khóa: cao 2,9 đầu** (người dùng chọn 29/12/2026, theo phim mẫu; trước đó là 2,5). Đầu chiếm 34–35% chiều cao, vai không rộng hơn đầu, giống nhau ở mọi nhân vật.
+- **Tỉ lệ khóa: cao 2,9 đầu** (người dùng chọn 29/12/2026, theo phim mẫu; trước đó là 2,5). Đầu chiếm 34–35% chiều cao, vai không rộng hơn đầu. **Hà Nhân và các vai tu tiên: xem "Chuẩn thẩm mỹ nhân vật" ngay dưới**, thay bản 2,4 đầu đang có trong kho.
+- **Chuẩn thẩm mỹ nhân vật** (người dùng nêu 29/12/2026: nhân vật hiện tại chưa đạt, thích nhất Hà Nhân ở `videoexample_3.mp4` vì cao và béo đúng ý). Ước lượng từ vài khung của mẫu 3, chỉ học tỉ lệ và cách ghép, không chép thiết kế:
+
+  | | Mẫu 3 | Đang có | Bản vẽ sau |
+  |---|---|---|---|
+  | Hà Nhân cao | khoảng 2,9 đầu | khoảng 2,3 đầu | 2,9 đầu |
+  | Hà Nhân, chỗ rộng nhất của thân so với bề rộng đầu | khoảng 95% | khoảng 80% | 95%: béo bằng bề ngang, không bằng cách làm lùn |
+  | Áo | Dài tới mắt cá, chỉ ló giày | Tới bắp chân, hở chân | Dài tới mắt cá |
+  | Cổ | Cằm đè lên cổ áo | Vai phụ lộ cổ trắng, mảnh như que | Cằm đè lên cổ áo; vai người thì cổ to, cùng màu da |
+  | Tóc | Phủ xuống vai và trước áo | Dừng ở cằm hoặc nằm hẳn sau lưng | Tóc phủ qua vai, đè lên áo |
+  | Vóc dáng vai phụ | Mỗi vai một cỡ: nam vai rộng hơn đầu, nữ mảnh | Cả sáu vai chung một cỡ đầu | Mỗi vai một cỡ riêng |
+
+- **Cách tách mảnh mới** (người dùng chốt 29/12/2026): vai người gồm ba lớp là tóc sau, thân, đầu kèm tóc trên đầu; dáng mặt và vóc người theo loại vai (`shared/phim/README.md`, "Loại vai và số đo hình dạng"), mặt để trống. Hà Nhân gồm hai lớp là thân và đầu gấu kèm mũ.
 - **Đầu gấu hình bánh bao, không tròn** (người dùng nhắc 29/12/2026): đỉnh hẹp hơi phẳng, má phình to nhất ở 2/3 dưới, cằm bè, lệch theo hướng nhìn. Tai úp lên hai góc trán, phía sau đầu có mảng bóng xám. Đường viền chuẩn: `VIEN_DAU` trong `ve-khung.py`.
 - Tay ngắn không với tới mặt: ôm đầu, che miệng, vuốt cằm là tư thế vẽ riêng, tay nằm trước đầu.
 - Xếp hai người theo bề rộng đầu, không theo bề rộng thân.
 - **Chiêu thức** gồm 2–3 ảnh tư thế đổi hẳn (không chuyển mượt), cộng hiệu ứng, tiếng động, rung máy. Hiệu ứng để riêng cho mọi nhân vật dùng chung. Chỉ vẽ cho nhân vật chính với một bộ đồ. Ví dụ người dùng nêu:
   - **Nắm đấm to:** lấy đà, đấm, giữ. Nắm đấm là lớp riêng để phóng to.
   - **Đá xoay người:** lấy đà, vệt xoay, chạm.
-- **Thứ tự tạo nhân vật:**
-  1. **Khung trước:** hình người mẫu trơn đúng tỉ lệ 2,9 đầu, đánh dấu cổ, vai (`shared/phim/khung/`, vẽ bằng `ve-khung.py`, số đo ở `khung.json`). Khung này thay cho khung xương nhiều khớp, vì thân chỉ xoay và nghiêng cả khối.
+- **Thứ tự tạo nhân vật** (bắt buộc, các điểm dừng ở `shared/phim/README.md`):
+  1. **Khung xương trước** (người dùng yêu cầu, nhắc lại 29/12/2026 sau khi agent tự bỏ): đủ khớp cổ, vai, khuỷu, cổ tay, hông, gối, cổ chân cho từng dáng, tỉ lệ 2,9 đầu, vẽ bằng `shared/phim/khung/ve-xuong.py`. Người dùng duyệt rồi mới nhờ ChatGPT vẽ quần áo theo khung. Khung xương dùng để vẽ đúng dáng; khi dựng phim thân vẫn xoay và nghiêng cả khối, tay vẫn là một ảnh. Hình người mẫu trơn (`ve-khung.py`, số đo ở `khung.json`) chỉ là lớp bọc ngoài, không thay khung xương.
   2. **ChatGPT vẽ theo khung** (prompt ở `shared/phim/PROMPTS.md`): một ảnh nhân vật chuẩn để chốt nét, màu, tỉ lệ; sau đó từng tư thế không đầu (vẽ đủ cổ và cổ áo), và đầu riêng với mặt để trống.
   3. **Canh lại điểm cổ, vai** trên ảnh nhận được, vì ChatGPT không theo khung chính xác từng pixel.
   4. Tư thế đặc biệt và chiêu thức làm sau cùng, khi nhân vật thường đã đạt.
@@ -79,19 +93,19 @@ Trần cho tập thử: 2 đầu, 10 mặt, 3 bộ đồ, 6 tư thế, 2 nền, 
 - **Tên:** kebab không dấu, tả đúng hình (`mat-tu-dac`, `do-quan-huyen`). Không đánh số kiểu `mat-12`.
 - **Vào kho khi nào:** nhân vật chính vào ngay. Nền và đạo cụ chỉ dùng một tập thì để trong thư mục tập, tập thứ hai cần tới mới chuyển vào kho.
 - **Khóa sau khi dùng:** món đã có mặt trong tập đã đăng thì không đổi hình. Muốn khác thì thêm id mới. Nhờ vậy dựng lại tập cũ vẫn ra đúng như cũ.
-- **Nguồn:** không có giấy phép rõ ràng thì không vào kho.
+- **Nguồn:** không có giấy phép rõ ràng thì không vào kho, trừ mặt meme (mục 6).
 
 ## 4. Tập phim là dữ liệu
 
 Thời gian lấy từ `vo.json`, không ghi cứng giây:
 
 ```ts
-{ cau: "B02-1", nen: "cong-duong", may: "hai-nguoi", ai: "quan", mat: "tu-dac", the: "dung" },
-{ cau: "B02-2", ai: "linh", mat: "ngo-ngac" },
-{ cau: "B02-3", ai: "quan", mat: "tuc-gian", dong: "ruon", vi: "ép lính trả lời" },
+{ cau: "B02-01", nen: "cong-duong", may: "hai-nguoi", ai: "quan", mat: "tu-dac", the: "dung" },
+{ cau: "B02-02", ai: "linh", mat: "ngo-ngac" },
+{ cau: "B02-03", ai: "quan", mat: "tuc-gian", dong: "ruon", vi: "ép lính trả lời" },
 ```
 
-- **Mặc định đứng yên.** Không ghi `dong` thì nhân vật chỉ mấp máy miệng và chớp mắt, người đang nghe cũng đứng yên. Động tác gắn vào đúng một câu, xong tự về đứng yên.
+- **Mặc định đứng yên.** Không ghi `dong` thì người nói chỉ mấp máy miệng, gật đầu khoảng 1 độ theo miệng và chớp mắt; thân và người đang nghe đứng yên. Máy quay trôi chậm 0,6–1,5% mỗi giây ở mọi cảnh. Động tác gắn vào đúng một câu, xong tự về đứng yên.
 - **Động tác là thực đơn, không phải phong cách:**
 
   | `dong` | Chuyển động | Dùng khi | Không dùng khi |
@@ -109,8 +123,25 @@ Thời gian lấy từ `vo.json`, không ghi cứng giây:
 - Trước khi dựng, agent in bảng các câu có động tác kèm lý do để người dùng gạch câu thừa.
 - **Máy quay** có 4 cỡ: toàn, trung, cận, hai người. Thêm cỡ mới phải nói được lý do trong một câu (luật góc quay ở `videos/README.md`).
 - **Miệng** tự mấp máy theo mốc chữ của đúng vai đang nói. Cách tính lấy từ `mieng()` ở `videos/10-gio-di-ngu/0006-hai-con-meo/Canh.tsx`.
-- **Cảnh đặc biệt** (vòng quay, bảng hệ thống) vẫn viết riêng được, nhưng tối đa 2 cảnh mỗi tập 60 giây.
-- **Trần mỗi tập 60 giây:** 10–15 cảnh, 2–3 vai có thoại.
+- **Cảnh đặc biệt** (vòng quay, bảng hệ thống) vẫn viết riêng được, nhưng tối đa 2 cảnh cho mỗi 60 giây phim.
+
+### Tự chạy lại tới khi đạt
+
+Người dùng quyết 29/12/2026: muốn bỏ phiên dài thì agent phải tự chạy lại đúng tiêu chí. Một lệnh đọc kịch bản, ghép cảnh từ kho, chấm và tự ghi log; chỉ in dòng chưa đạt để không phình ngữ cảnh. Tối đa 3 vòng.
+
+| Tiêu chí của một tập | Đạt khi |
+|---|---|
+| Ghép được hết | Câu nào cũng có cảnh; tên nhân vật, hành động, mặt, nền, đồ đều có trong kho |
+| Không viết tay | Cảnh viết riêng tối đa 2 cho mỗi 60 giây |
+| Đồ mới | Thứ còn thiếu được liệt kê một lần, trước khi dựng |
+| Token | Thấp hơn tập trước |
+
+Không chấm lại TTS, biểu cảm (quyết trên kịch bản) và thứ đã duyệt vào kho.
+
+**Bài học video 001:** mục này đã có trong kế hoạch, nhưng kho và máy dựng chưa làm mà đã dựng video. Kết quả là khoảng 30 cảnh viết tay cho 47 giây.
+- **Phim dài, độ dài theo kịch bản** (người dùng chốt 29/12/2026): không giới hạn số tiếng, số cảnh, số vai. Agent dựng không cắt, không tóm tắt lời để cho ngắn. Tiết kiệm bằng cách dùng lại: bóc tách cả tập một lần, liệt kê vai, nơi chốn, đạo cụ xuất hiện mấy lần, vẽ thứ dùng nhiều trước. Thứ chỉ xuất hiện một lần thì đề xuất người dùng thay bằng đồ có sẵn.
+- **Dựng theo từng phần:** mỗi phiên vài cụm liền nhau, chỉ đọc các cụm đó và bảng bóc tách, không đọc lại cả kịch bản.
+- **Chọn mặt:** `script.md` ghi sẵn nhãn cảm xúc và mức 1–3 cho từng câu, trùng cột `cam_xuc` và `muc` của `bieu-cam.db`. Lúc dựng chỉ tra kho, không đoán lại từ lời thoại. Không có mặt đúng mức thì lấy mức gần nhất. Dòng `im` là cảnh lộ mặt không lời.
 
 ## 5. Giọng
 
@@ -118,15 +149,18 @@ Mỗi vai một giọng cố định qua mọi tập, ghi trong bảng phân vai
 
 - MCP Studio chỉ nhận **một giọng mẫu cho mỗi dự án**, nên mỗi vai một dự án.
 - `scripts/vo-mcp.mjs` hiện cho dự án sau **thay cả cụm** của dự án trước, nên hai vai nói trong cùng một cụm sẽ mất lời một vai. Cần sửa để ghép theo từng câu và ghi thêm trường `ai` vào `vo.json`.
-- `script.md` ghi tên vai đầu mỗi câu thoại. Trang thu âm chưa hiểu cách ghi này, chỉ sửa nếu bạn tự thu.
+- `script.md` ghi mã câu, tên vai, cảm xúc đầu mỗi câu thoại (mẫu ở `shared/phim/PROMPT-KICH-BAN.md`); chỉ phần sau dấu hai chấm được đọc thành tiếng. Trang thu âm chưa hiểu cách ghi này, chỉ sửa nếu bạn tự thu.
 - Nguồn giọng: bạn tự thu nhiều kiểu, hoặc người quen đồng ý cho dùng. Không clone người nổi tiếng hay giọng trong phim khác.
 - Có thể tạo cả F5-TTS lẫn VieNeu-TTS trên máy này. Chất lượng khi diễn hài chưa thử.
 
 ## 6. Bản quyền
 
-- Ba file `.fla` ở gốc repo (`矢量沙雕表情`, `大眼女表情-深红`, `ha-nhan`) và phim mẫu trên YouTube **chỉ để tham khảo**, tới khi có giấy phép rõ ràng. Không đưa hình, tiếng, truyện hay lời của chúng vào kho. `ha-nhan` trùng tên nam chính của phim mẫu, nên càng không dùng làm nhân vật.
-- Đã tách 106 biểu cảm từ ba file đó làm mẫu tra cứu: `shared/phim/tham-khao/README.md`. Dùng để chọn cảm xúc và xem cách vẽ mắt, miệng, không chép nét.
-- Mặt trong `矢量沙雕表情.fla` trông như đồ lại từ ảnh người thật. Bộ mặt của mình vẽ mới, không theo gương mặt ai.
+- Ba file `.fla` ở gốc repo (`矢量沙雕表情`, `大眼女表情-深红`, `ha-nhan`) chưa rõ giấy phép. **Người dùng quyết định 29/12/2026: mặt meme tách từ các file đó được đưa vào video.** Giấy phép vẫn chưa rõ nên ghi đúng như vậy trong `SOURCES.md` của tập, và rủi ro bị khiếu nại vẫn còn. Phim mẫu trên YouTube vẫn chỉ để học cách làm: không lấy hình, tiếng, truyện hay lời.
+- `帅气男表情.fla` (bộ `nam-phu`, 50 mặt, cho nam phụ) là bộ miễn phí, người dùng xác nhận 29/12/2026: được đưa vào video.
+- **Video mẫu là kênh của anh người dùng; người dùng xác nhận 29/12/2026 là được dùng.** Mặt Hà Nhân `m-*` cắt từ `videoexample_2`, `videoexample_3` (`khung/cat-mat-mau.py`, mốc từng khung ở `thu/mat-nu/moc-khung.csv`): ghi nguồn này trong `SOURCES.md` của tập. Vài mặt trông như ảnh người thật: không gắn tên, không để nhân vật nhái ai.
+- Bộ có ảnh chụp mặt người thật (`ha-nhan`): chưa dùng, chờ người dùng nói rõ riêng bộ này.
+- Đã tách 156 biểu cảm từ bốn file đó làm mẫu tra cứu: `shared/phim/tham-khao/README.md`. Lấy mặt theo tên bằng `anhMat()` trong `shared/phim/mat.ts`.
+- Mặt trong `矢量沙雕表情.fla` trông như đồ lại từ ảnh người thật. Không gắn tên người thật vào nhân vật, không để nhân vật nói thay hay nhái ai.
 - Giọng và ảnh do AI tạo: ghi trong `SOURCES.md` của tập, bật nhãn khi đăng.
 
 ## 7. Lưu trữ
@@ -151,14 +185,14 @@ Mỗi giai đoạn một phiên mới. Token tính phần viết ra, ước lư�
 
 | # | Giai đoạn | Xong khi | Token viết ra |
 |---|---|---|---|
-| 1 | Kịch bản tập thử 60–90 giây | **DUYỆT:** đọc thấy buồn cười, chưa cần hình | 10–15 nghìn |
+| 1 | Nhận kịch bản từ agent biên kịch, kiểm dạng, bóc tách | **DUYỆT:** đọc thấy buồn cười, chưa cần hình | Chưa đo, tùy độ dài |
 | 2 | Thử nhân vật, 6 ảnh: nhân vật chuẩn, đầu gấu, thân đứng, thân ngồi, thân đứng thiếu một tay, tay rời (ba kiểu trong một ảnh) | **DUYỆT:** nhìn ra đúng chất phim, không giống phim người khác | 15–25 nghìn |
 | 3 | Bóc tách, làm kho và máy dựng | **DUYỆT:** bảng mẫu, lint sạch | 50–85 nghìn |
 | 4 | Phân vai, sửa ghép giọng, tạo giọng | **DUYỆT:** nghe phân biệt được từng vai | 10–20 nghìn |
 | 5 | Dựng, phụ đề, xuất, kiểm | **DUYỆT:** bản cuối, `kiem-xuat.mjs` đạt | 35–55 nghìn |
 | | **Tổng tập đầu** | | **120–200 nghìn** |
 
-Từ tập 2 chỉ còn giai đoạn 1, bóc tách phần thiếu, 4 và 5: khoảng 40–70 nghìn.
+Các số trên ước lượng cho đoạn thử 60–90 giây. Phim dài thì đo ở đoạn thử rồi mới ước lượng cả tập. Từ tập 2 chỉ còn giai đoạn 1, bóc tách phần thiếu, 4 và 5.
 
 Giai đoạn 2 chạy trước giai đoạn 1 được, vì chỉ thử cách lắp nhân vật, chưa cần truyện. "Xong" nghĩa là đạt tiêu chí ở mục 9.
 
@@ -167,7 +201,7 @@ Giai đoạn 2 chạy trước giai đoạn 1 được, vì chỉ thử cách l�
 - Giai đoạn 2 sau 3 vòng vẫn không đạt: dừng, báo số đo và hai hướng khác để bạn chọn.
 - Tập 2 tốn hơn một nửa tập đầu: kho chưa đạt mục đích, dừng làm tập mới để sửa kho.
 
-Sau tập thử, thay cột ước lượng bằng số đo thật.
+**Số đo thật của video 0001 (47 giây, 33 cảnh, gồm cả làm kho):** viết ra 1,0 triệu, đọc lại 123 triệu, 545 lượt gọi máy. Riêng phần dựng: viết ra 331 nghìn, đọc lại 32,7 triệu. Bảng trên thấp hơn thực tế 5–8 lần. Chi tiết: `videos/phim-gau/0001-gioi-thieu/TONG-KET.md`.
 
 ## 9. Nghiệm thu
 
@@ -195,10 +229,11 @@ Loại: **Máy** đo bằng lệnh. **Mắt** là agent xem ảnh và kèm ảnh
 | Mã | Tiêu chí | Đạt khi | Loại | Bằng chứng |
 |---|---|---|---|---|
 | **1** | **Kịch bản** | | | |
-| 1.1 | Độ dài | 200–350 tiếng cho 60–90 giây (giọng cũ đọc 3,4–4,6 tiếng mỗi giây) | Máy | Số tiếng |
-| 1.2 | Quy mô | Tối đa 3 vai có thoại, 2 nền, 15 cảnh | Máy | Bảng đếm |
+| 1.1 | Đúng dạng | Mã cụm, mã câu liên tục, dòng nào cũng đúng mẫu; báo số tiếng và thời lượng ước tính (3,4–4,6 tiếng mỗi giây) | Máy | Kết quả kiểm |
+| 1.2 | Bóc tách | Đủ mọi vai, nơi chốn, đạo cụ, kèm số lần xuất hiện và thứ nào phải vẽ mới | Máy | Bảng đếm |
 | 1.3 | Hook | Có xung đột hoặc điều lạ trong câu đầu | Mắt | Trích câu |
 | 1.4 | Buồn cười, muốn xem tiếp | Bạn nói đạt | Bạn | |
+| 1.5 | Cảm xúc | Câu nào của nhân vật cũng có nhãn đúng danh sách và mức 1–3 | Máy | Bảng đếm |
 | **2** | **Thử nhân vật** | | | |
 | 2.1 | Nền trong suốt thật | 4 góc ảnh trong suốt, không viền trắng khi đặt trên nền đậm | Máy, Mắt | Số alpha, ảnh trên nền đậm |
 | 2.2 | Tỉ lệ | Đầu 33–36% chiều cao ở tư thế đứng; cỡ đầu không đổi giữa các tư thế. Đo từ đỉnh sọ, không tính tai, tóc, mũ | Máy | Số đo từng ảnh |
@@ -211,8 +246,8 @@ Loại: **Máy** đo bằng lệnh. **Mắt** là agent xem ảnh và kèm ảnh
 | 3.1 | Lint | `npm run lint` sạch | Máy | Kết quả lệnh |
 | 3.2 | Bắt lỗi thật | Cố ý ghi sai tên mặt, thiếu `vi`, lặp động tác: cả ba đều bị báo | Máy | 3 thông báo lỗi |
 | 3.3 | Đủ kho | Món nào trong bảng bóc tách cũng có trong bảng mẫu, và ngược lại | Máy, Mắt | Ảnh bảng mẫu |
-| 3.4 | Mặc định đứng yên | Cảnh không ghi `dong`: hai khung cách 1 giây chỉ khác ở mắt và miệng, ngoài vùng mặt khác 0 pixel | Máy | Số pixel, ảnh so sánh |
-| 3.5 | Nguồn | Món nào cũng có dòng trong `SOURCES.md`, không món nào ghi "chỉ để tham khảo" | Máy | Bảng đối chiếu |
+| 3.4 | Mặc định đứng yên | Cảnh không ghi `dong`, tắt máy trôi: hai khung lúc đang nói chỉ khác ở vùng đầu người nói, thân và người nghe khác 0 pixel (người dùng sửa 29/12/2026) | Máy | `kiem-dung-yen.py` |
+| 3.5 | Nguồn | Món nào cũng có dòng trong `SOURCES.md`, món nào giấy phép chưa rõ thì phải thuộc diện người dùng đã cho phép ở mục 6 | Máy | Bảng đối chiếu |
 | **4** | **Giọng** | | | |
 | 4.1 | Đủ câu, đúng vai | Số câu trong `vo.json` bằng `script.md`, câu nào cũng có `ai` đúng | Máy | Bảng đếm |
 | 4.2 | Đọc đúng chữ | Nhận dạng lại khớp từ 95% số tiếng; câu lệch được nghe lại | Máy | Danh sách câu lệch |
@@ -272,8 +307,9 @@ Sau mỗi tập ghi thêm: số ảnh mới, số vòng sửa, số động tác
 Đã chọn, bạn đổi được:
 
 - Kênh **10 giờ đi ngủ**, vì Kinh tế 88 đã có phong cách riêng.
-- Tập thử **1080×1920, 30 fps**, vì 60–90 giây hợp TikTok, Shorts, Reels. Tập dài về sau làm 16:9. Kho vẽ theo lớp rời nên dùng được cho cả hai khổ.
-- Truyện thử: nhân viên văn phòng bị sa thải, xuyên không làm quan huyện nghèo, đem KPI ra trị dân.
+- Khổ **1920×1080, 30 fps** vì phim dài. Dựng thử 60–90 giây đầu của tập thật trước, đạt rồi mới dựng tiếp cả tập.
+- Truyện: đề tài tu tiên, do agent biên kịch viết, người dùng đưa vào repo (thay truyện KPI trị dân đã ghi trước đó).
+- Nhân vật chính: **Hà Nhân**, theo ảnh mẫu người dùng gửi 29/12/2026: áo khoác dài xanh xám mở vạt, áo trong xám, ngọc bội ở lưng, mũ rơm vành rộng, tay chắp sau lưng (thay bản áo xanh, mũ rơm). ChatGPT vẽ mới theo `shared/phim/PROMPTS-HA-NHAN.md`, đầu gấu là đầu của mình. Xác nhận 29/12/2026: ảnh mẫu là nhân vật chính, cũng tên Hà Nhân, của phim "Thanh Sam Tiếu Khách" trong `videoplayback.mp4`. Không lấy hình từ phim đó vào video; Người dùng quyết định cùng ngày: thêm dải vải xanh đậm quanh chóp mũ và ba sợi tóc chọc thủng đỉnh mũ làm nét riêng, giữ ngọc bội và tên Hà Nhân. Rủi ro bị khiếu nại vẫn còn. **Đã đổi sang bản áo đen theo video mẫu 3 (`ha-nhan-4`, duyệt 29/12/2026)**, xem `shared/phim/HA-NHAN.md`.
 
 Cần bạn quyết, nhưng chưa chặn giai đoạn 1:
 
@@ -283,7 +319,7 @@ Cần bạn quyết, nhưng chưa chặn giai đoạn 1:
 ## 13. Việc cần làm
 
 - [x] Duyệt kế hoạch này (29/12/2026)
-- [ ] Giai đoạn 1: tạo thư mục tập, viết `SPEC.md`, `script.md`, `TASKS.md`
+- [ ] Giai đoạn 1: nhận `script.md`, tạo thư mục tập, `SPEC.md`, `TASKS.md`, kiểm dạng, bóc tách
 - [ ] Giai đoạn 2:
   - [x] Khung mẫu 2,9 đầu, prompt 6 ảnh
   - [x] Ảnh 1, nhân vật chuẩn: người dùng chốt lượt 2 (29/12/2026), `shared/phim/thu/1-nhan-vat.webp`
@@ -292,8 +328,33 @@ Cần bạn quyết, nhưng chưa chặn giai đoạn 1:
   - [ ] Người dùng chấm chất phim (2.7) và cho biết số lượt tạo ảnh (2.6)
   - [x] Cảnh thử động tác `phim-thu-dong-tac` trong Studio (`shared/phim/ThuDongTac.tsx`)
   - [x] Mức động tác: người dùng chọn mức vừa (29/12/2026)
-- [ ] Giai đoạn 3: bóc tách, `shared/phim/`, bảng mẫu, thêm một dòng vào bảng kho ở `AGENTS.md`
-- [ ] Giai đoạn 4: bảng phân vai, sửa `scripts/vo-mcp.mjs`, tạo giọng
+  - [x] Học dựng hình từ 60 giây đầu phim mẫu: `docs/PHIM-GAU-HINH.md`
+  - [x] Đoạn thử 15 giây `phim-thu-thoai` (`shared/phim/ThuThoai.tsx`): gật đầu, máy trôi, giật máy, đập bàn
+  - [x] Người dùng duyệt đoạn thử và 4 mục áp dụng (29/12/2026). Kiểm kê phần dùng lại: `shared/phim/README.md`
+  - [x] Tách 4 khuôn cảnh vào `shared/phim/canh.tsx`, khớp bản đã duyệt 100% pixel ở 18 khung; tiêu chí 3.4 đạt
+- [ ] Hà Nhân:
+  - [x] Mô tả, 6 khung mẫu, 6 prompt (29/12/2026)
+  - [ ] Người dùng duyệt hồ sơ tính cách và đạo cụ hoàng lịch cho phim 1: `shared/phim/HA-NHAN.md`
+  - [x] Người dùng duyệt khung xương 3 dáng (29/12/2026): `shared/phim/khung/ha-nhan/xuong-bang.png`
+  - [x] Viết lại khung xương và 6 prompt theo ảnh mẫu (29/12/2026)
+  - [x] Người dùng tạo ảnh 1, lượt 2 lấy làm chuẩn (29/12/2026)
+  - [x] Người dùng tạo G1–G9 bằng prompt trọn gói `shared/phim/khung/ha-nhan/bo/PROMPT.txt` (16 dáng thân, 2 đầu, 3 tay)
+  - [x] Cắt, kéo lùn béo mức 3, lắp thay hình tạm; thử trong khuôn cảnh toàn, qua vai, cận, đập bàn
+  - [ ] Người dùng duyệt bảng mẫu `phim-ha-nhan`
+- [ ] Giai đoạn 3, làm dần qua các video sau (người dùng quyết 29/12/2026):
+  - [x] 3a. Thư viện: bảng `mon` trong SQLite, 5 nền, 3 tiền cảnh, 12 đồ vật, lệnh `tim-mon`, `nap-mon`; 15 mặt có tag `hay dùng` (29/12/2026)
+  - [ ] 3a2. Xuất `kho.ts` để lint bắt tên sai: làm cùng máy dựng 3c
+  - [ ] Hà Nhân bản mới theo chuẩn thẩm mỹ: khung, một ảnh thử, người dùng duyệt rồi mới vẽ các dáng
+    - Khung: `shared/phim/khung/ve-ha-nhan-2.py`, đo được cao 2,90 đầu, thân rộng 95% đầu. Prompt: `khung/ha-nhan-2/PROMPT.txt`. Chấm ảnh: `ve-ha-nhan-2.py kiem <ảnh>`
+    - Quyết định: đầu cũ (`gau/ha-nhan/dau-cheo.png`) đã liền tai, mũ, tóc, mặt trống nên dùng lại; chỉ vẽ thân mới. Áo ngoài đổi sang xanh chàm đậm cho hợp quy tắc màu mới
+    - Vai phụ và cảnh theo chuẩn mới: `khung/ve-vai.py` (khung, lệnh chấm vai), `khung/ve-phu-2.py` (chấm màu nền), `khung/phu-2/PROMPT.txt`, ảnh ở `thu/phu-2/`. Vòng một bị người dùng loại: quá sặc sỡ, đầu không đẹp như mẫu
+    - Nhị sư tỷ vẽ bằng Gemini (`khung/phu-2/PROMPT-GEMINI.md`, nền xanh phẳng, tách bằng `tach-nen.py`): nét và màu đạt; người dùng góp ý mặt phải V-line, tóc sau phải là lớp riêng, nên khung đổi sang ba mảnh và vẽ lại. 
+    - Cách gọi ChatGPT: `codex.exe exec -s workspace-write "Read <PROMPT> and make only the item: <tên>"`, không cần computer use. Chạy lần lượt: 8 việc song song đã làm hết hạn mức trong khoảng 10 phút
+  - [ ] Vẽ thêm mặt còn thiếu, danh sách ở `shared/phim/tham-khao/README.md`
+  - [ ] 3b. Hành động: chốt danh sách chuẩn, liệt kê dáng còn thiếu của từng nhân vật
+  - [ ] 3c. Máy dựng: đọc kịch bản, ghép từ kho; gom cảnh video 001 thành khuôn, chuyển phần diễn mặt và miệng vào `shared/phim/`
+  - [ ] 3d. Lệnh tự chạy, chấm, ghi log quyết định và token
+- [ ] Giai đoạn 4: bảng phân vai, sửa `scripts/vo-mcp.mjs` (ghép theo câu, nhận mã cụm từ B100 trở lên), tạo giọng
 - [ ] Giai đoạn 5: `tap.ts`, dựng, xuất, kiểm
 - [ ] Thêm hướng mặt và điểm giữa hai mắt vào `bieu-cam.db`
-- [ ] Đo token thật, sửa mục 8
+- [x] Đo token thật, ghi vào mục 8 (29/12/2026)

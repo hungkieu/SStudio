@@ -32,6 +32,9 @@ create table if not exists tag(
 create index if not exists tag_ten on tag(tag);
 create table if not exists bo_qua(
   bo text not null references bo(id) on delete cascade, goc integer not null, ly_do text not null, primary key(bo, goc));
+create table if not exists mon(
+  id text primary key, loai text not null check(loai in ('nền','tiền cảnh','đồ vật')), file text not null, goi text not null,
+  tag text not null, mo_ta text not null, dung_khi text not null, nguon text not null, giay_phep text not null);
 """
 
 
@@ -251,6 +254,27 @@ def tim(a):
     print(f"{n} biểu cảm. File: {Path(a.kho).name}/<bộ>/<id>-<khung>.svg")
 
 
+def nap_mon(a):
+    """Mỗi dòng: id|loại|file từ gốc repo|cách gọi trong code|tag, tag|mô tả|dùng khi. Trùng id thì thay."""
+    ds = [[chuan(x) for x in d.split("|")] for d in Path(a.tep).read_text(encoding="utf8").splitlines() if d.strip()]
+    goc = Path(__file__).resolve().parents[4]
+    loi = [f"{d[0]}: cần 7 cột, có {len(d)}" if len(d) != 7 else f"{d[0]}: không thấy file {d[2]}" for d in ds if len(d) != 7 or not (goc / d[2]).is_file()]
+    if loi:
+        sys.exit("\n".join(loi))
+    with mo(a.kho, ghi=True) as c:
+        c.executemany("insert or replace into mon values(?,?,?,?,?,?,?,?,?)", [d + [a.nguon, a.giay_phep] for d in ds])
+    print(f"Đã nạp {len(ds)} món")
+
+
+def tim_mon(a):
+    n = 0
+    for r in mo(a.kho).execute("select loai, id, goi, tag, mo_ta, dung_khi from mon order by loai, id"):
+        if all(chuan(w).casefold() in " ".join(r).casefold() for w in a.tu):
+            n += 1
+            print(" | ".join(r))
+    print(f"{n} món")
+
+
 def sql(a):
     q = mo(a.kho).execute(a.lenh)
     print(" | ".join(d[0] for d in q.description or []))
@@ -292,6 +316,8 @@ if __name__ == "__main__":
         q.add_argument(k, required=True)
     q.add_argument("--ghi-de", action="store_true")
     q = s.add_parser("tim"); q.set_defaults(f=tim); q.add_argument("tu", nargs="*"); q.add_argument("--bo"); q.add_argument("--muc", type=int); q.add_argument("--mieng")
+    q = s.add_parser("nap-mon"); q.set_defaults(f=nap_mon); q.add_argument("tep"); q.add_argument("--nguon", required=True); q.add_argument("--giay-phep", required=True)
+    q = s.add_parser("tim-mon"); q.set_defaults(f=tim_mon); q.add_argument("tu", nargs="*")
     q = s.add_parser("sql"); q.set_defaults(f=sql); q.add_argument("lenh")
     q = s.add_parser("bang"); q.set_defaults(f=bang)
     a = p.parse_args()

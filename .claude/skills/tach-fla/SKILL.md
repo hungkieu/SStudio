@@ -18,6 +18,13 @@ Database: `shared/phim/tham-khao/bieu-cam.db`. SVG nằm cạnh đó: `<bộ>/<i
 
 Từ là cảm xúc hoặc tag thì khớp đúng, từ khác thì tìm trong id, mô tả và lúc dùng. Bảng: `bo`, `bieu_cam`, `khung`, `tag`, `bo_qua`.
 
+Mặt hay gặp nhất ở phim mẫu có tag `hay dùng`: chọn trong nhóm này trước.
+
+Nền, tiền cảnh, đồ vật nằm cùng database, bảng `mon`:
+
+    python $KP tim-mon nền rừng                    # không ghi từ nào thì in hết, cột 3 là cách gọi trong code
+    python $KP nap-mon mon.txt --nguon … --giay-phep …   # định dạng dòng: xem hàm nap_mon
+
 ## Tách file mới
 
 1. **Tìm symbol danh sách.** `python $KP liet-ke <file.fla>`. Lấy dòng đầu nếu nó có nhiều nội dung khác nhau: mỗi keyframe là một biểu cảm. Không có symbol như vậy thì dùng `"<nhóm>/*"`, mỗi symbol trong nhóm là một mặt. Chưa chắc thì xem bên trong: `liet-ke <file.fla> <symbol>`.
